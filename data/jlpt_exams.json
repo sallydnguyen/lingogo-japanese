@@ -1,0 +1,3512 @@
+{
+  "N5": [
+    {
+      "level": "N5",
+      "title": "Đề 1 · Tổng hợp JLPT N5 cơ bản",
+      "subtitle": "Đề thi độc lập chuẩn JLPT N5 · Bám sát Bài 1–14 & 101 Kanji N5",
+      "timeHint": "25 phút",
+      "passPct": 80,
+      "sections": [
+        {
+          "id": "vocab",
+          "title": "Phần 1 · 文字・語彙 (Chữ Hán & Từ vựng)",
+          "desc": "Kiểm tra cách đọc Kanji, mặt chữ và dùng từ theo ngữ cảnh (Minna Bài 1–14 & Kanji N5).",
+          "mondais": [
+            {
+              "id": "n5_m1",
+              "title": "問題1 · 漢字読み (Chọn cách đọc đúng của chữ Hán gạch chân)",
+              "questions": [
+                {
+                  "id": "n5_q1",
+                  "promptHtml": "まいにち　<u>駅</u>まで　じてんしゃで　いきます。",
+                  "opts": [
+                    "えき",
+                    "みせ",
+                    "まち",
+                    "へや"
+                  ],
+                  "ans": 0,
+                  "vi": "Mỗi ngày tôi đi xe đạp đến nhà ga.",
+                  "exp": "駅 (えき) nghĩa là 'nhà ga' (Bài 3 · Cửa hàng và địa điểm)."
+                },
+                {
+                  "id": "n5_q2",
+                  "promptHtml": "<u>昨日</u>の　ばん、かぞくと　テレビを　みました。",
+                  "opts": [
+                    "おととい",
+                    "けさ",
+                    "きのう",
+                    "あした"
+                  ],
+                  "ans": 2,
+                  "vi": "Tối hôm qua tôi đã xem tivi cùng gia đình.",
+                  "exp": "昨日 đọc là きのう (hôm qua). 一昨日 là おととい (hôm kia), 今朝 là けさ (sáng nay) (Bài 2)."
+                }
+              ]
+            },
+            {
+              "id": "n5_m2",
+              "title": "問題2 · 表記 (Chọn chữ Hán đúng cho phần gạch chân)",
+              "questions": [
+                {
+                  "id": "n5_q3",
+                  "promptHtml": "なつやすみに　<u>うみ</u>へ　およぎに　いきたいです。",
+                  "opts": [
+                    "山",
+                    "川",
+                    "空",
+                    "海"
+                  ],
+                  "ans": 3,
+                  "vi": "Vào kỳ nghỉ hè tôi muốn đi bơi ở biển.",
+                  "exp": "海 (うみ) nghĩa là 'biển' (Bài 7 & Kanji N5)."
+                },
+                {
+                  "id": "n5_q4",
+                  "promptHtml": "みちが　わかりませんから、<u>ちず</u>を　みせて　ください。",
+                  "opts": [
+                    "切手",
+                    "地図",
+                    "日記",
+                    "荷物"
+                  ],
+                  "ans": 1,
+                  "vi": "Vì không biết đường nên vui lòng cho tôi xem bản đồ.",
+                  "exp": "地図 (ちず) là 'bản đồ' (Bài 14). 切手 là tem, 日記 là nhật ký, 荷物 là hành lý."
+                }
+              ]
+            },
+            {
+              "id": "n5_m3",
+              "title": "問題3 · 文脈規定 (Chọn từ vựng phù hợp nhất điền vào chỗ trống)",
+              "questions": [
+                {
+                  "id": "n5_q5",
+                  "promptHtml": "ごはんを　たべた　あとで、まいにち　（　　　）を　みがきます。",
+                  "opts": [
+                    "め",
+                    "みみ",
+                    "は",
+                    "て"
+                  ],
+                  "ans": 2,
+                  "vi": "Sau khi ăn cơm xong, mỗi ngày tôi đều đánh răng.",
+                  "exp": "歯 (は) là 'răng', cụm 歯をみがきます là 'đánh răng' (Bài 10)."
+                },
+                {
+                  "id": "n5_q6",
+                  "promptHtml": "一万円さつしか　ありませんから、じどうはんばいきの　ために　（　　　）が　ひつようです。",
+                  "opts": [
+                    "こぜに",
+                    "ひきだし",
+                    "おふろ",
+                    "きっさてん"
+                  ],
+                  "ans": 0,
+                  "vi": "Vì chỉ có tờ 10.000 yên nên tôi cần tiền lẻ để dùng máy bán hàng tự động.",
+                  "exp": "小銭 (こぜに) là 'tiền lẻ', 一万円札 là 'tờ 10.000 yên' (Bài 14)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_reading",
+          "title": "Phần 2 · 文法・読解 (Ngữ pháp & Đọc hiểu)",
+          "desc": "Kiểm tra ngữ pháp Minna N5 (trợ từ, thể ます/て/たい, cấm đoán), sắp xếp câu dấu sao ★ và đọc hiểu.",
+          "mondais": [
+            {
+              "id": "n5_m4",
+              "title": "問題4 · 文の文法１ (Chọn ngữ pháp / trợ từ đúng nhất)",
+              "questions": [
+                {
+                  "id": "n5_q7",
+                  "promptHtml": "わたしの　いもうとは　がくせいです。やまださんの　いもうと（　　　）　がくせいです。",
+                  "opts": [
+                    "が",
+                    "の",
+                    "を",
+                    "も"
+                  ],
+                  "ans": 3,
+                  "vi": "Em gái tôi là học sinh. Em gái anh Yamada cũng là học sinh.",
+                  "exp": "Trợ từ も mang nghĩa 'cũng', thay thế cho は khi hai đối tượng có cùng tính chất (Bài 1 · jg02)."
+                },
+                {
+                  "id": "n5_q8",
+                  "promptHtml": "この　としょかんの　なかで　電話を　かけて（　　　）。",
+                  "opts": [
+                    "はいけません",
+                    "もいいです",
+                    "あります",
+                    "ください"
+                  ],
+                  "ans": 0,
+                  "vi": "Không được gọi điện thoại bên trong thư viện này.",
+                  "exp": "Mẫu Vてはいけません dùng để diễn tả sự cấm đoán (Không được phép làm gì) (Bài 11)."
+                },
+                {
+                  "id": "n5_q9",
+                  "promptHtml": "きょうは　とても　あついですから、つめたい　ジュースを　（　　　）です。",
+                  "opts": [
+                    "のむ",
+                    "のみたい",
+                    "のんで",
+                    "のまない"
+                  ],
+                  "ans": 1,
+                  "vi": "Vì hôm nay rất nóng nên tôi muốn uống nước ép lạnh.",
+                  "exp": "Vます (bỏ ます) + たいです biểu thị mong muốn của bản thân: 飲みたいです (Bài 7)."
+                }
+              ]
+            },
+            {
+              "id": "n5_m5",
+              "title": "問題5 · 文の文法２ (Sắp xếp cụm từ và chọn từ nằm ở vị trí dấu sao ★)",
+              "questions": [
+                {
+                  "id": "n5_q10",
+                  "promptHtml": "わたしの　へやには　＿＿＿　＿＿＿　★　＿＿＿　あります。",
+                  "opts": [
+                    "が",
+                    "ほんだな",
+                    "おおきな",
+                    "ひとつ"
+                  ],
+                  "ans": 0,
+                  "starComplete": "おおきな　ほんだな　<b>[★ が]</b>　ひとつ",
+                  "vi": "Trong phòng của tôi có một cái giá sách lớn.",
+                  "exp": "Thứ tự đúng: おおきな (tính từ) → ほんだな (danh từ) → ★ が (trợ từ) → ひとつ (số lượng từ) + あります (Bài 5)."
+                },
+                {
+                  "id": "n5_q11",
+                  "promptHtml": "あには　＿＿＿　＿＿＿　★　＿＿＿　が　あります。",
+                  "opts": [
+                    "こと",
+                    "に",
+                    "にほん",
+                    "すんだ"
+                  ],
+                  "ans": 3,
+                  "starComplete": "にほん　に　<b>[★ すんだ]</b>　こと",
+                  "vi": "Anh trai tôi đã từng sống ở Nhật Bản.",
+                  "exp": "Mẫu Vたことがあります (đã từng làm gì). Thứ tự: にほん → に → ★ すんだ → こと + があります (Bài 9)."
+                }
+              ]
+            },
+            {
+              "id": "n5_m6",
+              "title": "問題6 · 読解 (Đọc đoạn văn ngắn và trả lời câu hỏi)",
+              "passages": [
+                {
+                  "id": "n5_p1",
+                  "title": "Bài đọc 1 · Kế hoạch cuối tuần của Minh",
+                  "text": "　来週の土曜日に、いもうとと　しんかんせんで　きょうとへ　いきます。いもうとは　いま　東京の　だいがくで　べんきょうして　います。わたしたちは　にほんの　ふるい　おてらが　すきですから、しゃしんを　たくさん　とりたいです。\n　日曜日の　ごご、おてらの　ちかくの　みせで　かぞくの　おみやげを　かいます。それから、よる　東京へ　かえります。",
+                  "vi": "Thứ Bảy tuần tới, tôi sẽ đi Kyoto cùng em gái bằng tàu Shinkansen. Em gái tôi hiện đang học tại đại học ở Tokyo. Vì chúng tôi thích những ngôi chùa cổ của Nhật nên muốn chụp thật nhiều ảnh. Chiều Chủ Nhật, chúng tôi sẽ mua quà lưu niệm cho gia đình ở cửa hàng gần chùa. Sau đó, tối sẽ quay về Tokyo.",
+                  "questions": [
+                    {
+                      "id": "n5_q12",
+                      "promptHtml": "二人は　どうやって　きょうとへ　いきますか。",
+                      "opts": [
+                        "しんかんせんで　いきます",
+                        "ひこうきで　いきます",
+                        "バスで　いきます",
+                        "じてんしゃで　いきます"
+                      ],
+                      "ans": 0,
+                      "vi": "Hai người đi đến Kyoto bằng phương tiện gì?",
+                      "exp": "Câu đầu đoạn 1: 「いもうとと　しんかんせんで　きょうとへ　いきます」 (đi bằng tàu Shinkansen)."
+                    },
+                    {
+                      "id": "n5_q13",
+                      "promptHtml": "日曜日の　ごご、なにを　しますか。",
+                      "opts": [
+                        "東京の　だいがくへ　いきます",
+                        "みせで　おみやげを　かいます",
+                        "えきで　きってを　かいます",
+                        "うちで　にっきを　かきます"
+                      ],
+                      "ans": 1,
+                      "vi": "Chiều Chủ Nhật hai người sẽ làm gì?",
+                      "exp": "Đoạn 2: 「日曜日の　ごご、おてらの　ちかくの　みせで　かぞくの　おみやげを　かいます。」 (mua quà lưu niệm cho gia đình)."
+                    }
+                  ]
+                },
+                {
+                  "id": "n5_p2",
+                  "title": "Bài đọc 2 · Quy định phòng tự học (自習室)",
+                  "text": "【じしゅうしつの　おしらせ】\n・あいている　じかん：\n　月曜日〜金曜日　９じ〜２０じ\n　土曜日　　　　　１０じ〜１７じ\n　日曜日　　　　　やすみ\n・みずや　おちゃを　のんでも　いいです。でも、たべものを　たべては　いけません。\n・よんだ　ほんは　かならず　ほんだなに　もどして　ください。",
+                  "vi": "[Thông báo phòng tự học]\n• Giờ mở cửa: Thứ 2–Thứ 6: 9h–20h | Thứ 7: 10h–17h | Chủ Nhật: Nghỉ.\n• Có thể uống nước hoặc trà. Nhưng không được ăn đồ ăn.\n• Sách đã đọc nhất định phải đặt lại vào giá sách.",
+                  "questions": [
+                    {
+                      "id": "n5_q14",
+                      "promptHtml": "じしゅうしつは　いつ　やすみですか。",
+                      "opts": [
+                        "月曜日",
+                        "金曜日",
+                        "土曜日",
+                        "日曜日"
+                      ],
+                      "ans": 3,
+                      "vi": "Phòng tự học nghỉ vào ngày nào?",
+                      "exp": "Trong bảng giờ mở cửa ghi rõ: 「日曜日　やすみ」 (Nghỉ Chủ Nhật)."
+                    },
+                    {
+                      "id": "n5_q15",
+                      "promptHtml": "じしゅうしつの　なかで　なにを　しても　いいですか。",
+                      "opts": [
+                        "おちゃを　のむこと",
+                        "パンを　たべること",
+                        "ごはんを　つくること",
+                        "おおきい　こえで　うたうこと"
+                      ],
+                      "ans": 0,
+                      "vi": "Trong phòng tự học được phép làm gì?",
+                      "exp": "Thông báo ghi: 「みずや　おちゃを　のんでも　いいです」 (Được phép uống nước hoặc trà)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "listening",
+          "title": "Phần 3 · 聴解 (Nghe hiểu JLPT N5)",
+          "desc": "Bấm nút nghe đoạn hội thoại / câu hỏi tiếng Nhật và chọn đáp án đúng.",
+          "mondais": [
+            {
+              "id": "n5_m7",
+              "title": "問題7 · 課題理解・ポイント理解 (Nghe hiểu hội thoại)",
+              "questions": [
+                {
+                  "id": "n5_q16",
+                  "promptHtml": "あしたの　かいぎは　なんじからですか。",
+                  "audioKey": "n5_l1",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "田中さん、あしたの会議はいつもと同じ10時からですか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "いいえ、あしたは少し早いです。9時半から始まります。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "わかりました。9時半ですね。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "あしたの会議は何時からですか。"
+                    }
+                  ],
+                  "opts": [
+                    "9じから",
+                    "9じはんから",
+                    "10じから",
+                    "10じはんから"
+                  ],
+                  "ans": 1,
+                  "vi": "Cuộc họp ngày mai bắt đầu từ mấy giờ?",
+                  "exp": "Người nam nói: 「いいえ、あしたは少し早いです。9時半から始まります。」 (Ngày mai sớm hơn chút, bắt đầu từ 9 rưỡi).",
+                  "audioText": "田中さん、あしたの会議はいつもと同じ10時からですか。 いいえ、あしたは少し早いです。9時半から始まります。 わかりました。9時半ですね。 あしたの会議は何時からですか。"
+                },
+                {
+                  "id": "n5_q17",
+                  "promptHtml": "女の人は　みせで　なにを　かいましたか。",
+                  "audioKey": "n5_l2",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "きのうの午後、デパートで何か買いましたか。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "きれいな指輪を見ましたが、高かったですから買いませんでした。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "そうですか。じゃ、何も買いませんでしたか。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "いいえ、旅行のための地図と、はがきを買いました。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "女の人は店で何を買いましたか。"
+                    }
+                  ],
+                  "opts": [
+                    "ゆびわと　ちず",
+                    "ゆびわと　はがき",
+                    "ちずと　はがき",
+                    "なにも　かいませんでした"
+                  ],
+                  "ans": 2,
+                  "vi": "Người phụ nữ đã mua gì ở cửa hàng?",
+                  "exp": "Cô ấy không mua nhẫn (vì đắt), mà đã mua bản đồ (地図) và bưu thiếp (はがき).",
+                  "audioText": "きのうの午後、デパートで何か買いましたか。 きれいな指輪を見ましたが、高かったですから買いませんでした。 そうですか。じゃ、何も買いませんでしたか。 いいえ、旅行のための地図と、はがきを買いました。 女の人は店で何を買いましたか。"
+                },
+                {
+                  "id": "n5_q18",
+                  "promptHtml": "男の人は　きょう　どうやって　かいしゃへ　いきますか。",
+                  "audioKey": "n5_l3",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "李さんは毎日どうやって会社へ行きますか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "前はバスで行きましたが、先月自転車を買いましたから、今は毎日自転車で行きます。雨の日は地下鉄を使います。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "今日はいい天気ですね。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "ええ、とても気持ちがいいですね。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "男の人は今日どうやって会社へ行きますか。"
+                    }
+                  ],
+                  "opts": [
+                    "バスで　いきます",
+                    "ちかてつで　いきます",
+                    "じてんしゃで　いきます",
+                    "あるいて　いきます"
+                  ],
+                  "ans": 2,
+                  "vi": "Hôm nay người nam đi làm bằng cách nào?",
+                  "exp": "Hiện tại anh ấy đi xe đạp (自転車), ngày mưa mới đi tàu điện ngầm. Hôm nay trời đẹp (いい天気) nên đi bằng xe đạp.",
+                  "audioText": "李さんは毎日どうやって会社へ行きますか。 前はバスで行きましたが、先月自転車を買いましたから、今は毎日自転車で行きます。雨の日は地下鉄を使います。 今日はいい天気ですね。 ええ、とても気持ちがいいですね。 男の人は今日どうやって会社へ行きますか。"
+                }
+              ]
+            },
+            {
+              "id": "n5_m8",
+              "title": "問題8 · 即時応答 (Nghe câu hỏi và chọn câu đáp tự nhiên nhất)",
+              "questions": [
+                {
+                  "id": "n5_q19",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n5_l4",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "すみません、この引き出しの中にハサミがありますか。"
+                    }
+                  ],
+                  "opts": [
+                    "いいえ、つくえの　うえに　ありますよ。",
+                    "はい、きのう　かいました。",
+                    "いいえ、ハサミでは　ありませんでした。"
+                  ],
+                  "ans": 0,
+                  "vi": "Nữ: Xin lỗi, trong ngăn kéo này có cái kéo không? → Không, nó ở trên bàn đấy.",
+                  "exp": "Câu trả lời tự nhiên nhất chỉ vị trí đồ vật (Bài 5): 「いいえ、つくえのうえにありますよ。」",
+                  "audioText": "すみません、この引き出しの中にハサミがありますか。"
+                },
+                {
+                  "id": "n5_q20",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n5_l5",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "週末、いっしょに公園へ散歩に行きませんか。"
+                    }
+                  ],
+                  "opts": [
+                    "いいえ、いきませんでした。",
+                    "ええ、いいですね。いきましょう。",
+                    "はい、そうしました。"
+                  ],
+                  "ans": 1,
+                  "vi": "Nam: Cuối tuần cùng đi dạo công viên nhé? → Vâng, hay quá. Chúng ta đi thôi.",
+                  "exp": "Đáp lại lời mời rủ ～ませんか dùng: 「ええ、いいですね。いきましょう。」 (Bài 6).",
+                  "audioText": "週末、いっしょに公園へ散歩に行きませんか。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "examId": "N5_1"
+    },
+    {
+      "examId": "N5_2",
+      "level": "N5",
+      "title": "Đề 2 · Đời sống, Thời gian & Mua sắm",
+      "subtitle": "Đề độc lập số 2 · Trọng tâm Minna Bài 1–6 (nghề nghiệp, giờ giấc, vị trí, rủ rê)",
+      "timeHint": "25 phút",
+      "passPct": 80,
+      "sections": [
+        {
+          "id": "vocab",
+          "title": "Phần 1 · 文字・語彙 (Chữ Hán & Từ vựng)",
+          "desc": "Kiểm tra cách đọc Kanji, mặt chữ và dùng từ (Bài 1–6 & Kanji N5).",
+          "mondais": [
+            {
+              "id": "n5_2_m1",
+              "title": "問題1 · 漢字読み (Chọn cách đọc đúng của chữ Hán gạch chân)",
+              "questions": [
+                {
+                  "id": "n5_2_q1",
+                  "promptHtml": "ちちは　<u>銀行員</u>です。まいにち　あさ　はやく　かいしゃへ　いきます。",
+                  "opts": [
+                    "いしゃ",
+                    "ぎんこういん",
+                    "きょうし",
+                    "てんいん"
+                  ],
+                  "ans": 1,
+                  "vi": "Bố tôi là nhân viên ngân hàng. Mỗi ngày sáng sớm bố đều đi làm.",
+                  "exp": "銀行員 đọc là ぎんこういん (nhân viên ngân hàng) (Bài 1)."
+                },
+                {
+                  "id": "n5_2_q2",
+                  "promptHtml": "<u>来週</u>の　すいようびに、ともだちの　たんじょうびパーティーが　あります。",
+                  "opts": [
+                    "せんしゅう",
+                    "こんしゅう",
+                    "らいしゅう",
+                    "まいしゅう"
+                  ],
+                  "ans": 2,
+                  "vi": "Thứ Tư tuần sau có tiệc sinh nhật của bạn tôi.",
+                  "exp": "来週 (らいしゅう) nghĩa là 'tuần sau' (Bài 2). 先週 là tuần trước, 今週 là tuần này."
+                }
+              ]
+            },
+            {
+              "id": "n5_2_m2",
+              "title": "問題2 · 表記 (Chọn chữ Hán đúng cho phần gạch chân)",
+              "questions": [
+                {
+                  "id": "n5_2_q3",
+                  "promptHtml": "うちの　<u>にわ</u>に、きれいな　きや　はなが　たくさん　あります。",
+                  "opts": [
+                    "庭",
+                    "机",
+                    "本屋",
+                    "椅子"
+                  ],
+                  "ans": 0,
+                  "vi": "Trong sân vườn nhà tôi có rất nhiều cây và hoa đẹp.",
+                  "exp": "庭 (にわ) là 'sân vườn' (Bài 5). 机 là cái bàn, 椅子 là cái ghế, 本屋 là hiệu sách."
+                },
+                {
+                  "id": "n5_2_q4",
+                  "promptHtml": "けさは　<u>あめ</u>が　ふっていますから、かさを持って　でかけます。",
+                  "opts": [
+                    "雪",
+                    "雲",
+                    "雨",
+                    "風"
+                  ],
+                  "ans": 2,
+                  "vi": "Vì sáng nay trời đang mưa nên tôi mang theo ô đi ra ngoài.",
+                  "exp": "雨 (あめ) nghĩa là 'mưa' (Bài 2 & Kanji N5). 雪 là tuyết, 雲 là mây, 風 là gió."
+                }
+              ]
+            },
+            {
+              "id": "n5_2_m3",
+              "title": "問題3 · 文脈規定 (Chọn từ vựng phù hợp nhất điền vào chỗ trống)",
+              "questions": [
+                {
+                  "id": "n5_2_q5",
+                  "promptHtml": "ぎゅうにゅうや　たまごは　だいどころの　（　　　）の　なかに　いれて　おきます。",
+                  "opts": [
+                    "れいぞうこ",
+                    "ほんだな",
+                    "でんしゃ",
+                    "こうえん"
+                  ],
+                  "ans": 0,
+                  "vi": "Sữa bò và trứng thì tôi để vào bên trong tủ lạnh ở nhà bếp.",
+                  "exp": "冷蔵庫 (れいぞうこ) là 'tủ lạnh' (Bài 5). 台所 là 'nhà bếp'."
+                },
+                {
+                  "id": "n5_2_q6",
+                  "promptHtml": "まいあさ　６じに　おきて、いえから　えきまで　１５ふん　（　　　）。",
+                  "opts": [
+                    "やすみます",
+                    "あるきます",
+                    "ねます",
+                    "あそびます"
+                  ],
+                  "ans": 1,
+                  "vi": "Mỗi sáng tôi thức dậy lúc 6 giờ và đi bộ 15 phút từ nhà đến nhà ga.",
+                  "exp": "歩きます (あるきます) là 'đi bộ' (Bài 6)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_reading",
+          "title": "Phần 2 · 文法・読解 (Ngữ pháp & Đọc hiểu)",
+          "desc": "Kiểm tra ngữ pháp Minna N5 (から～まで, あります/います, ～ませんか), sắp xếp ★ và đọc hiểu.",
+          "mondais": [
+            {
+              "id": "n5_2_m4",
+              "title": "問題4 · 文の文法１ (Chọn ngữ pháp / trợ từ đúng nhất)",
+              "questions": [
+                {
+                  "id": "n5_2_q7",
+                  "promptHtml": "ぎんこうは　あさ　９じ（　　　）　ごご　３じまで　あいています。",
+                  "opts": [
+                    "から",
+                    "に",
+                    "で",
+                    "を"
+                  ],
+                  "ans": 0,
+                  "vi": "Ngân hàng mở cửa từ 9 giờ sáng đến 3 giờ chiều.",
+                  "exp": "Cặp trợ từ chỉ khoảng thời gian: ～から ～まで (Từ... đến...) (Bài 2 · jg05)."
+                },
+                {
+                  "id": "n5_2_q8",
+                  "promptHtml": "あの　こうえんの　なかに、おとこの　こが　ふたり　（　　　）。",
+                  "opts": [
+                    "あります",
+                    "います",
+                    "です",
+                    "します"
+                  ],
+                  "ans": 1,
+                  "vi": "Bên trong công viên kia có hai cậu bé.",
+                  "exp": "Con người / động vật tồn tại dùng động từ います; đồ vật/cây cối dùng あります (Bài 5)."
+                },
+                {
+                  "id": "n5_2_q9",
+                  "promptHtml": "あしたの　ごご、いっしょに　えいがを　み（　　　）。",
+                  "opts": [
+                    "ましょうか",
+                    "ませんか",
+                    "ましたか",
+                    "ていましたか"
+                  ],
+                  "ans": 1,
+                  "vi": "Chiều mai cùng đi xem phim với tôi không?",
+                  "exp": "Mẫu rủ rê lịch sự: Vませんか (Làm ~ cùng tôi nhé?) (Bài 6)."
+                }
+              ]
+            },
+            {
+              "id": "n5_2_m5",
+              "title": "問題5 · 文の文法２ (Sắp xếp cụm từ và chọn từ nằm ở vị trí dấu sao ★)",
+              "questions": [
+                {
+                  "id": "n5_2_q10",
+                  "promptHtml": "つくえの　＿＿＿　＿＿＿　★　＿＿＿　が　あります。",
+                  "opts": [
+                    "うえ",
+                    "に",
+                    "かばん",
+                    "うえの"
+                  ],
+                  "ans": 1,
+                  "starComplete": "うえ　<b>[★ に]</b>　かばん",
+                  "vi": "Trên bàn có một cái cặp sách.",
+                  "exp": "Thứ tự đúng: つくえの → うえ (trên) → ★ に (ở) → かばん (cặp) + があります (Bài 5)."
+                },
+                {
+                  "id": "n5_2_q11",
+                  "promptHtml": "きのうの　えいがは　＿＿＿　＿＿＿　★　＿＿＿　。",
+                  "opts": [
+                    "おもしろく",
+                    "あまり",
+                    "なかったです",
+                    "とても"
+                  ],
+                  "ans": 0,
+                  "starComplete": "あまり　<b>[★ おもしろく]</b>　なかったです",
+                  "vi": "Bộ phim hôm qua không hay lắm.",
+                  "exp": "あまり đi với phủ định quá khứ tính từ đuôi い: あまり おもしろく なかったです (Bài 4 · jg10)."
+                }
+              ]
+            },
+            {
+              "id": "n5_2_m6",
+              "title": "問題6 · 読解 (Đọc đoạn văn ngắn và trả lời câu hỏi)",
+              "passages": [
+                {
+                  "id": "n5_2_p1",
+                  "title": "Bài đọc 1 · Một ngày của chị Hoa",
+                  "text": "　ホアさんは　ベトナムじんの　エンジニアです。いま　おおさかの　かいしゃで　はたらいています。かいしゃは　げつようびから　きんようびまでです。まいにち　８じはんから　５じはんまで　しごとを　します。\n　どようびと　にちようびは　やすみです。やすみの　ひには、よく　ちかくの　スーパーへ　かいものに　いきます。それから、へやで　ベトナムのりょうりを　つくります。",
+                  "vi": "Chị Hoa là kỹ sư người Việt Nam. Hiện chị đang làm việc ở một công ty tại Osaka. Công ty làm việc từ thứ Hai đến thứ Sáu. Mỗi ngày chị làm việc từ 8h30 đến 5h30. Thứ Bảy và Chủ Nhật là ngày nghỉ. Vào ngày nghỉ, chị thường đi siêu thị gần nhà mua sắm. Sau đó, chị nấu món ăn Việt Nam ở trong phòng.",
+                  "questions": [
+                    {
+                      "id": "n5_2_q12",
+                      "promptHtml": "ホアさんの　かいしゃは　なんじから　なんじまでですか。",
+                      "opts": [
+                        "８じから　５じまでです",
+                        "８じはんから　５じはんまでです",
+                        "９じから　５じまでです",
+                        "９じはんから　６じまでです"
+                      ],
+                      "ans": 1,
+                      "vi": "Công ty chị Hoa làm việc từ mấy giờ đến mấy giờ?",
+                      "exp": "Đoạn 1 ghi: 「まいにち　８じはんから　５じはんまで　しごとを　します。」"
+                    },
+                    {
+                      "id": "n5_2_q13",
+                      "promptHtml": "ホアさんは　やすみの　ひに　なにを　しますか。",
+                      "opts": [
+                        "かいしゃへ　いきます",
+                        "スーパーで　かいものをして、りょうりを　つくります",
+                        "おおさかの　おてらへ　いきます",
+                        "ぎんこうで　はたらきます"
+                      ],
+                      "ans": 1,
+                      "vi": "Vào ngày nghỉ chị Hoa làm gì?",
+                      "exp": "Đoạn 2: 「よく　ちかくの　スーパーへ　かいものに　いきます。それから、へやで　ベトナムのりょうりを　つくります。」"
+                    }
+                  ]
+                },
+                {
+                  "id": "n5_2_p2",
+                  "title": "Bài đọc 2 · Bản đồ quanh nhà ga Sakura",
+                  "text": "　さくらえきの　まえに　おおきい　ゆうびんきょくが　あります。ゆうびんきょくの　となりに　あたらしい　ほんやが　あります。ほんやの　２かいは　静かな　きっさてんです。おいしい　コーヒーや　ケーキなどが　あります。\n　わたしは　まいしゅう　どようびの　あさ、この　ほんやで　ざっしを　かって、２かいの　きっさてんで　よみます。",
+                  "vi": "Trước ga Sakura có một bưu điện lớn. Bên cạnh bưu điện có một hiệu sách mới. Tầng 2 của hiệu sách là quán cà phê yên tĩnh. Ở đó có cà phê ngon và bánh ngọt. Mỗi sáng thứ Bảy hàng tuần, tôi mua tạp chí ở hiệu sách này rồi đọc ở quán cà phê tầng 2.",
+                  "questions": [
+                    {
+                      "id": "n5_2_q14",
+                      "promptHtml": "あたらしい　ほんやは　どこに　ありますか。",
+                      "opts": [
+                        "えきの　なかに　あります",
+                        "ゆうびんきょくの　となりに　あります",
+                        "きっさてんの　２かいに　あります",
+                        "スーパーの　まえに　あります"
+                      ],
+                      "ans": 1,
+                      "vi": "Hiệu sách mới nằm ở đâu?",
+                      "exp": "Câu thứ 2: 「ゆうびんきょくの　となりに　あたらしい　ほんやが　あります。」 (bên cạnh bưu điện)."
+                    },
+                    {
+                      "id": "n5_2_q15",
+                      "promptHtml": "「わたし」は　どようびの　あさ、きっさてんで　なにを　しますか。",
+                      "opts": [
+                        "てがみを　かきます",
+                        "ざっしを　よみます",
+                        "パンを　つくります",
+                        "えいがを　みます"
+                      ],
+                      "ans": 1,
+                      "vi": "Sáng thứ Bảy 'tôi' làm gì ở quán cà phê?",
+                      "exp": "Câu cuối: 「この　ほんやで　ざっしを　かって、２かいの　きっさてんで　よみます。」"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "listening",
+          "title": "Phần 3 · 聴解 (Nghe hiểu JLPT N5)",
+          "desc": "Nghe đoạn hội thoại mua sắm, hỏi đường, thời gian và phản xạ nhanh N5.",
+          "mondais": [
+            {
+              "id": "n5_2_m7",
+              "title": "問題7 · 課題理解・ポイント理解 (Nghe hiểu hội thoại)",
+              "questions": [
+                {
+                  "id": "n5_2_q16",
+                  "promptHtml": "男の人は　りんごを　いくつ　かいますか。",
+                  "audioKey": "n5_2_l1",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "すみません、このりんごは一ついくらですか。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "一つ150円です。でも、3つで400円ですよ。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "そうですか。じゃ、3つください。あと、バナナも一つお願いします。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "はい、ありがとうございます。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "男の人はりんごをいくつ買いますか。"
+                    }
+                  ],
+                  "opts": [
+                    "ひとつ",
+                    "ふたつ",
+                    "みっつ",
+                    "よっつ"
+                  ],
+                  "ans": 2,
+                  "vi": "Người nam mua mấy quả táo?",
+                  "exp": "Người nam nói: 「じゃ、3つください。」 (Cho tôi 3 quả).",
+                  "audioText": "すみません、このりんごは一ついくらですか。 一つ150円です。でも、3つで400円ですよ。 そうですか。じゃ、3つください。あと、バナナも一つお願いします。 はい、ありがとうございます。 男の人はりんごをいくつ買いますか。"
+                },
+                {
+                  "id": "n5_2_q17",
+                  "promptHtml": "二人は　いつ　いっしょに　ひるごはんを　たべますか。",
+                  "audioKey": "n5_2_l2",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "サントスさん、今週の木曜日にいっしょに昼ご飯を食べませんか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "木曜日はちょっと会議があります。金曜日はどうですか。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "金曜日は大丈夫ですよ。12時にロビーで会いましょう。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "わかりました。楽しみにしています。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "二人は何曜日に昼ご飯を食べますか。"
+                    }
+                  ],
+                  "opts": [
+                    "すいようび",
+                    "もくようび",
+                    "きんようび",
+                    "どようび"
+                  ],
+                  "ans": 2,
+                  "vi": "Hai người sẽ cùng ăn trưa vào thứ mấy?",
+                  "exp": "Thứ Năm anh Santos có cuộc họp nên họ hẹn sang thứ Sáu (金曜日).",
+                  "audioText": "サントスさん、今週の木曜日にいっしょに昼ご飯を食べませんか。 木曜日はちょっと会議があります。金曜日はどうですか。 金曜日は大丈夫ですよ。12時にロビーで会いましょう。 わかりました。楽しみにしています。 二人は何曜日に昼ご飯を食べますか。"
+                },
+                {
+                  "id": "n5_2_q18",
+                  "promptHtml": "男の人の　かぎは　どこに　ありましたか。",
+                  "audioKey": "n5_2_l3",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "あれ、車の鍵がないなあ。テーブルの上を見ましたか。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "テーブルの上にはありませんよ。いつも入れている箱の中はどうですか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "箱の中も見たけどないんです。あ、ありました！ソファーの下に落ちていました。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "鍵はどこにありましたか。"
+                    }
+                  ],
+                  "opts": [
+                    "テーブルの　うえ",
+                    "はこの　なか",
+                    "ソファーの　した",
+                    "くるまの　なか"
+                  ],
+                  "ans": 2,
+                  "vi": "Chìa khóa của người nam ở đâu?",
+                  "exp": "Cuối cùng anh ấy tìm thấy: 「ソファーの下に落ちていました。」 (Rơi ở dưới ghế sofa).",
+                  "audioText": "あれ、車の鍵がないなあ。テーブルの上を見ましたか。 テーブルの上にはありませんよ。いつも入れている箱の中はどうですか。 箱の中も見たけどないんです。あ、ありました！ソファーの下に落ちていました。 鍵はどこにありましたか。"
+                }
+              ]
+            },
+            {
+              "id": "n5_2_m8",
+              "title": "問題8 · 即時応答 (Nghe câu hỏi và chọn câu đáp tự nhiên nhất)",
+              "questions": [
+                {
+                  "id": "n5_2_q19",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n5_2_l4",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "すみません、駅までどのくらいかかりますか。"
+                    }
+                  ],
+                  "opts": [
+                    "歩いて10分くらいですよ。",
+                    "毎日電車で行きます。",
+                    "駅はあそこではありません。"
+                  ],
+                  "ans": 0,
+                  "vi": "Nữ: Xin lỗi, đi đến ga mất khoảng bao lâu? → Đi bộ mất khoảng 10 phút ạ.",
+                  "exp": "どのくらいかかりますか (mất bao lâu) → 歩いて10分くらいですよ.",
+                  "audioText": "すみません、駅までどのくらいかかりますか。"
+                },
+                {
+                  "id": "n5_2_q20",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n5_2_l5",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "その赤いりんご、美味しそうですね。"
+                    }
+                  ],
+                  "opts": [
+                    "ええ、一ついかがですか。",
+                    "いいえ、みどりいろですよ。",
+                    "はい、きのう食べませんでした。"
+                  ],
+                  "ans": 0,
+                  "vi": "Nam: Quả táo đỏ đó trông ngon quá nhỉ. → Vâng, bạn ăn một quả nhé?",
+                  "exp": "Đáp lại lời khen đồ ăn một cách lịch sự và tự nhiên: 「ええ、一ついかがですか。」",
+                  "audioText": "その赤いりんご、美味しそうですね。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "examId": "N5_3",
+      "level": "N5",
+      "title": "Đề 3 · Du lịch, Sở thích & Quy định",
+      "subtitle": "Đề độc lập số 3 · Trọng tâm Minna Bài 7–12 (Vたい, Vてから, Vたことがある, ほうがいい)",
+      "timeHint": "25 phút",
+      "passPct": 80,
+      "sections": [
+        {
+          "id": "vocab",
+          "title": "Phần 1 · 文字・語彙 (Chữ Hán & Từ vựng)",
+          "desc": "Kiểm tra cách đọc Kanji, mặt chữ và dùng từ (Bài 7–12 & Kanji N5).",
+          "mondais": [
+            {
+              "id": "n5_3_m1",
+              "title": "問題1 · 漢字読み (Chọn cách đọc đúng của chữ Hán gạch chân)",
+              "questions": [
+                {
+                  "id": "n5_3_q1",
+                  "promptHtml": "わたしの　<u>趣味</u>は、休みの　日に　ギターを　ひく　ことです。",
+                  "opts": [
+                    "しゅみ",
+                    "ゆめ",
+                    "にっき",
+                    "りょこう"
+                  ],
+                  "ans": 0,
+                  "vi": "Sở thích của tôi là chơi đàn ghi-ta vào ngày nghỉ.",
+                  "exp": "趣味 đọc là しゅみ (sở thích) (Bài 9)."
+                },
+                {
+                  "id": "n5_3_q2",
+                  "promptHtml": "来年、<u>両親</u>と　いっしょに　北海道へ　旅行に　いく　よていです。",
+                  "opts": [
+                    "かぞく",
+                    "きょうだい",
+                    "りょうしん",
+                    "ともだち"
+                  ],
+                  "ans": 2,
+                  "vi": "Năm sau tôi dự định đi du lịch Hokkaido cùng bố mẹ.",
+                  "exp": "両親 đọc là りょうしん (bố mẹ) (Bài 11)."
+                }
+              ]
+            },
+            {
+              "id": "n5_3_m2",
+              "title": "問題2 · 表記 (Chọn chữ Hán đúng cho phần gạch chân)",
+              "questions": [
+                {
+                  "id": "n5_3_q3",
+                  "promptHtml": "けさ　<u>しんぶん</u>を　よんで、日本の　ニュースを　しりました。",
+                  "opts": [
+                    "日記",
+                    "新聞",
+                    "手紙",
+                    "小説"
+                  ],
+                  "ans": 1,
+                  "vi": "Sáng nay tôi đọc báo và biết được tin tức của Nhật Bản.",
+                  "exp": "新聞 (しんぶん) là 'tờ báo' (Bài 9). 小説 là tiểu thuyết, 日記 là nhật ký."
+                },
+                {
+                  "id": "n5_3_q4",
+                  "promptHtml": "まいばん　ねる　まえに、<u>おんがく</u>を　ききます。",
+                  "opts": [
+                    "映画",
+                    "音楽",
+                    "楽器",
+                    "英語"
+                  ],
+                  "ans": 1,
+                  "vi": "Mỗi tối trước khi đi ngủ tôi đều nghe nhạc.",
+                  "exp": "音楽 (おんがく) là 'âm nhạc'. 楽器 (がっき) là 'nhạc cụ' (Bài 8)."
+                }
+              ]
+            },
+            {
+              "id": "n5_3_m3",
+              "title": "問題3 · 文脈規定 (Chọn từ vựng phù hợp nhất điền vào chỗ trống)",
+              "questions": [
+                {
+                  "id": "n5_3_q5",
+                  "promptHtml": "ひこうきに　のりますから、２じかん　まえに　（　　　）へ　いかなければ　なりません。",
+                  "opts": [
+                    "くうこう",
+                    "きっさてん",
+                    "びょういん",
+                    "しょくどう"
+                  ],
+                  "ans": 0,
+                  "vi": "Vì đi máy bay nên tôi phải đến sân bay trước 2 tiếng.",
+                  "exp": "空港 (くうこう) là 'sân bay' (Bài 9)."
+                },
+                {
+                  "id": "n5_3_q6",
+                  "promptHtml": "ふゆに　なって、そらから　しろい　（　　　）が　ふってきました。",
+                  "opts": [
+                    "ゆき",
+                    "くも",
+                    "ほし",
+                    "かぜ"
+                  ],
+                  "ans": 0,
+                  "vi": "Đã sang mùa đông, từ trên trời tuyết trắng bắt đầu rơi xuống.",
+                  "exp": "雪 (ゆき) là 'tuyết' (Bài 12)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_reading",
+          "title": "Phần 2 · 文法・読解 (Ngữ pháp & Đọc hiểu)",
+          "desc": "Kiểm tra ngữ pháp Minna N5 (Vてから, ～なくてもいい, ～たり～たり, ～ほうがいい), sắp xếp ★ và đọc hiểu.",
+          "mondais": [
+            {
+              "id": "n5_3_m4",
+              "title": "問題4 · 文の文法１ (Chọn ngữ pháp đúng nhất)",
+              "questions": [
+                {
+                  "id": "n5_3_q7",
+                  "promptHtml": "しゅくだいが　おわって（　　　）、友だちと　あそびに　いきました。",
+                  "opts": [
+                    "から",
+                    "まで",
+                    "ながら",
+                    "ので"
+                  ],
+                  "ans": 0,
+                  "vi": "Sau khi làm xong bài tập về nhà, tôi đã đi chơi với bạn.",
+                  "exp": "Mẫu V1てから、V2 biểu thị trình tự: Sau khi làm V1 rồi mới làm V2 (Bài 8)."
+                },
+                {
+                  "id": "n5_3_q8",
+                  "promptHtml": "あしたは　にちようびですから、はやく　（　　　）いいです。",
+                  "opts": [
+                    "おきなければ",
+                    "おきても",
+                    "おきなくても",
+                    "おきては"
+                  ],
+                  "ans": 2,
+                  "vi": "Vì ngày mai là Chủ Nhật nên không cần dậy sớm cũng được.",
+                  "exp": "Vない (bỏ い) + くてもいいです = Không cần phải làm gì (Bài 11)."
+                },
+                {
+                  "id": "n5_3_q9",
+                  "promptHtml": "あたまが　いたいですから、きょうは　おふろに　（　　　）ほうがいいですよ。",
+                  "opts": [
+                    "はいった",
+                    "はいらない",
+                    "はいって",
+                    "はいる"
+                  ],
+                  "ans": 1,
+                  "vi": "Vì bị đau đầu nên hôm nay bạn không nên vào bồn tắm thì hơn đấy.",
+                  "exp": "Lời khuyên phủ định: Vない + ほうがいいです (Không nên làm gì) (Bài 12)."
+                }
+              ]
+            },
+            {
+              "id": "n5_3_m5",
+              "title": "問題5 · 文の文法２ (Sắp xếp cụm từ và chọn từ nằm ở vị trí dấu sao ★)",
+              "questions": [
+                {
+                  "id": "n5_3_q10",
+                  "promptHtml": "にちようびは　うちで　＿＿＿　＿＿＿　★　＿＿＿　します。",
+                  "opts": [
+                    "ほんを",
+                    "テレビを",
+                    "よんだり",
+                    "みたり"
+                  ],
+                  "ans": 1,
+                  "starComplete": "ほんを　よんだり　<b>[★ テレビを]</b>　みたり",
+                  "vi": "Chủ Nhật ở nhà tôi lúc thì đọc sách, lúc thì xem tivi.",
+                  "exp": "Mẫu liệt kê hành động: V1たり、V2たりします (Bài 9). Thứ tự: ほんを よんだり → ★ テレビを みたり."
+                },
+                {
+                  "id": "n5_3_q11",
+                  "promptHtml": "わたしは　＿＿＿　＿＿＿　★　＿＿＿　ことが　あります。",
+                  "opts": [
+                    "にほんりょうりを",
+                    "いちど",
+                    "つくった",
+                    "じぶんで"
+                  ],
+                  "ans": 0,
+                  "starComplete": "じぶんで　いちど　<b>[★ にほんりょうりを]</b>　つくった",
+                  "vi": "Tôi đã từng tự tay nấu món ăn Nhật Bản một lần.",
+                  "exp": "Cấu trúc Vたことがあります (Đã từng làm gì) (Bài 9). Thứ tự: じぶんで → いちど → ★ にほんりょうりを → つくった."
+                }
+              ]
+            },
+            {
+              "id": "n5_3_m6",
+              "title": "問題6 · 読解 (Đọc đoạn văn ngắn và trả lời câu hỏi)",
+              "passages": [
+                {
+                  "id": "n5_3_p1",
+                  "title": "Bài đọc 1 · Quy định tại Công viên Động vật (動物園)",
+                  "text": "【どうぶつえんの　おねがい】\n・どうぶつに　おかしや　パンを　あげては　いけません。\n・カメラで　しゃしんを　とっても　いいですが、フラッシュ（つよい　ひかり）を　つかわないで　ください。\n・あめが　ふっても　どうぶつえんは　あいています。かさは　いりぐちの　ちかくで　かう　ことが　できます。",
+                  "vi": "[Lưu ý tại Sở thú]\n• Không được cho động vật ăn bánh kẹo hoặc bánh mì.\n• Có thể chụp ảnh bằng máy ảnh, nhưng xin đừng bật đèn flash (ánh sáng mạnh).\n• Dù trời mưa sở thú vẫn mở cửa. Có thể mua ô ở gần cổng vào.",
+                  "questions": [
+                    {
+                      "id": "n5_3_q12",
+                      "promptHtml": "どうぶつえんの　なかで　してはいけない　ことは　なんですか。",
+                      "opts": [
+                        "どうぶつに　パンを　あげること",
+                        "いりぐちで　かさを　かうこと",
+                        "フラッシュなしで　しゃしんを　とること",
+                        "あめの　ひに　あそびに　くること"
+                      ],
+                      "ans": 0,
+                      "vi": "Điều không được phép làm trong sở thú là gì?",
+                      "exp": "Dòng 1 ghi rõ: 「どうぶつに　おかしや　パンを　あげては　いけません。」"
+                    },
+                    {
+                      "id": "n5_3_q13",
+                      "promptHtml": "しゃしんを　とる　とき、なにに　きを　つけなければ　なりませんか。",
+                      "opts": [
+                        "フラッシュを　つかわないこと",
+                        "いりぐちで　カメラを　かうこと",
+                        "あめの　ひだけ　とること",
+                        "おかしを　たべながら　とること"
+                      ],
+                      "ans": 0,
+                      "vi": "Khi chụp ảnh cần phải chú ý điều gì?",
+                      "exp": "Dòng 2: 「フラッシュ（つよい　ひかり）を　つかわないで　ください。」 (không dùng đèn flash)."
+                    }
+                  ]
+                },
+                {
+                  "id": "n5_3_p2",
+                  "title": "Bài đọc 2 · Nhật ký chuyến đi biển của Ken",
+                  "text": "　８がつ１５にち（どようび）\n　きょうは　なつやすみですから、ともだちと　うみへ　いきました。うみで　およいだり、すいかを　たべたりして、とても　たのしかったです。\n　でも、うみから　かえる　とき、でんしゃが　すこし　おくれましたから、うちへ　かえったのは　よる　９じごろでした。つかれましたから、きょうは　すぐ　ねます。",
+                  "vi": "Ngày 15 tháng 8 (Thứ Bảy)\nHôm nay vì đang nghỉ hè nên tôi đã đi biển cùng bạn. Ở biển chúng tôi vừa bơi vừa ăn dưa hấu, rất là vui. Nhưng lúc từ biển về, vì tàu điện bị trễ một chút nên lúc về tới nhà đã khoảng 9 giờ tối. Vì mệt rồi nên hôm nay tôi sẽ đi ngủ ngay.",
+                  "questions": [
+                    {
+                      "id": "n5_3_q14",
+                      "promptHtml": "ケンさんは　うみで　なにを　しましたか。",
+                      "opts": [
+                        "にっきを　かきました",
+                        "およいだり、すいかを　たべたり　しました",
+                        "ともだちと　ギターを　ひきました",
+                        "でんしゃの　なかで　ねました"
+                      ],
+                      "ans": 1,
+                      "vi": "Bạn Ken đã làm gì ở biển?",
+                      "exp": "Đoạn 1: 「うみで　およいだり、すいかを　たべたりして、とても　たのしかったです。」"
+                    },
+                    {
+                      "id": "n5_3_q15",
+                      "promptHtml": "どうして　よる　９じごろ　うちへ　かえりましたか。",
+                      "opts": [
+                        "ともだちと　おそくまで　あそんだから",
+                        "でんしゃが　すこし　おくれたから",
+                        "みちが　わからなかったから",
+                        "あめが　たくさん　ふったから"
+                      ],
+                      "ans": 1,
+                      "vi": "Tại sao khoảng 9 giờ tối bạn ấy mới về tới nhà?",
+                      "exp": "Đoạn 2: 「でんしゃが　すこし　おくれましたから、うちへ　かえったのは　よる　９じごろでした。」"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "listening",
+          "title": "Phần 3 · 聴解 (Nghe hiểu JLPT N5)",
+          "desc": "Nghe hiểu hội thoại du lịch, xin phép và lời khuyên N5.",
+          "mondais": [
+            {
+              "id": "n5_3_m7",
+              "title": "問題7 · 課題理解・ポイント理解 (Nghe hiểu hội thoại)",
+              "questions": [
+                {
+                  "id": "n5_3_q16",
+                  "promptHtml": "女の人は　あしたの　テストのために、きょう　なにを　しなければ　なりませんか。",
+                  "audioKey": "n5_3_l1",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "明日、漢字のテストがありますね。もう準備しましたか。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "いいえ、まだです。新しいノートを買わなければなりませんか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "ノートは買わなくてもいいですよ。先生がプリントを配りますから、今日は教科書を復習しておいたほうがいいです。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "わかりました。そうします。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "女の人は今日何をしなければなりませんか。"
+                    }
+                  ],
+                  "opts": [
+                    "あたらしい　ノートを　かうこと",
+                    "きょうかしょを　ふくしゅうすること",
+                    "プリントを　つくること",
+                    "ともだちに　でんわを　かけること"
+                  ],
+                  "ans": 1,
+                  "vi": "Hôm nay người nữ nên làm gì?",
+                  "exp": "Thầy phát giấy in nên không cần mua vở mới, chỉ cần ôn tập sách giáo khoa (教科書を復習しておいたほうがいい).",
+                  "audioText": "明日、漢字のテストがありますね。もう準備しましたか。 いいえ、まだです。新しいノートを買わなければなりませんか。 ノートは買わなくてもいいですよ。先生がプリントを配りますから、今日は教科書を復習しておいたほうがいいです。 わかりました。そうします。 女の人は今日何をしなければなりませんか。"
+                },
+                {
+                  "id": "n5_3_q17",
+                  "promptHtml": "男の人は　このあと　どこへ　いきますか。",
+                  "audioKey": "n5_3_l2",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "トムさん、これから病院へ行きますか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "ええ、朝から少し熱があって、のども痛いんです。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "そうですか。病院へ行ってから、今日は家でゆっくり休んでくださいね。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "はい、ありがとうございます。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "男の人はこのあとどこへ行きますか。"
+                    }
+                  ],
+                  "opts": [
+                    "がっこう",
+                    "びょういん",
+                    "くうこう",
+                    "きっさてん"
+                  ],
+                  "ans": 1,
+                  "vi": "Người nam ngay sau đây sẽ đi đâu?",
+                  "exp": "Anh ấy bị sốt và đau họng nên đi bệnh viện (病院).",
+                  "audioText": "トムさん、これから病院へ行きますか。 ええ、朝から少し熱があって、のども痛いんです。 そうですか。病院へ行ってから、今日は家でゆっくり休んでくださいね。 はい、ありがとうございます。 男の人はこのあとどこへ行きますか。"
+                },
+                {
+                  "id": "n5_3_q18",
+                  "promptHtml": "男の人は　なつやすみに　なにが　したいと　いっていますか。",
+                  "audioKey": "n5_3_l3",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "マイクさんは夏休みに国へ帰りますか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "いいえ、今年は帰りません。沖縄のきれいな海でスキューバダイビングをしたいです。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "わあ、いいですね。私も一度やってみたいです。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "男の人は夏休みに何をしたいですか。"
+                    }
+                  ],
+                  "opts": [
+                    "くにへ　かえること",
+                    "やまへ　のぼること",
+                    "うみで　ダイビングを　すること",
+                    "うちで　テレビを　みること"
+                  ],
+                  "ans": 2,
+                  "vi": "Người nam muốn làm gì vào kỳ nghỉ hè?",
+                  "exp": "Anh ấy nói: 「沖縄のきれいな海でスキューバダイビングをしたいです。」 (Muốn đi lặn biển ở Okinawa).",
+                  "audioText": "マイクさんは夏休みに国へ帰りますか。 いいえ、今年は帰りません。沖縄のきれいな海でスキューバダイビングをしたいです。 わあ、いいですね。私も一度やってみたいです。 男の人は夏休みに何をしたいですか。"
+                }
+              ]
+            },
+            {
+              "id": "n5_3_m8",
+              "title": "問題8 · 即時応答 (Nghe câu hỏi và chọn câu đáp tự nhiên nhất)",
+              "questions": [
+                {
+                  "id": "n5_3_q19",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n5_3_l4",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "すみません、ここに座ってもいいですか。"
+                    }
+                  ],
+                  "opts": [
+                    "ええ、どうぞ。あいていますよ。",
+                    "いいえ、座らなければなりません。",
+                    "はい、きのう座りました。"
+                  ],
+                  "ans": 0,
+                  "vi": "Nam: Xin lỗi, tôi ngồi ở đây được không ạ? → Vâng, xin mời. Chỗ đang trống đấy ạ.",
+                  "exp": "Đáp lại lời xin phép ～てもいいですか (Bài 11): 「ええ、どうぞ。」",
+                  "audioText": "すみません、ここに座ってもいいですか。"
+                },
+                {
+                  "id": "n5_3_q20",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n5_3_l5",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "鈴木さんはピアノを弾くことができますか。"
+                    }
+                  ],
+                  "opts": [
+                    "はい、少し弾くことができます。",
+                    "いいえ、ピアノではありません。",
+                    "ええ、ピアノが好きでした。"
+                  ],
+                  "ans": 0,
+                  "vi": "Nữ: Anh Suzuki có biết chơi đàn piano không? → Vâng, tôi có thể chơi một chút.",
+                  "exp": "Hỏi khả năng Vることができますか (Bài 9) → 「はい、少し弾くことができます。」",
+                  "audioText": "鈴木さんはピアノを弾くことができますか。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "examId": "N5_4",
+      "level": "N5",
+      "title": "Đề 4 · Tổng ôn N5 (Cho nhận, Điều kiện & Giải thích)",
+      "subtitle": "Đề độc lập số 4 · Trọng tâm Minna Bài 10–14 (～んです, ～ながら, あげます/くれます, ～たら/と)",
+      "timeHint": "25 phút",
+      "passPct": 80,
+      "sections": [
+        {
+          "id": "vocab",
+          "title": "Phần 1 · 文字・語彙 (Chữ Hán & Từ vựng)",
+          "desc": "Kiểm tra cách đọc Kanji, mặt chữ và dùng từ tổng hợp N5 (Bài 10–14).",
+          "mondais": [
+            {
+              "id": "n5_4_m1",
+              "title": "問題1 · 漢字読み (Chọn cách đọc đúng của chữ Hán gạch chân)",
+              "questions": [
+                {
+                  "id": "n5_4_q1",
+                  "promptHtml": "あしたは　たいせつな　<u>約束</u>が　ありますから、おくれては　いけません。",
+                  "opts": [
+                    "やくそく",
+                    "にもつ",
+                    "しゅくだい",
+                    "せつめい"
+                  ],
+                  "ans": 0,
+                  "vi": "Ngày mai có cuộc hẹn quan trọng nên không được phép đến muộn.",
+                  "exp": "約束 đọc là やくそく (lời hứa, cuộc hẹn) (Bài 10)."
+                },
+                {
+                  "id": "n5_4_q2",
+                  "promptHtml": "にほんの　<u>小学生</u>は、まいにち　あるいて　がっこうへ　いきます。",
+                  "opts": [
+                    "ちゅうがくせい",
+                    "しょうがくせい",
+                    "こうこうせい",
+                    "だいがくせい"
+                  ],
+                  "ans": 1,
+                  "vi": "Học sinh tiểu học ở Nhật mỗi ngày đều đi bộ đến trường.",
+                  "exp": "小学生 đọc là しょうがくせい (học sinh tiểu học) (Bài 13)."
+                }
+              ]
+            },
+            {
+              "id": "n5_4_m2",
+              "title": "問題2 · 表記 (Chọn chữ Hán đúng cho phần gạch chân)",
+              "questions": [
+                {
+                  "id": "n5_4_q3",
+                  "promptHtml": "この　おおきい　<u>にもつ</u>を　２かいの　へやまで　はこんで　ください。",
+                  "opts": [
+                    "荷物",
+                    "動物",
+                    "飲み物",
+                    "食べ物"
+                  ],
+                  "ans": 0,
+                  "vi": "Xin hãy mang hành lý lớn này lên tận căn phòng tầng 2.",
+                  "exp": "荷物 (にもつ) là 'hành lý' (Bài 10)."
+                },
+                {
+                  "id": "n5_4_q4",
+                  "promptHtml": "<u>てんき</u>が　いいですから、きょうは　こうえんで　ひるごはんを　たべましょう。",
+                  "opts": [
+                    "空気",
+                    "電気",
+                    "元気",
+                    "天気"
+                  ],
+                  "ans": 3,
+                  "vi": "Vì thời tiết đẹp nên hôm nay chúng ta hãy ăn trưa ở công viên nhé.",
+                  "exp": "天気 (てんき) là 'thời tiết' (Bài 6 & Kanji N5). 元気 là khỏe mạnh, 電気 là điện."
+                }
+              ]
+            },
+            {
+              "id": "n5_4_m3",
+              "title": "問題3 · 文脈規定 (Chọn từ vựng phù hợp nhất điền vào chỗ trống)",
+              "questions": [
+                {
+                  "id": "n5_4_q5",
+                  "promptHtml": "この　おさらは　ふたつとも　とても　きれいですね。（　　　）　かいたいです。",
+                  "opts": [
+                    "りょうほう",
+                    "はんぶん",
+                    "いじょう",
+                    "ひとつ"
+                  ],
+                  "ans": 0,
+                  "vi": "Hai cái đĩa này cái nào cũng đẹp quá nhỉ. Tôi muốn mua cả hai.",
+                  "exp": "両方 (りょうほう) nghĩa là 'cả hai, hai bên' (Bài 14)."
+                },
+                {
+                  "id": "n5_4_q6",
+                  "promptHtml": "あさ　コンビニの　（　　　）で　おかねを　ひきだしました。",
+                  "opts": [
+                    "ATM",
+                    "ドア",
+                    "シャワー",
+                    "メール"
+                  ],
+                  "ans": 0,
+                  "vi": "Buổi sáng tôi đã rút tiền ở cây ATM của cửa hàng tiện lợi.",
+                  "exp": "ATM (エーティーエム) là cây rút tiền; 引き出す là rút tiền (Bài 10)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_reading",
+          "title": "Phần 2 · 文法・読解 (Ngữ pháp & Đọc hiểu)",
+          "desc": "Kiểm tra ngữ pháp Minna N5 (～ながら, ～てくれます, ～たら, ～と思います, ～んです), sắp xếp ★ và đọc hiểu.",
+          "mondais": [
+            {
+              "id": "n5_4_m4",
+              "title": "問題4 · 文の文法１ (Chọn ngữ pháp đúng nhất)",
+              "questions": [
+                {
+                  "id": "n5_4_q7",
+                  "promptHtml": "わたしは　いつも　ラジオを　（　　　）ながら、あさごはんを　つくります。",
+                  "opts": [
+                    "きく",
+                    "きいて",
+                    "きき",
+                    "きいた"
+                  ],
+                  "ans": 2,
+                  "vi": "Tôi luôn vừa nghe radio vừa nấu bữa sáng.",
+                  "exp": "Cấu trúc V1ます (bỏ ます) + ながら + V2 (Vừa làm V1 vừa làm V2): 聞きながら (Bài 13)."
+                },
+                {
+                  "id": "n5_4_q8",
+                  "promptHtml": "わたしが　みちに　まよった　とき、やさしい　おばあさんが　みちを　おしえて（　　　）。",
+                  "opts": [
+                    "あげました",
+                    "もらいました",
+                    "くれました",
+                    "しました"
+                  ],
+                  "ans": 2,
+                  "vi": "Khi tôi bị lạc đường, một bà cụ tốt bụng đã chỉ đường cho tôi.",
+                  "exp": "Người khác làm ơn cho mình (chủ ngữ là người đó が) dùng ～てくれます (Bài 14)."
+                },
+                {
+                  "id": "n5_4_q9",
+                  "promptHtml": "テストが　（　　　）、すぐ　友だちと　旅行に　いく　つもりです。",
+                  "opts": [
+                    "おわったら",
+                    "おわると",
+                    "おわるなら",
+                    "おわってからまで"
+                  ],
+                  "ans": 0,
+                  "vi": "Sau khi kỳ thi kết thúc, tôi định đi du lịch cùng bạn ngay.",
+                  "exp": "Vた + ら diễn tả hành động xảy ra sau khi điều kiện hoàn tất (Sau khi kết thúc kỳ thi) (Bài 14)."
+                }
+              ]
+            },
+            {
+              "id": "n5_4_m5",
+              "title": "問題5 · 文の文法２ (Sắp xếp cụm từ và chọn từ nằm ở vị trí dấu sao ★)",
+              "questions": [
+                {
+                  "id": "n5_4_q10",
+                  "promptHtml": "どうして　きのう　＿＿＿　＿＿＿　★　＿＿＿　のですか。",
+                  "opts": [
+                    "やすんだ",
+                    "かいしゃを",
+                    "かぜを",
+                    "ひいて"
+                  ],
+                  "ans": 1,
+                  "starComplete": "かぜを　ひいて　<b>[★ かいしゃを]</b>　やすんだ",
+                  "vi": "Tại sao hôm qua bạn bị cảm rồi nghỉ làm vậy?",
+                  "exp": "Thứ tự: かぜを (bị cảm) → ひいて → ★ かいしゃを (công ty) → やすんだ + のですか (Bài 10 · ～んです)."
+                },
+                {
+                  "id": "n5_4_q11",
+                  "promptHtml": "わたしは　あしたの　テストは　＿＿＿　＿＿＿　★　＿＿＿　と　おもいます。",
+                  "opts": [
+                    "あまり",
+                    "むずかしく",
+                    "ない",
+                    "だろう"
+                  ],
+                  "ans": 2,
+                  "starComplete": "あまり　むずかしく　<b>[★ ない]</b>　だろう",
+                  "vi": "Tôi nghĩ bài kiểm tra ngày mai có lẽ sẽ không khó lắm đâu.",
+                  "exp": "Thể thường trước と思います (Bài 10): あまり むずかしく ★ ない (không khó lắm)."
+                }
+              ]
+            },
+            {
+              "id": "n5_4_m6",
+              "title": "問題6 · 読解 (Đọc đoạn văn ngắn và trả lời câu hỏi)",
+              "passages": [
+                {
+                  "id": "n5_4_p1",
+                  "title": "Bài đọc 1 · Món quà từ người bạn Nhật",
+                  "text": "　きのう、にほんじんの　友だちの　たかはしさんが　わたしに　にほんの　クッキーを　くれました。わたしが　いつも　にほんごの　べんきょうを　がんばっているから、プレゼントして　くれたそうです。\n　ばんごはんを　たべた　あとで、かぞくと　いっしょに　デザートとして　たべました。あまくて　とても　おいしかったです。こんど　ベトナムの　おちゃを　たかはしさんに　あげようと　おもいます。",
+                  "vi": "Hôm qua người bạn Nhật là anh Takahashi đã tặng cho tôi bánh quy Nhật Bản. Nghe nói vì tôi luôn cố gắng học tiếng Nhật nên anh ấy đã tặng quà cho tôi. Sau khi ăn tối xong, tôi đã ăn cùng gia đình như món tráng miệng. Bánh ngọt và rất ngon. Lần tới tôi định sẽ tặng trà Việt Nam cho anh Takahashi.",
+                  "questions": [
+                    {
+                      "id": "n5_4_q12",
+                      "promptHtml": "たかはしさんは　「わたし」に　なにを　くれましたか。",
+                      "opts": [
+                        "ベトナムの　おちゃ",
+                        "にほんの　クッキー",
+                        "にほんごの　ほん",
+                        "おいしい　ばんごはん"
+                      ],
+                      "ans": 1,
+                      "vi": "Anh Takahashi đã tặng gì cho 'tôi'?",
+                      "exp": "Câu đầu: 「たかはしさんが　わたしに　にほんの　クッキーを　くれました。」"
+                    },
+                    {
+                      "id": "n5_4_q13",
+                      "promptHtml": "「わたし」は　こんど　たかはしさんに　なにを　あげたいですか。",
+                      "opts": [
+                        "ベトナムの　おちゃ",
+                        "にほんの　クッキー",
+                        "かわいい　ゆびわ",
+                        "あたらしい　はんこ"
+                      ],
+                      "ans": 0,
+                      "vi": "Lần tới 'tôi' muốn tặng gì cho anh Takahashi?",
+                      "exp": "Câu cuối: 「こんど　ベトナムの　おちゃを　たかはしさんに　あげようと　おもいます。」"
+                    }
+                  ]
+                },
+                {
+                  "id": "n5_4_p2",
+                  "title": "Bài đọc 2 · Tin nhắn gửi anh Minh",
+                  "text": "ミンさん\n\nきょうの　ごご　３じに　わたしの　へやで　しゅくだいを　いっしょに　しませんか。ちょっと　わからない　かんじが　たくさん　あるんです。\nもし　じかんが　あったら、３じまえに　えきの　まえの　コンビニで　のみものを　かってから　きて　ください。おかねは　あとで　わたしが　はらいます。\n\nさとう",
+                  "vi": "Anh Minh ơi,\n3 giờ chiều nay chúng ta cùng làm bài tập về nhà ở phòng tôi nhé? Tôi có hơi nhiều chữ Hán không hiểu. Nếu anh có thời gian, trước 3 giờ xin anh hãy mua đồ uống ở cửa hàng tiện lợi trước ga rồi hãy đến nhé. Tiền thì lát nữa tôi sẽ trả.\nSato",
+                  "questions": [
+                    {
+                      "id": "n5_4_q14",
+                      "promptHtml": "さとうさんは　どうして　ミンさんと　いっしょに　しゅくだいを　したいですか。",
+                      "opts": [
+                        "のみものが　ほしいから",
+                        "わからない　かんじが　たくさん　あるから",
+                        "ミンさんの　へやへ　いきたいから",
+                        "コンビニで　アルバイトを　するから"
+                      ],
+                      "ans": 1,
+                      "vi": "Tại sao anh Sato muốn làm bài tập cùng anh Minh?",
+                      "exp": "Trong tin nhắn ghi: 「ちょっと　わからない　かんじが　たくさん　あるんです。」"
+                    },
+                    {
+                      "id": "n5_4_q15",
+                      "promptHtml": "ミンさんは　さとうさんの　へやへ　いく　まえに、なにを　しますか。",
+                      "opts": [
+                        "コンビニで　のみものを　かいます",
+                        "えきで　さとうさんに　おかねを　はらいます",
+                        "としょかんで　かんじを　しらべます",
+                        "うちで　しゅくだいを　おわらせます"
+                      ],
+                      "ans": 0,
+                      "vi": "Trước khi đến phòng anh Sato, anh Minh sẽ làm gì?",
+                      "exp": "Anh Sato nhờ: 「コンビニで　のみものを　かってから　きて　ください。」"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "listening",
+          "title": "Phần 3 · 聴解 (Nghe hiểu JLPT N5)",
+          "desc": "Nghe hiểu hội thoại giải thích lý do, cho nhận, điều kiện và phản xạ nhanh N5.",
+          "mondais": [
+            {
+              "id": "n5_4_m7",
+              "title": "問題7 · 課題理解・ポイント理解 (Nghe hiểu hội thoại)",
+              "questions": [
+                {
+                  "id": "n5_4_q16",
+                  "promptHtml": "男の人は　どうして　アルバイトに　おくれましたか。",
+                  "audioKey": "n5_4_l1",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "ワンさん、遅かったですね。どうしたんですか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "すみません。朝、雨が降っていたからバスに乗ったんですが、道が混んでいて遅れてしまったんです。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "そうですか。大変でしたね。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "男の人はどうして遅れましたか。"
+                    }
+                  ],
+                  "opts": [
+                    "あさ　おそく　おきたから",
+                    "バスが　みちで　こんでいて　おくれたから",
+                    "かさを　わすれて　とりにかえったから",
+                    "でんしゃが　とまったから"
+                  ],
+                  "ans": 1,
+                  "vi": "Tại sao người nam lại đến muộn?",
+                  "exp": "Anh ấy giải thích: 「バスに乗ったんですが、道が混んでいて遅れてしまったんです。」 (Đường đông nên xe buýt bị trễ).",
+                  "audioText": "ワンさん、遅かったですね。どうしたんですか。 すみません。朝、雨が降っていたからバスに乗ったんですが、道が混んでいて遅れてしまったんです。 そうですか。大変でしたね。 男の人はどうして遅れましたか。"
+                },
+                {
+                  "id": "n5_4_q17",
+                  "promptHtml": "女の人は　どうやって　おかねを　はらいますか。",
+                  "audioKey": "n5_4_l2",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "すみません、このケーキは全部でいくらですか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "680円です。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "あの、一万円札しかないんですが、大丈夫ですか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "はい、大丈夫ですよ。おつりは9320円ですね。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "女の人は何で払いますか。"
+                    }
+                  ],
+                  "opts": [
+                    "こぜに",
+                    "せんえんさつ",
+                    "いちまんえんさつ",
+                    "クレジットカード"
+                  ],
+                  "ans": 2,
+                  "vi": "Người nữ trả tiền bằng gì?",
+                  "exp": "Cô ấy nói: 「一万円札しかないんですが」 (Chỉ có tờ 10.000 yên) và nhân viên đồng ý thối lại 9.320 yên.",
+                  "audioText": "すみません、このケーキは全部でいくらですか。 680円です。 あの、一万円札しかないんですが、大丈夫ですか。 はい、大丈夫ですよ。おつりは9320円ですね。 女の人は何で払いますか。"
+                },
+                {
+                  "id": "n5_4_q18",
+                  "promptHtml": "女の人は　これから　なにを　しますか。",
+                  "audioKey": "n5_4_l3",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "あ、宅配便が届きましたよ。ここにサインか、はんこをお願いします。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "えっと、はんこが机の引き出しにないですね。ペンでサインをしてもいいですか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "はい、サインで結構です。こちらにどうぞ。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "女の人はこれから何をしますか。"
+                    }
+                  ],
+                  "opts": [
+                    "つくえから　はんこを　だします",
+                    "ペンで　サインを　します",
+                    "宅配便の　おかねを　はらいます",
+                    "メモを　かきます"
+                  ],
+                  "ans": 1,
+                  "vi": "Người nữ ngay sau đây sẽ làm gì?",
+                  "exp": "Không tìm thấy con dấu nên cô ấy hỏi ký tên bằng bút (ペンでサイン) và nhân viên đồng ý.",
+                  "audioText": "あ、宅配便が届きましたよ。ここにサインか、はんこをお願いします。 えっと、はんこが机の引き出しにないですね。ペンでサインをしてもいいですか。 はい、サインで結構です。こちらにどうぞ。 女の人はこれから何をしますか。"
+                }
+              ]
+            },
+            {
+              "id": "n5_4_m8",
+              "title": "問題8 · 即時応答 (Nghe câu hỏi và chọn câu đáp tự nhiên nhất)",
+              "questions": [
+                {
+                  "id": "n5_4_q19",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n5_4_l4",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "重い荷物ですね。私が持ちましょうか。"
+                    }
+                  ],
+                  "opts": [
+                    "すみません、ありがとうございます。お願いします。",
+                    "いいえ、持ってはいけません。",
+                    "はい、重くなかったですよ。"
+                  ],
+                  "ans": 0,
+                  "vi": "Nữ: Hành lý nặng nhỉ. Để tôi xách giúp bạn nhé? → Xin lỗi, cảm ơn bạn. Nhờ bạn nhé.",
+                  "exp": "Đáp lại đề nghị giúp đỡ ～ましょうか một cách lịch sự.",
+                  "audioText": "重い荷物ですね。私が持ちましょうか。"
+                },
+                {
+                  "id": "n5_4_q20",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n5_4_l5",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "日本語の勉強はどうですか。"
+                    }
+                  ],
+                  "opts": [
+                    "漢字は難しいですが、とても面白いです。",
+                    "はい、明日勉強しました。",
+                    "いいえ、日本語ではありません。"
+                  ],
+                  "ans": 0,
+                  "vi": "Nam: Việc học tiếng Nhật thế nào rồi? → Kanji hơi khó nhưng rất thú vị.",
+                  "exp": "Đáp lại câu hỏi cảm nhận 「～はどうですか」 tự nhiên chuẩn N5.",
+                  "audioText": "日本語の勉強はどうですか。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "N4": [
+    {
+      "level": "N4",
+      "title": "Đề thi vượt cấp JLPT N4",
+      "subtitle": "Đề thi độc lập chuẩn JLPT N4 · Bám sát 12 thể động từ, Bài 26–50 & Kanji N4",
+      "timeHint": "30 phút",
+      "passPct": 80,
+      "sections": [
+        {
+          "id": "vocab",
+          "title": "Phần 1 · 文字・語彙 (Chữ Hán & Từ vựng)",
+          "desc": "Kiểm tra đọc/viết Kanji N4 và dùng từ trong ngữ cảnh Minna Bài 26–50.",
+          "mondais": [
+            {
+              "id": "n4_m1",
+              "title": "問題1 · 漢字読み (Chọn cách đọc đúng của chữ Hán gạch chân)",
+              "questions": [
+                {
+                  "id": "n4_q1",
+                  "promptHtml": "来月、自動車を作る<u>工場</u>を見学する予定です。",
+                  "opts": [
+                    "こうじょう",
+                    "こうえん",
+                    "びょういん",
+                    "ぎんこう"
+                  ],
+                  "ans": 0,
+                  "vi": "Tháng tới chúng tôi dự định đi tham quan nhà máy sản xuất ô tô.",
+                  "exp": "工場 đọc là こうじょう (nhà máy, phân xưởng) (Bài 36)."
+                },
+                {
+                  "id": "n4_q2",
+                  "promptHtml": "今日の午後、家に<u>宅配便</u>が届くことになっています。",
+                  "opts": [
+                    "せつめいしょ",
+                    "たくはいびん",
+                    "うんどうかい",
+                    "よていひょう"
+                  ],
+                  "ans": 1,
+                  "vi": "Chiều nay bưu phẩm chuyển phát nhanh sẽ được giao tới nhà.",
+                  "exp": "宅配便 đọc là たくはいびん (dịch vụ chuyển phát tận nhà) (Bài 46)."
+                }
+              ]
+            },
+            {
+              "id": "n4_m2",
+              "title": "問題2 · 表記 (Chọn chữ Hán đúng cho phần gạch chân)",
+              "questions": [
+                {
+                  "id": "n4_q3",
+                  "promptHtml": "授業が終わってから、家で今日習った文法を<u>ふくしゅう</u>します。",
+                  "opts": [
+                    "予習",
+                    "習慣",
+                    "練習",
+                    "復習"
+                  ],
+                  "ans": 3,
+                  "vi": "Sau khi tan học, tôi ôn lại ngữ pháp đã học hôm nay ở nhà.",
+                  "exp": "復習 (ふくしゅう) nghĩa là 'ôn tập bài đã học'. 予習 (よしゅう) là 'chuẩn bị bài mới' (Bài 30)."
+                },
+                {
+                  "id": "n4_q4",
+                  "promptHtml": "この新しい<u>きかい</u>の使い方は、説明書に詳しく書いてあります。",
+                  "opts": [
+                    "機械",
+                    "家具",
+                    "設備",
+                    "書類"
+                  ],
+                  "ans": 0,
+                  "vi": "Cách sử dụng chiếc máy mới này được viết chi tiết trong sách hướng dẫn.",
+                  "exp": "機械 (きかい) là 'máy móc'. 家具 (đồ nội thất), 設備 (thiết bị), 書類 (tài liệu) (Bài 31–33)."
+                }
+              ]
+            },
+            {
+              "id": "n4_m3",
+              "title": "問題3 · 文脈規定 (Chọn từ vựng phù hợp nhất điền vào chỗ trống)",
+              "questions": [
+                {
+                  "id": "n4_q5",
+                  "promptHtml": "電車が止まってしまいましたから、約束の時間に（　　　）かもしれません。",
+                  "opts": [
+                    "合格しない",
+                    "片付かない",
+                    "間に合わない",
+                    "届かない"
+                  ],
+                  "ans": 2,
+                  "vi": "Vì tàu điện dừng chạy rồi nên có lẽ sẽ không kịp giờ hẹn.",
+                  "exp": "間に合います (まにあいます) là 'kịp giờ' (Bài 26–27)."
+                },
+                {
+                  "id": "n4_q6",
+                  "promptHtml": "このスープはちょっと味が（　　　）ので、お湯を少し入れてください。",
+                  "opts": [
+                    "厳しい",
+                    "濃い",
+                    "十分な",
+                    "複雑な"
+                  ],
+                  "ans": 1,
+                  "vi": "Món súp này vị hơi đậm/mặn quá nên hãy cho thêm một chút nước nóng.",
+                  "exp": "濃い (こい) là 'đậm, đặc, mặn' (Bài 44)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_reading",
+          "title": "Phần 2 · 文法・読解 (Ngữ pháp & Đọc hiểu)",
+          "desc": "Kiểm tra ngữ pháp Minna N4 (ておく, 受身, ば～ほど, 敬語), sắp xếp ★ và đọc hiểu.",
+          "mondais": [
+            {
+              "id": "n4_m4",
+              "title": "問題4 · 文の文法１ (Chọn mẫu ngữ pháp đúng nhất)",
+              "questions": [
+                {
+                  "id": "n4_q7",
+                  "promptHtml": "明日お客様がいらっしゃいますから、会議室の机をきれいに拭いて（　　　）。",
+                  "opts": [
+                    "あります",
+                    "おきます",
+                    "しまいます",
+                    "みます"
+                  ],
+                  "ans": 1,
+                  "vi": "Vì ngày mai có khách đến nên tôi lau sẵn bàn phòng họp cho sạch sẽ.",
+                  "exp": "Vておきます diễn tả hành động làm sẵn để chuẩn bị cho việc sắp tới (Bài 30)."
+                },
+                {
+                  "id": "n4_q8",
+                  "promptHtml": "この古いお寺は、300年前に有名な職人（　　　）建てられました。",
+                  "opts": [
+                    "によって",
+                    "のために",
+                    "について",
+                    "のとおりに"
+                  ],
+                  "ans": 0,
+                  "vi": "Ngôi chùa cổ này được xây dựng bởi một nghệ nhân nổi tiếng cách đây 300 năm.",
+                  "exp": "Trong câu bị động sáng tạo/xây dựng tác phẩm (歴史的建造物), tác nhân thực hiện dùng ～によって (Bài 37)."
+                },
+                {
+                  "id": "n4_q9",
+                  "promptHtml": "社長、あちらのお部屋でコーヒーを（　　　）か。",
+                  "opts": [
+                    "いただきます",
+                    "まいります",
+                    "召し上がります",
+                    "おります"
+                  ],
+                  "ans": 2,
+                  "vi": "Thưa Giám đốc, ngài có dùng cà phê ở căn phòng đằng kia không ạ?",
+                  "exp": "召し上がります là Tôn kính ngữ (尊敬語) của 食べます / 飲みます dùng cho cấp trên (Bài 49)."
+                }
+              ]
+            },
+            {
+              "id": "n4_m5",
+              "title": "問題5 · 文の文法２ (Sắp xếp cụm từ và chọn từ nằm ở vị trí dấu sao ★)",
+              "questions": [
+                {
+                  "id": "n4_q10",
+                  "promptHtml": "日本語が　＿＿＿　＿＿＿　★　＿＿＿　練習しています。",
+                  "opts": [
+                    "ように",
+                    "毎日",
+                    "上手に",
+                    "話せる"
+                  ],
+                  "ans": 0,
+                  "starComplete": "上手に　話せる　<b>[★ ように]</b>　毎日",
+                  "vi": "Để có thể nói tiếng Nhật giỏi hơn, tôi luyện tập mỗi ngày.",
+                  "exp": "Mẫu mục đích V khả năng + ように (Bài 36). Thứ tự: 上手に → 話せる → ★ ように → 毎日."
+                },
+                {
+                  "id": "n4_q11",
+                  "promptHtml": "日本語は　＿＿＿　＿＿＿　★　＿＿＿　なります。",
+                  "opts": [
+                    "勉強すれば",
+                    "おもしろく",
+                    "勉強する",
+                    "ほど"
+                  ],
+                  "ans": 3,
+                  "starComplete": "勉強すれば　勉強する　<b>[★ ほど]</b>　おもしろく",
+                  "vi": "Tiếng Nhật càng học thì càng trở nên thú vị.",
+                  "exp": "Cấu trúc tăng tiến: Vば Vる ほど ～くなります (Càng... càng...) (Bài 35)."
+                }
+              ]
+            },
+            {
+              "id": "n4_m6",
+              "title": "問題6 · 読解 (Đọc bài viết / email và trả lời câu hỏi)",
+              "passages": [
+                {
+                  "id": "n4_p1",
+                  "title": "Bài đọc 1 · Email công việc dùng Kính ngữ (Bài 48–50)",
+                  "text": "山田課長\n\nお疲れ様です。営業部のタンです。\n昨日は工場の研修に参加させていただき、ありがとうございました。新しい製品の説明書は課長の机の上に置いてありますので、お時間のあるときにご覧ください。\nまた、午後3時に課長のお部屋へうかがってもよろしいでしょうか。お返事をお待ちしております。",
+                  "vi": "Trưởng phòng Yamada,\nTôi là Tân ở phòng Kinh doanh. Cảm ơn anh hôm qua đã cho phép tôi tham gia buổi tập huấn tại nhà máy. Sách hướng dẫn sản phẩm mới đã được đặt sẵn trên bàn của anh, xin mời anh xem khi có thời gian. Ngoài ra, lúc 3 giờ chiều tôi xin phép đến phòng của anh có được không ạ? Tôi xin phép chờ hồi âm của anh.",
+                  "questions": [
+                    {
+                      "id": "n4_q12",
+                      "promptHtml": "新しい製品の説明書はどこにありますか。",
+                      "opts": [
+                        "工場の中にあります",
+                        "タンさんの机の上にあります",
+                        "課長の机の上にあります",
+                        "研修の部屋に忘れました"
+                      ],
+                      "ans": 2,
+                      "vi": "Sách hướng dẫn sản phẩm mới đang ở đâu?",
+                      "exp": "Trong email ghi: 「新しい製品の説明書は課長の机の上に置いてあります」 (đã đặt sẵn trên bàn trưởng phòng)."
+                    },
+                    {
+                      "id": "n4_q13",
+                      "promptHtml": "タンさんは午後3時に何をしたいですか。",
+                      "opts": [
+                        "工場を見学したいです",
+                        "課長の部屋へ行きたいです",
+                        "説明書を買いに行きたいです",
+                        "会社から帰りたいです"
+                      ],
+                      "ans": 1,
+                      "vi": "Lúc 3 giờ chiều anh Tân muốn làm gì?",
+                      "exp": "うかがいます là khiêm nhường ngữ của 行きます / 聞きます. 「課長のお部屋へうかがってもよろしいでしょうか」 = xin phép đến phòng trưởng phòng."
+                    }
+                  ]
+                },
+                {
+                  "id": "n4_p2",
+                  "title": "Bài đọc 2 · Sức khỏe và thói quen ăn uống",
+                  "text": "　最近、会社員の中で健康を気にする人が増えています。私も以前は外食ばかりしていましたが、レストランの料理は味が濃くて体に悪いと聞いたので、先月から自分で和食を作るようにしています。\n　自分で作れば作るほど料理が上手になるし、お金も貯金できるようになりました。来年の夏休みには、このお金で北海道へ旅行に行くつもりです。",
+                  "vi": "Gần đây số nhân viên công ty quan tâm đến sức khỏe đang tăng lên. Trước đây tôi cũng chỉ toàn ăn ngoài, nhưng vì nghe nói đồ ăn nhà hàng vị đậm/mặn không tốt cho cơ thể, nên từ tháng trước tôi đã tập tự nấu món Nhật. Càng tự nấu nhiều thì nấu ăn càng giỏi, lại còn tiết kiệm được tiền nữa. Kỳ nghỉ hè năm sau, tôi định dùng số tiền này đi du lịch Hokkaido.",
+                  "questions": [
+                    {
+                      "id": "n4_q14",
+                      "promptHtml": "筆者はどうして自分で和食を作るようになりましたか。",
+                      "opts": [
+                        "レストランが遠いからです",
+                        "外食は味が濃くて体に悪いと聞いたからです",
+                        "料理の専門学校に通っているからです",
+                        "時間がたくさんあるからです"
+                      ],
+                      "ans": 1,
+                      "vi": "Tại sao tác giả lại bắt đầu tự nấu món Nhật?",
+                      "exp": "Đoạn 1: 「レストランの料理は味が濃くて体に悪いと聞いたので」 (nghe nói đồ ăn nhà hàng vị đậm và không tốt cho sức khỏe)."
+                    },
+                    {
+                      "id": "n4_q15",
+                      "promptHtml": "筆者は貯金したお金で何をする予定ですか。",
+                      "opts": [
+                        "新しい家具を買います",
+                        "レストランを開きます",
+                        "北海道へ旅行に行きます",
+                        "カメラを買います"
+                      ],
+                      "ans": 2,
+                      "vi": "Tác giả dự định làm gì với số tiền tiết kiệm được?",
+                      "exp": "Câu cuối: 「来年の夏休みには、このお金で北海道へ旅行に行くつもりです。」"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "listening",
+          "title": "Phần 3 · 聴解 (Nghe hiểu JLPT N4)",
+          "desc": "Nghe đoạn hội thoại N4 và chọn đáp án đúng.",
+          "mondais": [
+            {
+              "id": "n4_m7",
+              "title": "問題7 · 課題理解・ポイント理解 (Nghe hiểu hội thoại)",
+              "questions": [
+                {
+                  "id": "n4_q16",
+                  "promptHtml": "二人はこれからまず何をしますか。",
+                  "audioKey": "n4_l1",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "新しい棚の家具が届きましたね。どうやって組み立てましょうか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "部品が多いから、説明書に書いてあるとおりに作ったほうがいいですね。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "そうですね。じゃあ、まず私が説明書を読みますから、部品を出してくれますか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "わかりました。そうしましょう。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "男の人はこれからまず何をしますか。"
+                    }
+                  ],
+                  "opts": [
+                    "説明書を読みます",
+                    "部品を出します",
+                    "棚を掃除します",
+                    "お店に電話します"
+                  ],
+                  "ans": 1,
+                  "vi": "Người nam bây giờ sẽ làm gì trước tiên?",
+                  "exp": "Người nữ bảo: 「まず私が説明書を読みますから、部品を出してくれますか」 → người nam đồng ý sẽ lấy các linh kiện (部品) ra.",
+                  "audioText": "新しい棚の家具が届きましたね。どうやって組み立てましょうか。 部品が多いから、説明書に書いてあるとおりに作ったほうがいいですね。 そうですね。じゃあ、まず私が説明書を読みますから、部品を出してくれますか。 わかりました。そうしましょう。 男の人はこれからまず何をしますか。"
+                },
+                {
+                  "id": "n4_q17",
+                  "promptHtml": "荷物はいつ届きますか。",
+                  "audioKey": "n4_l2",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "もしもし、昨日お願いした宅配便がまだ届かないんですが。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "申し訳ございません。お調べいたします。ああ、大雪の影響で高速道路が通れず、遅れております。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "そうですか。今日中に届きますか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "はい、夕方6時までには必ずお届けいたします。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "荷物はいつ届く予定ですか。"
+                    }
+                  ],
+                  "opts": [
+                    "今日の午前中",
+                    "今日の午後3時",
+                    "今日の夕方6時までに",
+                    "明日の朝"
+                  ],
+                  "ans": 2,
+                  "vi": "Bưu phẩm dự kiến khi nào sẽ được giao tới?",
+                  "exp": "Nhân viên nói: 「夕方6時までには必ずお届けいたします。」 (Chắc chắn giao trước 6 giờ chiều hôm nay).",
+                  "audioText": "もしもし、昨日お願いした宅配便がまだ届かないんですが。 申し訳ございません。お調べいたします。ああ、大雪の影響で高速道路が通れず、遅れております。 そうですか。今日中に届きますか。 はい、夕方6時までには必ずお届けいたします。 荷物はいつ届く予定ですか。"
+                },
+                {
+                  "id": "n4_q18",
+                  "promptHtml": "女の人はどうして毎日スピーチの練習をしていますか。",
+                  "audioKey": "n4_l3",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "ランさん、来月の日本語大会に出るそうですね。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "ええ。緊張して発表の内容を忘れないように、毎日鏡の前で練習しているんです。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "素晴らしいですね。きっといい結果が出ますよ。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "女の人はどうして毎日練習していますか。"
+                    }
+                  ],
+                  "opts": [
+                    "発表の内容を忘れないようにするため",
+                    "賞金で貯金するため",
+                    "友達と遊ぶため",
+                    "先生に怒られたから"
+                  ],
+                  "ans": 0,
+                  "vi": "Tại sao người nữ lại luyện tập mỗi ngày?",
+                  "exp": "Người nữ dùng mẫu ように (Bài 36): 「緊張して発表の内容を忘れないように、毎日鏡の前で練習しているんです。」",
+                  "audioText": "ランさん、来月の日本語大会に出るそうですね。 ええ。緊張して発表の内容を忘れないように、毎日鏡の前で練習しているんです。 素晴らしいですね。きっといい結果が出ますよ。 女の人はどうして毎日練習していますか。"
+                }
+              ]
+            },
+            {
+              "id": "n4_m8",
+              "title": "問題8 · 即時応答 (Nghe câu hỏi và chọn câu đáp lịch sự đúng chuẩn)",
+              "questions": [
+                {
+                  "id": "n4_q19",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n4_l4",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "課長、明日の会議の資料を拝見してもよろしいでしょうか。"
+                    }
+                  ],
+                  "opts": [
+                    "ええ、どうぞ見てください。",
+                    "いいえ、拝見しました。",
+                    "はい、ご覧になりました。"
+                  ],
+                  "ans": 0,
+                  "vi": "Nhân viên: Trưởng phòng ơi, tôi xin phép xem tài liệu họp ngày mai được không ạ? → Ừ, mời bạn xem đi.",
+                  "exp": "Không được dùng Khiêm nhường ngữ (拝見) để nói về chính mình hay Tôn kính ngữ (ご覧になる) cho cấp dưới; trưởng phòng đáp tự nhiên: 「ええ、どうぞ見てください。」",
+                  "audioText": "課長、明日の会議の資料を拝見してもよろしいでしょうか。"
+                },
+                {
+                  "id": "n4_q20",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n4_l5",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "あれ、このパソコン、急に動かなくなっちゃった。"
+                    }
+                  ],
+                  "opts": [
+                    "電源を一度切ってみたらどう？",
+                    "電源を切られたんですか。",
+                    "動かなくてよかったですね。"
+                  ],
+                  "ans": 0,
+                  "vi": "Nữ: Ủa, máy tính này tự nhiên ngừng chạy rồi. → Vậy thử tắt nguồn một lần xem sao?",
+                  "exp": "Vてみます (làm thử) + たらどう (thử... xem sao) là lời khuyên tự nhiên (Bài 40 & Bài 33).",
+                  "audioText": "あれ、このパソコン、急に動かなくなっちゃった。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "examId": "N4_1"
+    }
+  ],
+  "N3": [
+    {
+      "level": "N3",
+      "title": "Đề thi vượt cấp JLPT N3",
+      "subtitle": "Đề thi độc lập chuẩn JLPT N3 · Bám sát Chuyên đề Công sở, Đời sống & Văn hóa Nhật",
+      "timeHint": "30 phút",
+      "passPct": 80,
+      "sections": [
+        {
+          "id": "vocab",
+          "title": "Phần 1 · 文字・語彙 (Chữ Hán & Từ vựng)",
+          "desc": "Kiểm tra từ vựng và Kanji N3 theo 3 chuyên đề Văn phòng, Xử lý sự cố & Du lịch.",
+          "mondais": [
+            {
+              "id": "n3_m1",
+              "title": "問題1 · 漢字読み (Chọn cách đọc đúng của từ gạch chân)",
+              "questions": [
+                {
+                  "id": "n3_q1",
+                  "promptHtml": "来週の<u>打合せ</u>の日程について、メールで確認させてください。",
+                  "opts": [
+                    "うちあわせ",
+                    "といあわせ",
+                    "もうしこみ",
+                    "うけつけ"
+                  ],
+                  "ans": 0,
+                  "vi": "Xin phép xác nhận qua email về lịch trình buổi họp thảo luận tuần tới.",
+                  "exp": "打合せ (うちあわせ): cuộc họp trao đổi, thảo luận sơ bộ (Chuyên đề N3 Bài 1)."
+                },
+                {
+                  "id": "n3_q2",
+                  "promptHtml": "コピー機の<u>故障</u>が原因で、資料の印刷が間に合いませんでした。",
+                  "opts": [
+                    "しゅうり",
+                    "へんこう",
+                    "こしょう",
+                    "てつづき"
+                  ],
+                  "ans": 2,
+                  "vi": "Do sự cố hỏng hóc của máy photocopy nên việc in tài liệu đã không kịp giờ.",
+                  "exp": "故障 (こしょう): hỏng hóc, sự cố máy móc (Chuyên đề N3 Bài 2)."
+                }
+              ]
+            },
+            {
+              "id": "n3_m2",
+              "title": "問題2 · 表記 (Chọn chữ Hán đúng cho phần gạch chân)",
+              "questions": [
+                {
+                  "id": "n3_q3",
+                  "promptHtml": "旅館の<u>よやく</u>を変更したい場合は、3日前までに電話してください。",
+                  "opts": [
+                    "予約",
+                    "予定",
+                    "報告",
+                    "相談"
+                  ],
+                  "ans": 0,
+                  "vi": "Nếu muốn thay đổi việc đặt phòng lữ quán, vui lòng gọi điện trước 3 ngày.",
+                  "exp": "予約 (よやく): đặt trước (phòng, vé, chỗ ngồi) (Chuyên đề N3 Bài 3)."
+                },
+                {
+                  "id": "n3_q4",
+                  "promptHtml": "パスポートをなくしてしまったので、大使館で再発行の<u>てつづき</u>をした。",
+                  "opts": [
+                    "確認",
+                    "手続き",
+                    "対応",
+                    "紛失"
+                  ],
+                  "ans": 1,
+                  "vi": "Vì làm mất hộ chiếu nên tôi đã làm thủ tục cấp lại tại đại sứ quán.",
+                  "exp": "手続き (てつづき): thủ tục hành chính, giấy tờ (Chuyên đề N3 Bài 2)."
+                }
+              ]
+            },
+            {
+              "id": "n3_m3",
+              "title": "問題3 · 文脈規定 (Chọn từ vựng phù hợp nhất điền vào chỗ trống)",
+              "questions": [
+                {
+                  "id": "n3_q5",
+                  "promptHtml": "メールを送るときは、相手が内容をすぐ理解できるように、わかりやすい（　　　）をつけるべきだ。",
+                  "opts": [
+                    "景色",
+                    "返金",
+                    "件名",
+                    "温泉"
+                  ],
+                  "ans": 2,
+                  "vi": "Khi gửi email, nên đặt tiêu đề dễ hiểu để đối phương nắm bắt nội dung ngay.",
+                  "exp": "件名 (けんめい): dòng tiêu đề (subject) của email/văn bản (Chuyên đề N3 Bài 1)."
+                },
+                {
+                  "id": "n3_q6",
+                  "promptHtml": "京都には、数百年の歴史を持つ（　　　）的な建物や祭りが数多く残っている。",
+                  "opts": [
+                    "伝統",
+                    "担当",
+                    "修理",
+                    "連絡"
+                  ],
+                  "ans": 0,
+                  "vi": "Ở Kyoto còn lưu giữ rất nhiều công trình và lễ hội mang tính truyền thống có lịch sử hàng trăm năm.",
+                  "exp": "伝統 (でんとう): truyền thống lâu đời (Chuyên đề N3 Bài 3)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_reading",
+          "title": "Phần 2 · 文法・読解 (Ngữ pháp & Đọc hiểu)",
+          "desc": "Kiểm tra ngữ pháp N3 (おかげで/せいで, とおりに, ことになる, だけでなく), sắp xếp ★ và đọc hiểu.",
+          "mondais": [
+            {
+              "id": "n3_m4",
+              "title": "問題4 · 文の文法１ (Chọn mẫu ngữ pháp đúng nhất)",
+              "questions": [
+                {
+                  "id": "n3_q7",
+                  "promptHtml": "先輩が丁寧に指導してくれた（　　　）、一人で顧客への対応ができるようになりました。",
+                  "opts": [
+                    "せいで",
+                    "おかげで",
+                    "かわりに",
+                    "だけでなく"
+                  ],
+                  "ans": 1,
+                  "vi": "Nhờ tiền bối chỉ bảo tận tình mà tôi đã có thể tự mình xử lý ứng đối với khách hàng.",
+                  "exp": "～おかげで diễn tả nguyên nhân đem lại kết quả tốt (khác với ～せいで cho kết quả xấu) (N3 Bài 1)."
+                },
+                {
+                  "id": "n3_q8",
+                  "promptHtml": "案内メールに書いてあった（　　　）操作したら、すぐにチケットの予約ができた。",
+                  "opts": [
+                    "ついでに",
+                    "うちに",
+                    "とおりに",
+                    "かわりに"
+                  ],
+                  "ans": 2,
+                  "vi": "Khi thao tác đúng theo hướng dẫn viết trong email thông báo, tôi đã đặt được vé ngay.",
+                  "exp": "～とおりに / ～どおりに nghĩa là 'đúng như / y theo' (N3 Bài 2)."
+                },
+                {
+                  "id": "n3_q9",
+                  "promptHtml": "社内の規則が新しくなり、来月から出張の前に必ず上司へ相談する（　　　）。",
+                  "opts": [
+                    "ことになった",
+                    "ようにした",
+                    "ものだ",
+                    "ほかない"
+                  ],
+                  "ans": 0,
+                  "vi": "Quy định công ty mới thay đổi, từ tháng sau quy định sẽ phải trao đổi trước với cấp trên trước khi đi công tác.",
+                  "exp": "～ことになった diễn tả một quyết định/quy định mang tính tổ chức, khách quan (N3 Bài 1)."
+                }
+              ]
+            },
+            {
+              "id": "n3_m5",
+              "title": "問題5 · 文の文法２ (Sắp xếp cụm từ và chọn từ nằm ở vị trí dấu sao ★)",
+              "questions": [
+                {
+                  "id": "n3_q10",
+                  "promptHtml": "報告書の件名は、内容が　＿＿＿　＿＿＿　★　＿＿＿　書きます。",
+                  "opts": [
+                    "ように",
+                    "わかりやすい",
+                    "工夫して",
+                    "ひと目で"
+                  ],
+                  "ans": 0,
+                  "starComplete": "ひと目で　わかりやすい　<b>[★ ように]</b>　工夫して",
+                  "vi": "Tiêu đề báo cáo được viết khéo léo sao cho nhìn thoáng qua là dễ hiểu ngay nội dung.",
+                  "exp": "Thứ tự: ひと目で (trong nháy mắt) → わかりやすい (dễ hiểu) → ★ ように (để) → 工夫して (tìm cách/chú trọng) (N3 Bài 1)."
+                },
+                {
+                  "id": "n3_q11",
+                  "promptHtml": "この観光地は景色が美しい　＿＿＿　＿＿＿　★　＿＿＿　知られています。",
+                  "opts": [
+                    "だけでなく",
+                    "歴史ある",
+                    "温泉地",
+                    "としても"
+                  ],
+                  "ans": 2,
+                  "starComplete": "だけでなく　歴史ある　<b>[★ 温泉地]</b>　としても",
+                  "vi": "Địa điểm du lịch này không chỉ có cảnh sắc tuyệt đẹp mà còn nổi tiếng là vùng suối nước nóng giàu lịch sử.",
+                  "exp": "Cấu trúc ～だけでなく (không chỉ...) kết hợp danh từ bổ nghĩa 歴史ある温泉地 (N3 Bài 3)."
+                }
+              ]
+            },
+            {
+              "id": "n3_m6",
+              "title": "問題6 · 読解 (Đọc bài viết N3 và trả lời câu hỏi)",
+              "passages": [
+                {
+                  "id": "n3_p1",
+                  "title": "Bài đọc 1 · Xử lý sự cố thiết bị văn phòng (Chuyên đề Công sở)",
+                  "text": "　今朝、会議室のプロジェクターが急に故障してしまい、午後の打合せで使えなくなった。修理の担当者にすぐ問い合わせたところ、新しい部品を取り寄せるのに2日かかると言われた。\n　そのため、プロジェクターを使うかわりに、参加者のパソコンに資料のデータを送り、各自の画面を見ながら話し合うことにした。トラブルのせいで少し開始が遅れたが、結果的に予定どおり会議を終えることができた。",
+                  "vi": "Sáng nay máy chiếu trong phòng họp đột nhiên bị hỏng nên không thể dùng cho buổi thảo luận buổi chiều. Khi liên hệ hỏi ngay người phụ trách sửa chữa, tôi được báo là phải mất 2 ngày để đặt linh kiện mới. Do đó, thay vì dùng máy chiếu, chúng tôi quyết định gửi dữ liệu tài liệu vào máy tính của người tham gia để cùng nhìn màn hình trao đổi. Tuy bắt đầu hơi muộn do sự cố, nhưng kết quả là cuộc họp vẫn kết thúc đúng dự kiến.",
+                  "questions": [
+                    {
+                      "id": "n3_q12",
+                      "promptHtml": "プロジェクターはどうして今日使えませんか。",
+                      "opts": [
+                        "修理に2日かかるからです",
+                        "誰も操作の方法を知らないからです",
+                        "打合せがキャンセルになったからです",
+                        "資料のデータが消えたからです"
+                      ],
+                      "ans": 0,
+                      "vi": "Tại sao hôm nay không thể sử dụng máy chiếu?",
+                      "exp": "Bài đọc nêu: máy chiếu bị hỏng và để đặt linh kiện sửa chữa mất 2 ngày (修理の担当者に... 2日かかると言われた)."
+                    },
+                    {
+                      "id": "n3_q13",
+                      "promptHtml": "午後の打合せはどのような方法で行いましたか。",
+                      "opts": [
+                        "別の会議室へ移動して行いました",
+                        "パソコンに資料を送って各自の画面で見ました",
+                        "資料をすべて印刷して配りました",
+                        "会議を2日後に延期しました"
+                      ],
+                      "ans": 1,
+                      "vi": "Buổi họp chiều đã được tiến hành bằng cách nào?",
+                      "exp": "Câu ở đoạn 2: 「プロジェクターを使うかわりに、参加者のパソコンに資料のデータを送り、各自の画面を見ながら話し合うことにした。」"
+                    }
+                  ]
+                },
+                {
+                  "id": "n3_p2",
+                  "title": "Bài đọc 2 · Trải nghiệm Lữ quán và Suối nước nóng",
+                  "text": "　日本の観光地といえば、東京や大阪のような大都市を思い浮かべる人が多いかもしれない。しかし、地方の伝統的な旅館に泊まり、温泉に入る体験も非常に人気が高い。\n　旅館では、季節ごとの美しい景色を眺めながら、地元の食材を使った料理を楽しむことができる。忙しい日常を離れてゆっくり休みたい人にとって、温泉旅行ほど素晴らしいものはないだろう。",
+                  "vi": "Nhắc tới địa điểm du lịch Nhật Bản, có lẽ nhiều người nghĩ ngay đến các đô thị lớn như Tokyo hay Osaka. Tuy nhiên, trải nghiệm ở tại nhà trọ truyền thống (Ryokan) ở địa phương và tắm suối nước nóng (Onsen) cũng vô cùng được ưa chuộng. Tại Ryokan, vừa ngắm cảnh sắc tuyệt đẹp theo từng mùa, du khách vừa có thể thưởng thức các món ăn từ nguyên liệu địa phương.",
+                  "questions": [
+                    {
+                      "id": "n3_q14",
+                      "promptHtml": "筆者によると、伝統的な旅館では何ができますか。",
+                      "opts": [
+                        "都会のショッピングが楽しめます",
+                        "季節の景色や地元の料理が楽しめます",
+                        "無料のホテル手続きができます",
+                        "ビジネス商談が行えます"
+                      ],
+                      "ans": 1,
+                      "vi": "Theo tác giả, ở nhà trọ truyền thống Ryokan có thể làm gì?",
+                      "exp": "Đoạn 2: 「季節ごとの美しい景色を眺めながら、地元の食材を使った料理を楽しむことができる。」"
+                    },
+                    {
+                      "id": "n3_q15",
+                      "promptHtml": "この文章で筆者が最も伝えたいことは何ですか。",
+                      "opts": [
+                        "温泉旅行は休養したい人にとって非常に魅力的な体験だ",
+                        "大都市以外の観光地はあまり人気がない",
+                        "旅館の予約は半年前からする必要がある",
+                        "日本の季節は冬が一番美しい"
+                      ],
+                      "ans": 0,
+                      "vi": "Điều tác giả muốn truyền đạt nhất trong bài viết là gì?",
+                      "exp": "Câu kết đoạn 2 khẳng định giá trị nghỉ dưỡng tuyệt vời của du lịch suối nước nóng (温泉旅行ほど素晴らしいものはないだろう)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "listening",
+          "title": "Phần 3 · 聴解 (Nghe hiểu JLPT N3)",
+          "desc": "Nghe đoạn hội thoại công việc / đời sống N3 và chọn đáp án đúng.",
+          "mondais": [
+            {
+              "id": "n3_m7",
+              "title": "問題7 · 課題理解・ポイント理解 (Nghe hiểu tình huống)",
+              "questions": [
+                {
+                  "id": "n3_q16",
+                  "promptHtml": "男の人はこのあとまず何をしますか。",
+                  "audioKey": "n3_l1",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "佐藤さん、さっき取引先から連絡があって、明日の打合せの日程を変更したいそうです。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "そうですか。じゃあ、新しい日程を確認して、参加メンバー全員にメールで連絡しましょうか。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "メールの件名は『日程変更のお知らせ』にしておいてください。私は先に課長へ報告してきます。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "承知しました。すぐに対応します。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "男の人はこのあと何をしますか。"
+                    }
+                  ],
+                  "opts": [
+                    "課長へ口頭で報告する",
+                    "新しい日程を確認してメールを送る",
+                    "取引先の事務所へ行く",
+                    "企画書を作り直す"
+                  ],
+                  "ans": 1,
+                  "vi": "Người nam ngay sau đây sẽ làm gì?",
+                  "exp": "Người nam nhận nhiệm vụ: 「新しい日程を確認して、参加メンバー全員にメールで連絡しましょうか」 và đồng ý thực hiện ngay.",
+                  "audioText": "佐藤さん、さっき取引先から連絡があって、明日の打合せの日程を変更したいそうです。 そうですか。じゃあ、新しい日程を確認して、参加メンバー全員にメールで連絡しましょうか。 メールの件名は『日程変更のお知らせ』にしておいてください。私は先に課長へ報告してきます。 承知しました。すぐに対応します。 男の人はこのあと何をしますか。"
+                },
+                {
+                  "id": "n3_q17",
+                  "promptHtml": "キャンセル料金はどうなりますか。",
+                  "audioKey": "n3_l2",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "すみません、来週の金曜日から予約していた部屋をキャンセルしたいのですが。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "かしこまりました。確認いたしますと、ご宿泊の7日前まででしたら、キャンセル料はかからず全額返金となります。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "来週の金曜日ですから、ちょうど8日前ですね。よかったです。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "はい、では無料でキャンセルの手続きをいたします。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "男の人はキャンセル料を払う必要がありますか。"
+                    }
+                  ],
+                  "opts": [
+                    "全額払わなければならない",
+                    "半額だけ返金される",
+                    "無料でキャンセルできる",
+                    "手続きには1週間かかる"
+                  ],
+                  "ans": 2,
+                  "vi": "Người nam có cần phải trả phí hủy phòng không?",
+                  "exp": "Nhân viên giải thích trước 7 ngày được hoàn tiền toàn bộ, hiện còn đúng 8 ngày nên: 「無料でキャンセルの手続きをいたします。」",
+                  "audioText": "すみません、来週の金曜日から予約していた部屋をキャンセルしたいのですが。 かしこまりました。確認いたしますと、ご宿泊の7日前まででしたら、キャンセル料はかからず全額返金となります。 来週の金曜日ですから、ちょうど8日前ですね。よかったです。 はい、では無料でキャンセルの手続きをいたします。 男の人はキャンセル料を払う必要がありますか。"
+                },
+                {
+                  "id": "n3_q18",
+                  "promptHtml": "女の人は今回の旅行で一番楽しみにしていることは何ですか。",
+                  "audioKey": "n3_l3",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "週末の京都旅行、どこへ行きたいですか。有名な寺社を回りますか。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "お寺を見学するのもいいけど、私は何といっても山の中の静かな温泉にゆっくり入りたいんです。お土産はそのあとで選びましょう。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "いいですね。じゃ、温泉がある旅館を予約しましょう。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "女の人が一番楽しみにしていることは何ですか。"
+                    }
+                  ],
+                  "opts": [
+                    "古い寺社を見学すること",
+                    "友達にお土産を買うこと",
+                    "静かな温泉にゆっくり入ること",
+                    "京都の街で買い物をすること"
+                  ],
+                  "ans": 2,
+                  "vi": "Điều người phụ nữ mong đợi nhất trong chuyến đi này là gì?",
+                  "exp": "Cô ấy nói: 「私は何といっても山の中の静かな温泉にゆっくり入りたいんです。」",
+                  "audioText": "週末の京都旅行、どこへ行きたいですか。有名な寺社を回りますか。 お寺を見学するのもいいけど、私は何といっても山の中の静かな温泉にゆっくり入りたいんです。お土産はそのあとで選びましょう。 いいですね。じゃ、温泉がある旅館を予約しましょう。 女の人が一番楽しみにしていることは何ですか。"
+                }
+              ]
+            },
+            {
+              "id": "n3_m8",
+              "title": "問題8 · 即時応答 (Phản xạ hội thoại tự nhiên N3)",
+              "questions": [
+                {
+                  "id": "n3_q19",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n3_l4",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "この書類の提出期限、金曜日の午後3時までで間違いありませんか。"
+                    }
+                  ],
+                  "opts": [
+                    "ええ、そのとおりです。遅れないようにしてくださいね。",
+                    "いいえ、提出しなくてもいいと思いますか。",
+                    "はい、金曜日に故障したばかりです。"
+                  ],
+                  "ans": 0,
+                  "vi": "Nữ: Hạn nộp tài liệu này là trước 3 giờ chiều thứ Sáu có đúng không? → Đúng vậy, đừng để bị trễ nhé.",
+                  "exp": "「そのとおりです」 (Đúng như vậy) kết hợp lời nhắc nhở 「遅れないように」 rất tự nhiên trong giao tiếp công sở N3.",
+                  "audioText": "この書類の提出期限、金曜日の午後3時までで間違いありませんか。"
+                },
+                {
+                  "id": "n3_q20",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n3_l5",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "せっかく温泉に来たんだから、帰る前に名物のお土産を買っていこうよ。"
+                    }
+                  ],
+                  "opts": [
+                    "そうだね、駅の売店に寄ってから帰ろう。",
+                    "いいえ、温泉はもうキャンセルしたよ。",
+                    "うん、昨日のうちに紛失したんだ。"
+                  ],
+                  "ans": 0,
+                  "vi": "Nam: Mất công đến suối nước nóng rồi, trước khi về mua quà đặc sản đi. → Ừ nhỉ, ghé quầy bán hàng ở ga rồi về nhé.",
+                  "exp": "Đáp lại lời rủ khi đi du lịch một cách tự nhiên.",
+                  "audioText": "せっかく温泉に来たんだから、帰る前に名物のお土産を買っていこうよ。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "examId": "N3_1"
+    }
+  ],
+  "N2": [
+    {
+      "level": "N2",
+      "title": "Đề thi vượt cấp JLPT N2",
+      "subtitle": "Đề thi độc lập chuẩn JLPT N2 · Bám sát Đàm phán thương mại, Kính ngữ & Xã hội - AI",
+      "timeHint": "35 phút",
+      "passPct": 80,
+      "sections": [
+        {
+          "id": "vocab",
+          "title": "Phần 1 · 文字・語彙 (Chữ Hán & Từ vựng N2)",
+          "desc": "Kiểm tra từ vựng & Kanji thương mại, kính ngữ và công nghệ môi trường (N2 Bài 1–3).",
+          "mondais": [
+            {
+              "id": "n2_m1",
+              "title": "問題1 · 漢字読み (Chọn cách đọc đúng của từ gạch chân)",
+              "questions": [
+                {
+                  "id": "n2_q1",
+                  "promptHtml": "来週の商談に向けて、新しい<u>見積もり</u>を作成しております。",
+                  "opts": [
+                    "みつもり",
+                    "とりひき",
+                    "けいやく",
+                    "わりびき"
+                  ],
+                  "ans": 0,
+                  "vi": "Chúng tôi đang lập bảng báo giá mới hướng tới buổi đàm phán tuần tới.",
+                  "exp": "見積もり (みつもり): bảng báo giá, dự toán chi phí (N2 Bài 1)."
+                },
+                {
+                  "id": "n2_q2",
+                  "promptHtml": "企業にとって、顧客データの<u>情報漏洩</u>は信頼を失う重大な問題だ。",
+                  "opts": [
+                    "じょうほうろうえい",
+                    "しょうしこうれいか",
+                    "じんこうちのう",
+                    "さいせいかのう"
+                  ],
+                  "ans": 0,
+                  "vi": "Đối với doanh nghiệp, việc rò rỉ thông tin dữ liệu khách hàng là vấn đề nghiêm trọng làm mất lòng tin.",
+                  "exp": "情報漏洩 (じょうほうろうえい): sự rò rỉ thông tin (N2 Bài 3)."
+                }
+              ]
+            },
+            {
+              "id": "n2_m2",
+              "title": "問題2 · 表記 (Chọn chữ Hán đúng cho phần gạch chân)",
+              "questions": [
+                {
+                  "id": "n2_q3",
+                  "promptHtml": "取引先との厳しい<u>こうしょう</u>の末、ようやく条件に合意した。",
+                  "opts": [
+                    "提案",
+                    "交渉",
+                    "競合",
+                    "納期"
+                  ],
+                  "ans": 1,
+                  "vi": "Sau cuộc đàm phán căng thẳng với đối tác, cuối cùng đã đạt được thỏa thuận về điều kiện.",
+                  "exp": "交渉 (こうしょう): đàm phán, thương lượng (N2 Bài 1)."
+                },
+                {
+                  "id": "n2_q4",
+                  "promptHtml": "日本では<u>しょうしこうれいか</u>が進み、社会保障制度の見直しが求められている。",
+                  "opts": [
+                    "持続可能",
+                    "人工知能",
+                    "少子高齢化",
+                    "社会格差"
+                  ],
+                  "ans": 2,
+                  "vi": "Tại Nhật Bản tình trạng giảm tỷ lệ sinh và già hóa dân số đang tiến triển, đòi hỏi xem xét lại chế độ an sinh xã hội.",
+                  "exp": "少子高齢化 (しょうしこうれいか): già hóa dân số kết hợp giảm tỷ lệ sinh (N2 Bài 3)."
+                }
+              ]
+            },
+            {
+              "id": "n2_m3",
+              "title": "問題3 · 文脈規定 (Chọn từ vựng phù hợp nhất điền vào chỗ trống)",
+              "questions": [
+                {
+                  "id": "n2_q5",
+                  "promptHtml": "契約書の案をメールに添付いたしましたので、（　　　）のほどよろしくお願い申し上げます。",
+                  "opts": [
+                    "ご足労",
+                    "ご査収",
+                    "ご容赦",
+                    "お取り次ぎ"
+                  ],
+                  "ans": 1,
+                  "vi": "Tôi đã đính kèm bản dự thảo hợp đồng vào email, kính xin quý vị kiểm tra và tiếp nhận.",
+                  "exp": "ご査収 (ごさしゅう): kính xin kiểm tra và tiếp nhận tài liệu (N2 Bài 2)."
+                },
+                {
+                  "id": "n2_q6",
+                  "promptHtml": "地球温暖化への対策として、太陽光などの（　　　）エネルギーの普及が進められている。",
+                  "opts": [
+                    "再生可能",
+                    "納期厳守",
+                    "情報技術",
+                    "秘密保持"
+                  ],
+                  "ans": 0,
+                  "vi": "Như một biện pháp đối phó biến đổi khí hậu, việc phổ cập năng lượng tái tạo như điện mặt trời đang được thúc đẩy.",
+                  "exp": "再生可能エネルギー (さいせいかのう): năng lượng tái tạo (N2 Bài 3)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_reading",
+          "title": "Phần 2 · 文法・読解 (Ngữ pháp & Đọc hiểu N2)",
+          "desc": "Kiểm tra ngữ pháp N2 (にもかかわらず, 以上は, ざるを得ない, に基づいて, 一方で) & đọc hiểu.",
+          "mondais": [
+            {
+              "id": "n2_m4",
+              "title": "問題4 · 文の文法１ (Chọn mẫu ngữ pháp đúng nhất)",
+              "questions": [
+                {
+                  "id": "n2_q7",
+                  "promptHtml": "競合他社との価格競争が厳しい（　　　）、弊社の製品は高い品質で選ばれ続けている。",
+                  "opts": [
+                    "にもかかわらず",
+                    "に伴って",
+                    "に基づいて",
+                    "に応じて"
+                  ],
+                  "ans": 0,
+                  "vi": "Mặc dù cạnh tranh giá cả với các công ty đối thủ rất khốc liệt, sản phẩm của công ty chúng tôi vẫn tiếp tục được lựa chọn nhờ chất lượng cao.",
+                  "exp": "～にもかかわらず: Bất chấp / Mặc dù (mang nghĩa tương phản mạnh) (N2 Bài 1)."
+                },
+                {
+                  "id": "n2_q8",
+                  "promptHtml": "双方が条件に合意し契約を結んだ（　　　）、納期は責任を持って守らなければならない。",
+                  "opts": [
+                    "あげく",
+                    "以上は",
+                    "限りでは",
+                    "かと思いきや"
+                  ],
+                  "ans": 1,
+                  "vi": "Một khi hai bên đã thống nhất điều kiện và ký hợp đồng, thì đương nhiên phải có trách nhiệm giữ đúng thời hạn giao hàng.",
+                  "exp": "～以上(は) / ～からには: Vì đã... nên đương nhiên phải... (N2 Bài 2)."
+                },
+                {
+                  "id": "n2_q9",
+                  "promptHtml": "製品のシステムに重大な欠陥が見つかったため、発売日の延期を決め（　　　）。",
+                  "opts": [
+                    "ざるを得なかった",
+                    "かねなかった",
+                    "のももっともだ",
+                    "に違いない"
+                  ],
+                  "ans": 0,
+                  "vi": "Do phát hiện lỗi nghiêm trọng trong hệ thống sản phẩm, chúng tôi đành phải quyết định hoãn ngày ra mắt.",
+                  "exp": "～ざるを得ない (Vない bỏ ない + ざるを得ない; する → せざるを得ない / 決めざるを得なかった): không thể không / đành phải làm (N2 Bài 3)."
+                }
+              ]
+            },
+            {
+              "id": "n2_m5",
+              "title": "問題5 · 文の文法２ (Sắp xếp cụm từ và chọn từ nằm ở vị trí dấu sao ★)",
+              "questions": [
+                {
+                  "id": "n2_q10",
+                  "promptHtml": "今回の新しい提案書は、最新の　＿＿＿　＿＿＿　★　＿＿＿　ものだ。",
+                  "opts": [
+                    "市場調査の",
+                    "結果",
+                    "作成された",
+                    "に基づいて"
+                  ],
+                  "ans": 3,
+                  "starComplete": "市場調査の　結果　<b>[★ に基づいて]</b>　作成された",
+                  "vi": "Bản đề xuất mới lần này là tài liệu được lập dựa trên cơ sở kết quả khảo sát thị trường mới nhất.",
+                  "exp": "Thứ tự: 市場調査の → 結果 → ★ に基づいて (dựa trên cơ sở) → 作成された (N2 Bài 1)."
+                },
+                {
+                  "id": "n2_q11",
+                  "promptHtml": "人工知能の普及は業務を効率化する　＿＿＿　＿＿＿　★　＿＿＿　恐れがある。",
+                  "opts": [
+                    "情報漏洩",
+                    "一方で",
+                    "リスクが高まる",
+                    "などの"
+                  ],
+                  "ans": 3,
+                  "starComplete": "一方で　情報漏洩　<b>[★ などの]</b>　リスクが高まる",
+                  "vi": "Sự phổ cập của AI một mặt giúp tối ưu hóa nghiệp vụ, mặt khác e rằng làm gia tăng các rủi ro như rò rỉ thông tin.",
+                  "exp": "Cấu trúc ～一方で (một mặt thì...) và ～恐れがある (e rằng có nguy cơ...) (N2 Bài 1 & Bài 3)."
+                }
+              ]
+            },
+            {
+              "id": "n2_m6",
+              "title": "問題6 · 読解 (Đọc hiểu Email thương mại & Bài nghị luận N2)",
+              "passages": [
+                {
+                  "id": "n2_p1",
+                  "title": "Bài đọc 1 · Email Kính ngữ thương mại (N2 Bài 1–2)",
+                  "text": "株式会社さくら商事\n営業部　高橋様\n\n平素は格別のご高配を賜り、厚く御礼申し上げます。\n先日はお忙しい中、弊社までご足労いただき誠にありがとうございました。ご要望に応じて見直したお見積書を添付いたしましたので、ご査収くださいますようお願い申し上げます。\nなお、納期に関しましては、一部の部品調達に時間を要するため、ご希望より1週間ほど遅れる見込みでございます。恐れ入りますが、何卒ご容赦いただけますと幸いです。",
+                  "vi": "Kính gửi Ông Takahashi - Phòng Kinh doanh Công ty Sakura,\nXin trân trọng cảm ơn sự quan tâm đặc biệt của quý công ty. Hôm trước giữa lúc bận rộn, ông đã không quản ngại đường xa ghé thăm công ty chúng tôi, xin chân thành cảm ơn. Tôi xin gửi đính kèm bảng báo giá đã điều chỉnh theo yêu cầu, kính xin ông kiểm tra và tiếp nhận. Ngoài ra, về thời hạn giao hàng, do việc thu mua một số linh kiện cần thời gian nên dự kiến sẽ chậm khoảng 1 tuần so với mong muốn. Xin mạn phép, rất mong ông lượng thứ cho.",
+                  "questions": [
+                    {
+                      "id": "n2_q12",
+                      "promptHtml": "このメールを書いた目的として最も適切なものはどれか。",
+                      "opts": [
+                        "新しい契約書の署名を断るため",
+                        "修正した見積書の送付と納期遅れのお詫びを伝えるため",
+                        "来週の商談の場所を変更するため",
+                        "高橋さんに弊社まで来てもらうため"
+                      ],
+                      "ans": 1,
+                      "vi": "Mục đích thích hợp nhất khi viết email này là gì?",
+                      "exp": "Email gửi bảng báo giá đã điều chỉnh (見直したお見積書を添付) và xin lỗi vì thời hạn giao hàng dự kiến chậm 1 tuần (納期が1週間ほど遅れる見込み... ご容赦いただけますと)."
+                    },
+                    {
+                      "id": "n2_q13",
+                      "promptHtml": "納期が遅れる理由は何か。",
+                      "opts": [
+                        "見積書の修正が間に合わないから",
+                        "一部の部品を手に入れるのに時間がかかるから",
+                        "高橋さんからの返事がないから",
+                        "競合他社と交渉中だから"
+                      ],
+                      "ans": 1,
+                      "vi": "Lý do thời hạn giao hàng bị chậm là gì?",
+                      "exp": "Trong thư ghi rõ: 「一部の部品調達に時間を要するため」 (do việc thu mua một số linh kiện cần nhiều thời gian)."
+                    }
+                  ]
+                },
+                {
+                  "id": "n2_p2",
+                  "title": "Bài đọc 2 · AI và Xã hội bền vững (N2 Bài 3)",
+                  "text": "　少子高齢化に伴って人手不足が深刻になる中、人工知能（AI）の導入が多くの産業で広がっている。AIは膨大なデータを瞬時に分析し、生産性を高めるうえで欠かせない存在となった。\n　しかし、便利なツールが増えたからといって、すべてをAIに任せればよいというわけではない。プライバシー保護やセキュリティ対策を怠れば、思わぬ被害を招く恐れがある。技術を安全に活用するからには、人間の倫理観と適切なルール作りが不可欠である。",
+                  "vi": "Trong bối cảnh thiếu hụt nhân lực trở nên nghiêm trọng cùng với già hóa dân số, việc ứng dụng trí tuệ nhân tạo (AI) đang lan rộng ở nhiều ngành công nghiệp. AI phân tích lượng dữ liệu khổng lồ tức thì và trở thành yếu tố không thể thiếu trong việc nâng cao năng suất. Tuy nhiên, không thể nói rằng cứ có nhiều công cụ tiện lợi là phó mặc tất cả cho AI. Nếu lơ là các biện pháp bảo vệ quyền riêng tư và an ninh mạng, e rằng sẽ dẫn đến thiệt hại ngoài ý muốn.",
+                  "questions": [
+                    {
+                      "id": "n2_q14",
+                      "promptHtml": "筆者はAIの普及についてどのように考えているか。",
+                      "opts": [
+                        "人手不足の解決に役立つが、ルール作りや安全対策も不可欠だ",
+                        "プライバシーの問題があるため、すべての産業で導入を禁止すべきだ",
+                        "生産性を高めるためには、すべてをAIに任せるべきだ",
+                        "少子高齢化とは全く関係がない技術である"
+                      ],
+                      "ans": 0,
+                      "vi": "Tác giả suy nghĩ như thế nào về sự phổ cập của AI?",
+                      "exp": "Đoạn 1 nêu lợi ích nâng cao năng suất, đoạn 2 nhấn mạnh cần biện pháp bảo mật và xây dựng quy tắc đạo đức (ルール作りが不可欠である)."
+                    },
+                    {
+                      "id": "n2_q15",
+                      "promptHtml": "文中の「すべてをAIに任せればよいというわけではない」に最も近い意味はどれか。",
+                      "opts": [
+                        "AIに任せる仕事と人間が判断すべき管理の両方が必要だ",
+                        "AIの精度が低いため全く使えない",
+                        "人間はもう働く必要がなくなるだろう",
+                        "情報技術の発展は今年で止まるに違いない"
+                      ],
+                      "ans": 0,
+                      "vi": "Ý nào gần nhất với câu 'Không phải cứ phó mặc tất cả cho AI là tốt'?",
+                      "exp": "N2 chỉ sự phủ định một phần kết hợp vế sau nhấn mạnh trách nhiệm quản lý an ninh & quy tắc của con người."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "listening",
+          "title": "Phần 3 · 聴解 (Nghe hiểu JLPT N2)",
+          "desc": "Nghe hội thoại thương mại, kính ngữ và tin tức xã hội N2.",
+          "mondais": [
+            {
+              "id": "n2_m7",
+              "title": "問題7 · 課題理解・ポイント理解 (Nghe hiểu công sở N2)",
+              "questions": [
+                {
+                  "id": "n2_q16",
+                  "promptHtml": "女の人は取引先との交渉で何を一番大切にすると言っていますか。",
+                  "audioKey": "n2_l1",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "来週の商談ですが、先方は10パーセントの割引を強く求めているようです。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "そうですね。ただ、利益率を考えると値下げには応じかねます。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "では、どうやって合意を得ましょうか。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "価格を下げるかわりに、先方が急いでいる納期を1週間早める提案をしてみましょう。その条件なら納得してもらえるはずです。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "女の人はどのような条件を提案しようとしていますか。"
+                    }
+                  ],
+                  "opts": [
+                    "10パーセントの割引に応じること",
+                    "価格は下げずに納期を1週間早めること",
+                    "契約書の内容をすべて白紙に戻すこと",
+                    "競合他社の見積もりを調査すること"
+                  ],
+                  "ans": 1,
+                  "vi": "Người nữ định đề xuất điều kiện như thế nào?",
+                  "exp": "Cô ấy nói không thể giảm giá (値下げには応じかねます), thay vào đó đề xuất rút ngắn thời hạn giao hàng sớm 1 tuần (納期を1週間早める提案).",
+                  "audioText": "来週の商談ですが、先方は10パーセントの割引を強く求めているようです。 そうですね。ただ、利益率を考えると値下げには応じかねます。 では、どうやって合意を得ましょうか。 価格を下げるかわりに、先方が急いでいる納期を1週間早める提案をしてみましょう。その条件なら納得してもらえるはずです。 女の人はどのような条件を提案しようとしていますか。"
+                },
+                {
+                  "id": "n2_q17",
+                  "promptHtml": "会議で情報漏洩を防ぐために新しく決まったルールは何ですか。",
+                  "audioKey": "n2_l2",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "最近、他社でデータ流出のニュースが相次いでいます。我が社でも対策を強化せざるを得ません。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "これまでは社員の判断でUSBメモリを使えていましたが、来月からは社外への持ち出しを一切禁止にしましょう。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "そうですね。ファイルの共有はすべて暗号化された社内システムのみに限定しましょう。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "来月から新しく禁止されることは何ですか。"
+                    }
+                  ],
+                  "opts": [
+                    "社内システムにログインすること",
+                    "社員がUSBメモリを社外へ持ち出すこと",
+                    "人工知能ツールを業務で使うこと",
+                    "会議の議事録をデータで保存すること"
+                  ],
+                  "ans": 1,
+                  "vi": "Việc gì bị cấm kể từ tháng sau?",
+                  "exp": "Họ quyết định từ tháng sau sẽ cấm hoàn toàn việc mang USB ra ngoài công ty (USBメモリの社外への持ち出しを一切禁止).",
+                  "audioText": "最近、他社でデータ流出のニュースが相次いでいます。我が社でも対策を強化せざるを得ません。 これまでは社員の判断でUSBメモリを使えていましたが、来月からは社外への持ち出しを一切禁止にしましょう。 そうですね。ファイルの共有はすべて暗号化された社内システムのみに限定しましょう。 来月から新しく禁止されることは何ですか。"
+                },
+                {
+                  "id": "n2_q18",
+                  "promptHtml": "電話を受けた女の人はこれから何をしますか。",
+                  "audioKey": "n2_l3",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "いつもお世話になっております。株式会社青空の山本と申します。営業部の鈴木様はお手すきでしょうか。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "お電話ありがとうございます。あいにく鈴木はただいま席を外しております。戻り次第、こちらから折り返しお電話させましょうか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "はい、恐れ入りますがよろしくお願いいたします。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "女の人は鈴木さんが戻ったら何をしますか。"
+                    }
+                  ],
+                  "opts": [
+                    "鈴木さんに山本さんへ電話をかけるよう伝える",
+                    "山本さんに新しい見積書を郵送する",
+                    "山本さんの会社へ訪問する",
+                    "会議の予定をキャンセルする"
+                  ],
+                  "ans": 0,
+                  "vi": "Khi ông Suzuki quay lại bàn làm việc, người nữ sẽ làm gì?",
+                  "exp": "Cô ấy nói: 「戻り次第、こちらから折り返しお電話させましょうか」 (Ngay khi anh ấy về sẽ bảo gọi điện lại cho anh).",
+                  "audioText": "いつもお世話になっております。株式会社青空の山本と申します。営業部の鈴木様はお手すきでしょうか。 お電話ありがとうございます。あいにく鈴木はただいま席を外しております。戻り次第、こちらから折り返しお電話させましょうか。 はい、恐れ入りますがよろしくお願いいたします。 女の人は鈴木さんが戻ったら何をしますか。"
+                }
+              ]
+            },
+            {
+              "id": "n2_m8",
+              "title": "問題8 · 即時応答 (Kính ngữ công sở & phản xạ N2)",
+              "questions": [
+                {
+                  "id": "n2_q19",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n2_l4",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "恐れ入りますが、この件につきまして明日までにご回答いただけますでしょうか。"
+                    }
+                  ],
+                  "opts": [
+                    "承知いたしました。必ず明日中にお返事申し上げます。",
+                    "どういたしまして。いつでもお目にかかります。",
+                    "いいえ、こちらこそご査収ください。"
+                  ],
+                  "ans": 0,
+                  "vi": "Nam: Xin mạn phép, về vấn đề này quý vị có thể trả lời trước ngày mai được không ạ? → Tôi đã rõ và xin tuân theo. Chắc chắn sẽ hồi âm trong ngày mai.",
+                  "exp": "承知いたしました (Tôi đã hiểu/vâng lệnh) là câu đáp chuẩn mực nhất trong kính ngữ thương mại N2 (Bài 2).",
+                  "audioText": "恐れ入りますが、この件につきまして明日までにご回答いただけますでしょうか。"
+                },
+                {
+                  "id": "n2_q20",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n2_l5",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "新しいリサイクル法が施行されたせいで、分別作業がだいぶ増えましたね。"
+                    }
+                  ],
+                  "opts": [
+                    "ええ、大変ですが持続可能な社会のためですから仕方ありませんね。",
+                    "いいえ、リサイクルは全く普及していませんよ。",
+                    "はい、納期が1週間早まったばかりです。"
+                  ],
+                  "ans": 0,
+                  "vi": "Nữ: Do luật tái chế mới ban hành nên việc phân loại rác tăng lên khá nhiều nhỉ. → Vâng, tuy vất vả nhưng vì xã hội bền vững nên đành vậy thôi.",
+                  "exp": "Phản hồi tự nhiên liên kết với chủ đề xã hội/môi trường N2 (持続可能な社会).",
+                  "audioText": "新しいリサイクル法が施行されたせいで、分別作業がだいぶ増えましたね。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "examId": "N2_1"
+    }
+  ],
+  "N1": [
+    {
+      "level": "N1",
+      "title": "Đề thi vượt cấp JLPT N1",
+      "subtitle": "Đề thi độc lập chuẩn JLPT N1 · Bám sát Kinh tế vĩ mô, Pháp chế & Tư tưởng mỹ học Nhật",
+      "timeHint": "35 phút",
+      "passPct": 80,
+      "sections": [
+        {
+          "id": "vocab",
+          "title": "Phần 1 · 文字・語彙 (Chữ Hán & Từ vựng N1)",
+          "desc": "Kiểm tra từ vựng chuyên sâu kinh tế, pháp lý và mỹ học truyền thống (N1 Bài 1–3).",
+          "mondais": [
+            {
+              "id": "n1_m1",
+              "title": "問題1 · 漢字読み (Chọn cách đọc đúng của từ gạch chân)",
+              "questions": [
+                {
+                  "id": "n1_q1",
+                  "promptHtml": "国際情勢の変化により、エネルギー資源の<u>需給</u>バランスが大きく崩れた。",
+                  "opts": [
+                    "じゅきゅう",
+                    "かわせ",
+                    "ざいせい",
+                    "そしょう"
+                  ],
+                  "ans": 0,
+                  "vi": "Do biến động tình hình quốc tế, sự cân bằng cung cầu tài nguyên năng lượng đã bị phá vỡ nghiêm trọng.",
+                  "exp": "需給 (じゅきゅう): cung và cầu trên thị trường (N1 Bài 1)."
+                },
+                {
+                  "id": "n1_q2",
+                  "promptHtml": "株主からの信頼を維持するには、経営の<u>透明性</u>を高めることが不可欠だ。",
+                  "opts": [
+                    "きせいかんわ",
+                    "とうめいせい",
+                    "ないぶとうせい",
+                    "めんせき"
+                  ],
+                  "ans": 1,
+                  "vi": "Để duy trì niềm tin từ cổ đông, việc nâng cao tính minh bạch trong quản trị điều hành là không thể thiếu.",
+                  "exp": "透明性 (とうめいせい): tính minh bạch trong quản trị doanh nghiệp (N1 Bài 2)."
+                }
+              ]
+            },
+            {
+              "id": "n1_m2",
+              "title": "問題2 · 表記 (Chọn chữ Hán đúng cho phần gạch chân)",
+              "questions": [
+                {
+                  "id": "n1_q3",
+                  "promptHtml": "情報管理の過失を巡り、企業に対して多額の<u>そんがいばいしょう</u>を求める訴訟が起きた。",
+                  "opts": [
+                    "知的所有権",
+                    "損害賠償",
+                    "規制緩和",
+                    "株主総会"
+                  ],
+                  "ans": 1,
+                  "vi": "Xoay quanh sơ suất quản lý thông tin, một vụ kiện đòi bồi thường thiệt hại số tiền lớn đối với doanh nghiệp đã nổ ra.",
+                  "exp": "損害賠償 (そんがいばいしょう): bồi thường thiệt hại tổn thất (N1 Bài 2)."
+                },
+                {
+                  "id": "n1_q4",
+                  "promptHtml": "数百年前に確立された伝統工芸の技術が、現代まで大切に<u>けいしょう</u>されている。",
+                  "opts": [
+                    "継承",
+                    "調和",
+                    "洗練",
+                    "尊重"
+                  ],
+                  "ans": 0,
+                  "vi": "Kỹ thuật thủ công truyền thống được xác lập hàng trăm năm trước vẫn đang được kế thừa trân trọng tới ngày nay.",
+                  "exp": "継承 (けいしょう): kế thừa, truyền thừa (N1 Bài 3)."
+                }
+              ]
+            },
+            {
+              "id": "n1_m3",
+              "title": "問題3 · 文脈規定 (Chọn từ vựng phù hợp nhất điền vào chỗ trống)",
+              "questions": [
+                {
+                  "id": "n1_q5",
+                  "promptHtml": "急激な（　　　）の進行によって輸入品の価格が高騰し、国内の物価上昇につながっている。",
+                  "opts": [
+                    "円安",
+                    "共生",
+                    "無常観",
+                    "免責"
+                  ],
+                  "ans": 0,
+                  "vi": "Do đồng Yên giảm giá diễn ra nhanh chóng, giá hàng nhập khẩu tăng vọt dẫn đến vật giá trong nước leo thang.",
+                  "exp": "円安 (えんやす): đồng Yên mất giá khiến chi phí nhập khẩu tăng (N1 Bài 1)."
+                },
+                {
+                  "id": "n1_q6",
+                  "promptHtml": "茶道において重視される（　　　）とは、生涯に一度限りの出会いを心から大切にする姿勢を指す。",
+                  "opts": [
+                    "一期一会",
+                    "景気後退",
+                    "内部統制",
+                    "金融緩和"
+                  ],
+                  "ans": 0,
+                  "vi": "Nhất kỳ nhất hội được coi trọng trong trà đạo chỉ thái độ trân trọng từ tận đáy lòng cuộc gặp gỡ duy nhất một lần trong đời.",
+                  "exp": "一期一会 (いちごいちえ): nhất kỳ nhất hội (N1 Bài 3)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_reading",
+          "title": "Phần 2 · 文法・読解 (Ngữ pháp & Đọc hiểu N1)",
+          "desc": "Kiểm tra ngữ pháp cao cấp N1 (を余儀なくされる, にとどまらず, と相まって, いかんで, といえども) & đọc hiểu.",
+          "mondais": [
+            {
+              "id": "n1_m4",
+              "title": "問題4 · 文の文法１ (Chọn mẫu ngữ pháp đúng nhất)",
+              "questions": [
+                {
+                  "id": "n1_q7",
+                  "promptHtml": "長引く景気後退により、多くの伝統的企業が事業モデルの抜本的な転換（　　　）。",
+                  "opts": [
+                    "を余儀なくされた",
+                    "に値する",
+                    "を皮切りにした",
+                    "たるものだ"
+                  ],
+                  "ans": 0,
+                  "vi": "Do suy thoái kinh tế kéo dài, nhiều doanh nghiệp truyền thống bị buộc phải chuyển đổi căn bản mô hình kinh doanh.",
+                  "exp": "～を余儀なくされる: rơi vào thế bất khả kháng, buộc phải làm gì (N1 Bài 1)."
+                },
+                {
+                  "id": "n1_q8",
+                  "promptHtml": "今回の規制緩和の影響は国内の株式市場（　　　）、海外投資家の動向にも及んでいる。",
+                  "opts": [
+                    "にとどまらず",
+                    "が早いか",
+                    "といえども",
+                    "べからず"
+                  ],
+                  "ans": 0,
+                  "vi": "Ảnh hưởng của đợt nới lỏng quy chế lần này không dừng lại ở thị trường chứng khoán trong nước mà còn lan sang xu hướng nhà đầu tư nước ngoài.",
+                  "exp": "～にとどまらず: Không chỉ dừng lại ở A mà còn mở rộng ra B (N1 Bài 2)."
+                },
+                {
+                  "id": "n1_q9",
+                  "promptHtml": "京都の静謐な庭園は、四季折々の自然と職人の洗練された美意識（　　　）、見る者を魅了してやまない。",
+                  "opts": [
+                    "と相まって",
+                    "きわまりなく",
+                    "わけがなく",
+                    "に堪えない"
+                  ],
+                  "ans": 0,
+                  "vi": "Khu vườn tĩnh lặng ở Kyoto nhờ thiên nhiên bốn mùa kết hợp cộng hưởng với mỹ cảm tinh tế của nghệ nhân khiến người xem say mê khôn nguôi.",
+                  "exp": "～と相まって: kết hợp cộng hưởng thêm với... tạo ra giá trị lớn hơn (N1 Bài 3)."
+                }
+              ]
+            },
+            {
+              "id": "n1_m5",
+              "title": "問題5 · 文の文法２ (Sắp xếp cụm từ và chọn từ nằm ở vị trí dấu sao ★)",
+              "questions": [
+                {
+                  "id": "n1_q10",
+                  "promptHtml": "今後の企業の存続は、急変する市場環境に　＿＿＿　＿＿＿　★　＿＿＿　左右される。",
+                  "opts": [
+                    "できるか",
+                    "迅速に",
+                    "いかんによって",
+                    "対応"
+                  ],
+                  "ans": 0,
+                  "starComplete": "迅速に　対応　<b>[★ できるか]</b>　いかんによって",
+                  "vi": "Sự tồn tại tương lai của doanh nghiệp phụ thuộc hoàn toàn vào việc có thể ứng phó nhanh chóng với môi trường thị trường biến đổi gấp gáp hay không.",
+                  "exp": "Cấu trúc ～いかんによって: tùy thuộc hoàn toàn vào... (N1 Bài 1). Thứ tự: 迅速に → 対応 → ★ できるか → いかんによって."
+                },
+                {
+                  "id": "n1_q11",
+                  "promptHtml": "どれほど優れた経営者　＿＿＿　＿＿＿　★　＿＿＿　逃れることはできない。",
+                  "opts": [
+                    "といえども",
+                    "果たすべき",
+                    "社会に対して",
+                    "義務から"
+                  ],
+                  "ans": 1,
+                  "starComplete": "といえども　社会に対して　<b>[★ 果たすべき]</b>　義務から",
+                  "vi": "Dù có là nhà quản trị xuất chúng đến đâu đi chăng nữa, cũng không thể trốn tránh nghĩa vụ phải thực hiện đối với xã hội.",
+                  "exp": "N + といえども (dù là...) + 社会に対して果たすべき義務から (khỏi nghĩa vụ phải làm đối với xã hội) (N1 Bài 2)."
+                }
+              ]
+            },
+            {
+              "id": "n1_m6",
+              "title": "問題6 · 読解 (Đọc luận văn Kinh tế - Pháp chế & Mỹ học N1)",
+              "passages": [
+                {
+                  "id": "n1_p1",
+                  "title": "Bài đọc 1 · Quản trị doanh nghiệp và Tuân thủ pháp luật (N1 Bài 1–2)",
+                  "text": "　近年、規制緩和によって新規市場への参入障壁が下がった反面、企業を取り巻く法的リスクはかえって増大している。単に法律に違反しなければよいという消極的な姿勢にとどまらず、高い倫理観に基づくコンプライアンスと強固な内部統制を構築することが不可欠となった。\n　たとえ短期的な業績が好調であったとしても、情報開示の透明性を欠けば、株主総会での追及や消費者からの訴訟を免れるべくもない。持続可能な成長は、社会の信頼という盤石な土台の上にのみ成り立つのである。",
+                  "vi": "Những năm gần đây, tuy rào cản gia nhập thị trường mới đã giảm nhờ nới lỏng quy chế, mặt khác rủi ro pháp lý bủa vây doanh nghiệp lại gia tăng. Không chỉ dừng lại ở thái độ thụ động miễn không vi phạm luật là xong, việc xây dựng văn hóa tuân thủ (compliance) dựa trên đạo đức cao và kiểm soát nội bộ vững chắc đã trở nên thiết yếu. Cho dù thành tích ngắn hạn có thuận lợi đi nữa, nếu thiếu minh bạch công bố thông tin thì chẳng thể nào tránh khỏi sự truy vấn tại đại hội cổ đông hay kiện tụng từ người tiêu dùng.",
+                  "questions": [
+                    {
+                      "id": "n1_q12",
+                      "promptHtml": "規制緩和が進んだ現代において、企業に求められている姿勢は何か。",
+                      "opts": [
+                        "法に触れない範囲で利益のみを追求すること",
+                        "高い倫理観に基づくコンプライアンスと内部統制の構築",
+                        "株主総会での情報開示を最小限に抑えること",
+                        "新規市場への参入をすべて見合わせること"
+                      ],
+                      "ans": 1,
+                      "vi": "Trong thời đại nới lỏng quy chế hiện nay, thái độ nào được đòi hỏi ở doanh nghiệp?",
+                      "exp": "Đoạn 1: 「高い倫理観に基づくコンプライアンスと強固な内部統制を構築することが不可欠となった。」"
+                    },
+                    {
+                      "id": "n1_q13",
+                      "promptHtml": "筆者の考えに合うものはどれか。",
+                      "opts": [
+                        "業績が良ければ、透明性が多少欠けても訴訟には至らない",
+                        "社会の信頼がなければ、企業の持続的な成長は望めない",
+                        "コンプライアンスは中小企業には関係のない概念だ",
+                        "法的リスクは規制緩和によって完全に消滅した"
+                      ],
+                      "ans": 1,
+                      "vi": "Nhận định nào phù hợp với quan điểm của tác giả?",
+                      "exp": "Câu kết đoạn 2: 「持続可能な成長は、社会の信頼という盤石な土台の上にのみ成り立つのである。」"
+                    }
+                  ]
+                },
+                {
+                  "id": "n1_p2",
+                  "title": "Bài đọc 2 · Mỹ học Wabi-sabi và Cộng sinh (N1 Bài 3)",
+                  "text": "　日本伝統の美意識である「わびさび」は、一見すると簡素で不完全なものの中にこそ深い精神性を見いだす感性である。万物は常に移り変わるという無常観を背景に、完璧さや永遠性を誇示するのではなく、自然との調和や共生を重んじてきた。\n　こうした思想は単なる過去の遺産にとどまらず、過剰な消費を見直す現代社会において、普遍的な価値を持つ指針として再評価されつつある。",
+                  "vi": "Mỹ học truyền thống Nhật Bản 'Wabi-sabi' là cảm quan tìm thấy chiều sâu tinh thần ngay trong những điều thoạt nhìn giản dị và chưa hoàn hảo. Trên nền tảng vô thường quan cho rằng vạn vật luôn biến đổi, thay vì phô trương sự hoàn mỹ vĩnh cửu, người Nhật đề cao sự hài hòa và cộng sinh với tự nhiên. Tư tưởng ấy không chỉ dừng lại là di sản quá khứ mà đang được đánh giá lại như kim chỉ nam mang giá trị phổ quát trong xã hội hiện đại.",
+                  "questions": [
+                    {
+                      "id": "n1_q14",
+                      "promptHtml": "文章中の「わびさび」の説明として正しいものはどれか。",
+                      "opts": [
+                        "豪華で完璧な装飾を追求する芸術運動",
+                        "簡素で不完全なものの中に深い精神性を見いだす感性",
+                        "自然を支配し人間の技術力を誇示する思想",
+                        "現代の消費文化から生まれた新しい流行"
+                      ],
+                      "ans": 1,
+                      "vi": "Giải thích nào đúng về 'Wabi-sabi' trong bài?",
+                      "exp": "Câu mở đầu định nghĩa trực tiếp: 「簡素で不完全なものの中にこそ深い精神性を見いだす感性である。」"
+                    },
+                    {
+                      "id": "n1_q15",
+                      "promptHtml": "現代社会において「わびさび」が再評価されている理由は何か。",
+                      "opts": [
+                        "過剰な消費を見直す普遍的な指針となり得るから",
+                        "建築コストを大幅に削減できるから",
+                        "無常観を否定する新しい理論だから",
+                        "すべての工業製品に適用義務があるから"
+                      ],
+                      "ans": 0,
+                      "vi": "Lý do Wabi-sabi được đánh giá lại trong xã hội hiện đại là gì?",
+                      "exp": "Đoạn 2: 「過剰な消費を見直す現代社会において、普遍的な価値を持つ指針として再評価されつつある。」"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "listening",
+          "title": "Phần 3 · 聴解 (Nghe hiểu JLPT N1)",
+          "desc": "Nghe phân tích kinh tế, thảo luận quản trị doanh nghiệp và diễn giải văn hóa N1.",
+          "mondais": [
+            {
+              "id": "n1_m7",
+              "title": "問題7 · 課題理解・ポイント理解 (Nghe hiểu chuyên sâu N1)",
+              "questions": [
+                {
+                  "id": "n1_q16",
+                  "promptHtml": "経済解説者が現在のインフレ要因として指摘している主な点は何か。",
+                  "audioKey": "n1_l1",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "今回の金融緩和の継続は為替相場にどのような影響を及ぼしているのでしょうか。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "内外の金利差が拡大した結果、急激な円安が進みました。これが海外からの原材料費を押し上げ、国内のインフレを加速させる主因となっています。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "となると、今後の景気動向は構造改革の進捗いかんにかかっていますね。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "ええ、単なる財政出動だけでは根本的な解決には至りません。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "男性はインフレを加速させている主な原因は何だと述べていますか。"
+                    }
+                  ],
+                  "opts": [
+                    "急激な円安による輸入原材料費の上昇",
+                    "国内の賃金が急激に上がりすぎたこと",
+                    "政府が財政出動を完全に停止したこと",
+                    "株式市場の規制が突然強化されたこと"
+                  ],
+                  "ans": 0,
+                  "vi": "Diễn giả nam cho biết nguyên nhân chính thúc đẩy lạm phát là gì?",
+                  "exp": "Ông nói: đồng Yên mất giá nhanh (急激な円安) làm tăng chi phí nguyên vật liệu nhập khẩu từ nước ngoài (原材料費を押し上げ), thúc đẩy lạm phát.",
+                  "audioText": "今回の金融緩和の継続は為替相場にどのような影響を及ぼしているのでしょうか。 内外の金利差が拡大した結果、急激な円安が進みました。これが海外からの原材料費を押し上げ、国内のインフレを加速させる主因となっています。 となると、今後の景気動向は構造改革の進捗いかんにかかっていますね。 ええ、単なる財政出動だけでは根本的な解決には至りません。 男性はインフレを加速させている主な原因は何だと述べていますか。"
+                },
+                {
+                  "id": "n1_q17",
+                  "promptHtml": "企業法務の会議で、経営陣が最も優先すべきだと合意したことは何か。",
+                  "audioKey": "n1_l2",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "知的所有権を巡る訴訟リスクを避けるためにも、開発段階での事前チェック体制を見直す必要があります。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "同感です。万が一侵害が認められれば、多額の損害賠償を余儀なくされる恐れがありますからね。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "では、来月の株主総会までに、社内のコンプライアンス規程と内部統制の監査プロセスを一本化しましょう。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "株主総会までに何を行うことにしましたか。"
+                    }
+                  ],
+                  "opts": [
+                    "法務部から外部へ損害賠償を請求する",
+                    "コンプライアンス規程と内部統制の監査プロセスを一本化する",
+                    "新規開発プロジェクトをすべて凍結する",
+                    "知的所有権の免責条項を削除する"
+                  ],
+                  "ans": 1,
+                  "vi": "Họ đã quyết định thực hiện việc gì trước kỳ Đại hội cổ đông tháng tới?",
+                  "exp": "Câu chốt: 「来月の株主総会までに、社内のコンプライアンス規程と内部統制の監査プロセスを一本化しましょう。」",
+                  "audioText": "知的所有権を巡る訴訟リスクを避けるためにも、開発段階での事前チェック体制を見直す必要があります。 同感です。万が一侵害が認められれば、多額の損害賠償を余儀なくされる恐れがありますからね。 では、来月の株主総会までに、社内のコンプライアンス規程と内部統制の監査プロセスを一本化しましょう。 株主総会までに何を行うことにしましたか。"
+                },
+                {
+                  "id": "n1_q18",
+                  "promptHtml": "館長はこの展覧会を通じて来場者に何を感じてほしいと言っているか。",
+                  "audioKey": "n1_l3",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "今回の特別展では、数百年前に作られた素朴な茶碗を中心に展示しています。"
+                    },
+                    {
+                      "sp": "男",
+                      "t": "派手な装飾はありませんが、かえって作者の精神性や時代の無常観が静かに伝わってきますね。"
+                    },
+                    {
+                      "sp": "女",
+                      "t": "ええ。便利さや完璧さばかりを追い求める現代だからこそ、人と自然の調和、そして一期一会の価値を改めて感じ取っていただきたいのです。"
+                    },
+                    {
+                      "sp": "質問",
+                      "t": "館長が来場者に感じてほしいことは何ですか。"
+                    }
+                  ],
+                  "opts": [
+                    "最新の工業技術がいかに優れているか",
+                    "人と自然の調和や一期一会の価値",
+                    "装飾が豪華であればあるほど美しいということ",
+                    "古い文化財をすべて海外へ売却すべきこと"
+                  ],
+                  "ans": 1,
+                  "vi": "Giám đốc bảo tàng muốn khách tham quan cảm nhận được điều gì?",
+                  "exp": "Bà nhấn mạnh: 「人と自然の調和、そして一期一会の価値を改めて感じ取っていただきたいのです。」",
+                  "audioText": "今回の特別展では、数百年前に作られた素朴な茶碗を中心に展示しています。 派手な装飾はありませんが、かえって作者の精神性や時代の無常観が静かに伝わってきますね。 ええ。便利さや完璧さばかりを追い求める現代だからこそ、人と自然の調和、そして一期一会の価値を改めて感じ取っていただきたいのです。 館長が来場者に感じてほしいことは何ですか。"
+                }
+              ]
+            },
+            {
+              "id": "n1_m8",
+              "title": "問題8 · 即時応答 (Phản xạ ngôn ngữ trang trọng & học thuật N1)",
+              "questions": [
+                {
+                  "id": "n1_q19",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n1_l4",
+                  "script": [
+                    {
+                      "sp": "男",
+                      "t": "今回の不祥事について、社内の調査結果を全面的に公表すべきではないでしょうか。"
+                    }
+                  ],
+                  "opts": [
+                    "おっしゃる通りです。隠蔽など言語道断であり、透明性を示すに越したことはありません。",
+                    "いいえ、公表した早いか構造改革が成功したわけがない。",
+                    "そうですね、損害賠償など受け取るに足ります。"
+                  ],
+                  "ans": 0,
+                  "vi": "Nam: Về bê bối lần này, chẳng phải chúng ta nên công bố toàn bộ kết quả điều tra nội bộ sao? → Đúng như anh nói. Che giấu là điều không thể chấp nhận, công khai minh bạch là tốt nhất.",
+                  "exp": "「～に越したことはない」 (Không gì tốt hơn là...) kết hợp từ vựng N1 (透明性, 言語道断) rất chuẩn xác.",
+                  "audioText": "今回の不祥事について、社内の調査結果を全面的に公表すべきではないでしょうか。"
+                },
+                {
+                  "id": "n1_q20",
+                  "promptHtml": "音声を聞いて、いちばんいい返事を選んでください。",
+                  "audioKey": "n1_l5",
+                  "script": [
+                    {
+                      "sp": "女",
+                      "t": "これほど困難な状況下で見事に黒字転換を果たした社長の手腕は、まさに称賛に値しますね。"
+                    }
+                  ],
+                  "opts": [
+                    "ええ、並大抵の努力で成し遂げられるはずがありませんから、敬服の至りです。",
+                    "いいえ、黒字になったところで尊敬に堪えません。",
+                    "はい、社長たるもの責任を免責すべきです。"
+                  ],
+                  "ans": 0,
+                  "vi": "Nữ: Tài năng của giám đốc khi xoay chuyển sang có lãi giữa hoàn cảnh khó khăn thế này thật đáng khâm phục. → Vâng, không thể nào đạt được bằng nỗ lực bình thường, thật vô cùng kính phục.",
+                  "exp": "「～はずがない」 (làm gì có chuyện...) và 「敬服の至り」 (vô cùng kính phục) phản hồi tự nhiên chuẩn N1.",
+                  "audioText": "これほど困難な状況下で見事に黒字転換を果たした社長の手腕は、まさに称賛に値しますね。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "examId": "N1_1"
+    }
+  ]
+}
