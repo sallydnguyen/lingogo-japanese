@@ -1469,7 +1469,7 @@ input.ielts-inline-input {
    Dữ liệu bài học nằm trong data/<ngôn ngữ>.json (tải khi cần), âm thanh thu sẵn
    trong audio/, nét chữ trong data/strokes-<zh|ja>.json.
    ===================================================================== */
-const APP_BUILD_ID = '20261127-0450';
+const APP_BUILD_ID = '20261127-0510';
 const LANGS = {
   ja: { label: '日本語', vi: 'Tiếng Nhật', short: 'Nhật', folder: '', tts: 'ja-JP', rec: 'ja-JP', lang: 'ja', cjk: true },
 };
@@ -2091,13 +2091,10 @@ function addXp(n, code = S.lang) {
   if (!before && metGoal(t, code)) setTimeout(() => toast('Đạt mục tiêu ' + goal(code, t) + ' phút học ' + LANGS[code].short + ' hôm nay! 🎉'), 300);
 }
 const XP_ITEM = 0; // Tính tiến độ theo thời gian học (phút), không cộng XP theo từng từ
-const ACTIVE_STUDY_VIEWS = new Set(['lesson', 'review', 'skills', 'knowledge', 'grammar', 'kanji', 'exam', 'ielts', 'speak', 'write']);
+let ACTIVE_STUDY_MODE = false;
 let STUDY_ACTIVE_SEC = 0;
-function isActiveStudyView() {
-  return typeof VIEW === 'string' && ACTIVE_STUDY_VIEWS.has(VIEW);
-}
 setInterval(() => {
-  if (typeof document !== 'undefined' && document.visibilityState === 'visible' && S && S.name && isActiveStudyView()) {
+  if (typeof document !== 'undefined' && document.visibilityState === 'visible' && S && S.name && ACTIVE_STUDY_MODE) {
     STUDY_ACTIVE_SEC += 1;
     if (STUDY_ACTIVE_SEC >= 60) {
       STUDY_ACTIVE_SEC -= 60;
@@ -3544,9 +3541,10 @@ let SKILL_TAB = 'speak'; // 'speak' | 'write'
 let KNOWLEDGE_TAB = 'gram'; // 'gram' | 'chars' | 'kana'
 let EXAM_LV = { zh: 'HSK 1', ja: 'N5' };
 const TABS = [
-  ['home', 'Học', ICON.home],
+  ['home', 'Trang chủ', ICON.home],
+  ['review', 'Từ vựng', ICON.cards],
+  ['practice', 'Luyện tập', ICON.skills],
   ['exam', 'Luyện thi', ICON.exam],
-  ['knowledge', 'Kiến thức', ICON.book],
   ['progress', 'Tiến độ', ICON.chart]
 ];
 function setTabs(show) {
@@ -3554,19 +3552,12 @@ function setTabs(show) {
   document.body.classList.toggle('lessonmode', !show);
   document.body.classList.toggle('has-tabs', !!show);
   if (!show) return;
-  const code = S.lang;
-  const tabsList = TABS.map(([k, label, d]) => {
-    if (k === 'exam') {
-      const examLabel = code === 'en' ? 'Luyện IELTS' : (code === 'zh' ? 'Luyện HSKK' : 'Luyện JLPT');
-      return [k, examLabel, d];
-    }
-    return [k, label, d];
-  });
-  nav.replaceChildren(...tabsList.map(([k, label, d]) => {
+  nav.replaceChildren(...TABS.map(([k, label, d]) => {
     const isCur = (VIEW === k) ||
-      (k === 'home' && (VIEW === 'home' || VIEW === 'review')) ||
-      (k === 'exam' && (VIEW === 'exam' || VIEW === 'ielts')) ||
-      (k === 'knowledge' && (VIEW === 'knowledge' || VIEW === 'grammar' || VIEW === 'kanji'));
+      (k === 'home' && (VIEW === 'home' || VIEW === 'pick')) ||
+      (k === 'review' && (VIEW === 'review' || VIEW === 'dict')) ||
+      (k === 'practice' && (VIEW === 'practice' || VIEW === 'games' || VIEW === 'knowledge' || VIEW === 'grammar' || VIEW === 'kanji' || VIEW === 'skills' || VIEW === 'speak' || VIEW === 'write')) ||
+      (k === 'exam' && (VIEW === 'exam' || VIEW === 'ielts'));
     return h('button', {
       'aria-current': isCur ? 'page' : null,
       onclick: () => go(k)
@@ -3574,6 +3565,7 @@ function setTabs(show) {
   }));
 }
 function go(k) {
+  ACTIVE_STUDY_MODE = false;
   stopSay();
   if (k === 'skills') {
     VIEW = 'skills';
@@ -3599,6 +3591,8 @@ async function route() {
     if (VIEW !== 'progress') { mount(h('p', { class: 'loading' }, 'Đang tải bài học…')); await loadLang(S.lang); }
     ({
       home: homeView,
+      practice: practiceTabView,
+      games: gamesTabView,
       review: reviewView,
       skills: () => skillsView(SKILL_TAB),
       ielts: ieltsTabView,
@@ -5001,6 +4995,7 @@ function langFlagSvg(code) {
 }
 
 function pickView() {
+  ACTIVE_STUDY_MODE = false;
   setTabs(false);
   const t = todayN();
   const sch = getDaySchedule(t);
@@ -5092,6 +5087,7 @@ function pickView() {
 
 // ===== Màn hình chào =====
 function welcomeView() {
+  ACTIVE_STUDY_MODE = false;
   setTabs(false);
   const name = h('input', { type: 'text', id: 'name', placeholder: 'Ví dụ: Sally', maxlength: '30', autocomplete: 'given-name' });
   let goal = Math.max(20, S.goal || 20), lang = S.lang || 'en';
@@ -5862,7 +5858,174 @@ function dictView() {
     extBox
   ));
 }
+function practiceTabView() {
+  ACTIVE_STUDY_MODE = false;
+  const groups = [
+    {
+      iconEl: '🎧',
+      title: 'Nghe, Nói & Viết Tiếng Nhật',
+      subtitle: 'Luyện nghe chủ đề, nói phản xạ, tập viết Kanji/Kana theo nét & đọc hiểu',
+      chip: '4 kỹ năng',
+      defaultOpen: true,
+      items: [
+        { icon: '🎧', title: 'Luyện Nghe theo chủ đề', desc: 'Nghe từ vựng & mẫu câu giọng chuẩn bản xứ JLPT N5–N1.', badge: 'Nghe', fn: () => { SKILL_TAB = 'listen'; go('skills'); } },
+        { icon: '🎙️', title: 'Luyện Nói & Phản xạ Giao tiếp', desc: 'Luyện phát âm, hội thoại giao tiếp & chấm điểm giọng nói.', badge: 'Nói', fn: () => { SKILL_TAB = 'speak'; go('skills'); } },
+        { icon: '✍️', title: 'Tập viết Kanji & Kana (Nét & Bút thuận)', desc: 'Luyện viết từng nét chữ Hán, Hiragana & Katakana chuẩn thứ tự nét.', badge: 'Viết', fn: () => { SKILL_TAB = 'write'; go('skills'); } },
+        { icon: '💬', title: 'Hội thoại & Đọc hiểu thực tế', desc: 'Luyện đọc hiểu tình huống đời sống, công sở và làm bài tập kiểm tra.', badge: 'Đọc', fn: () => { KNOWLEDGE_TAB = 'read301'; go('knowledge'); } }
+      ]
+    },
+    {
+      iconEl: '📘',
+      title: 'Ngữ pháp, Kanji & Bảng chữ cái',
+      subtitle: 'Hệ thống ngữ pháp JLPT N5–N1, mẹo nhớ Kanji và bảng chữ cái Hiragana/Katakana',
+      chip: '4 chuyên đề',
+      defaultOpen: false,
+      items: [
+        { icon: '📖', title: 'Ngữ pháp JLPT (N5–N1)', desc: 'Cấu trúc câu, mẫu câu ví dụ có Furigana và quiz kiểm tra từng chủ điểm.', badge: 'Ngữ pháp', fn: () => { KNOWLEDGE_TAB = 'gram'; go('knowledge'); } },
+        { icon: '🧩', title: 'Chiết tự & Mẹo nhớ Kanji', desc: 'Phân tích cấu tạo chữ, câu chuyện chiết tự giúp nhớ Kanji lâu.', badge: 'Chiết tự', fn: () => { KNOWLEDGE_TAB = 'chiet_tu'; go('knowledge'); } },
+        { icon: '🈶', title: 'Kho chữ Hán Kanji (N5–N4)', desc: 'Tra cứu âm On/Kun, âm Hán Việt, từ ghép và luyện viết từng chữ.', badge: 'Kanji', fn: () => { KNOWLEDGE_TAB = 'chars'; go('knowledge'); } },
+        { icon: 'あ', title: 'Bảng chữ cái Hiragana & Katakana', desc: 'Học đầy đủ 46 chữ cơ bản, biến âm, âm ghép và luyện phát âm chuẩn.', badge: 'Kana', fn: () => { KNOWLEDGE_TAB = 'kana'; go('knowledge'); } }
+      ]
+    },
+    {
+      iconEl: '🎮',
+      title: 'Trò chơi & Phản xạ từ vựng',
+      subtitle: 'Ghép cặp Tiếng Nhật với nghĩa Tiếng Việt giúp tăng phản xạ mặt chữ',
+      chip: 'Mini-game',
+      defaultOpen: false,
+      items: [
+        { icon: '🎮', title: 'Trò chơi · Ghép cặp Tiếng Nhật – Nghĩa', desc: 'Phản xạ nhanh ghép từ tiếng Nhật đã học với nghĩa tiếng Việt.', badge: 'Chơi ngay', fn: () => go('games') }
+      ]
+    }
+  ];
+
+  const wrap = h('div', { class: 'stack-lg', style: { gap: '12px' } },
+    h('div', { class: 'row between', style: { alignItems: 'center' } },
+      h('h1', { style: { margin: 0 } }, 'Luyện tập'),
+      h('div', { class: 'row', style: { gap: '6px', alignItems: 'center' } },
+        feedbackBtn({ mode: 'practice' }),
+        langSwitch()
+      )
+    ),
+    h('div', { class: 'acc-toolbar' },
+      h('span', { class: 'small muted', style: { fontWeight: 600 } }, '🎯 Chọn nhóm kỹ năng cần rèn luyện'),
+      makeToggleAllBtn(() => wrap, 'details.practice-acc')
+    ),
+    ...groups.map((grp) => accordionItem({
+      cls: 'acc-card practice-acc',
+      iconEl: grp.iconEl,
+      title: grp.title,
+      subtitle: grp.subtitle,
+      defaultOpen: grp.defaultOpen,
+      chips: [h('span', { class: 'chip small' }, grp.chip)],
+      body: grp.items.map((it) => h('button', {
+        class: 'lesson',
+        style: { marginTop: '6px' },
+        onclick: it.fn
+      },
+        h('span', { style: { fontSize: '1.25rem', flexShrink: 0, width: '28px', textAlign: 'center' } }, it.icon),
+        h('div', { class: 'meta' },
+          h('b', { style: { display: 'block', fontSize: '.94rem' } }, it.title),
+          h('span', { class: 'small muted' }, it.desc)
+        ),
+        h('span', { class: 'chip small' }, it.badge)
+      ))
+    }))
+  );
+  mount(wrap);
+}
+
+function gamesTabView() {
+  ACTIVE_STUDY_MODE = true;
+  const d = DATA.ja;
+  const pool = [];
+  if (d && d.topics) {
+    const learnedTopics = d.topics.filter((t) => t.lessons && t.lessons.some((_, i) => lessonDone(t, i)));
+    const src = learnedTopics.length ? learnedTopics : d.topics.slice(0, 5);
+    src.forEach((t) => (t.vocab || []).forEach((v) => {
+      if (v && v.w && v.m && plain(v.w).length <= 8) pool.push({ ja: plain(v.w), kana: v.r || '', vi: v.m });
+    }));
+  }
+  const PAIRS = pool.length >= 6
+    ? shuffle(pool).slice(0, 6)
+    : [
+        { ja: 'こんにちは', kana: 'konnichiwa', vi: 'xin chào' },
+        { ja: 'ありがとう', kana: 'arigatou', vi: 'cảm ơn' },
+        { ja: '友達', kana: 'ともだち', vi: 'bạn bè' },
+        { ja: '勉強', kana: 'べんきょう', vi: 'học tập' },
+        { ja: '仕事', kana: 'しごと', vi: 'công việc' },
+        { ja: '時間', kana: 'じかん', vi: 'thời gian' }
+      ];
+  let selJa = null, selVi = null;
+  const matched = new Set();
+  const viList = [...PAIRS].sort((a, b) => a.vi.localeCompare(b.vi));
+
+  function renderGame() {
+    mount(h('div', { class: 'stack', style: { gap: '12px' } },
+      h('div', { class: 'row between', style: { alignItems: 'center' } },
+        h('button', { class: 'ghost mini', onclick: () => go('practice') }, '← Luyện tập'),
+        h('button', { class: 'ghost mini', onclick: () => { matched.clear(); selJa = null; selVi = null; renderGame(); } }, 'Chơi lại')
+      ),
+      h('div', { class: 'panel stack', style: { padding: '14px', gap: '2px' } },
+        h('h2', { style: { margin: 0, fontSize: '1.2rem' } }, '🎮 Trò chơi · Ghép cặp Tiếng Nhật – Nghĩa'),
+        h('p', { class: 'small muted', style: { margin: 0 } }, `Đã ghép: ${matched.size}/${PAIRS.length} cặp`)
+      ),
+      matched.size === PAIRS.length
+        ? h('div', { class: 'panel stack center', style: { padding: '20px', gap: '8px', background: 'rgba(16,185,129,0.1)' } },
+            h('div', { style: { fontSize: '1.5rem' } }, '🎉'),
+            h('div', { style: { fontWeight: 700 } }, 'Tuyệt vời! Bạn đã ghép đúng toàn bộ!'),
+            h('button', { class: 'btn small', onclick: () => gamesTabView() }, 'Chơi ván mới')
+          )
+        : h('div', { style: { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' } },
+            h('div', { class: 'stack', style: { gap: '8px' } },
+              PAIRS.map((p) => {
+                const done = matched.has(p.ja);
+                const active = selJa === p.ja;
+                return h('button', {
+                  class: active ? 'btn' : 'ghost',
+                  disabled: done,
+                  style: { opacity: done ? 0.35 : 1, fontWeight: 700, display: 'flex', flexDirection: 'column', gap: '2px', padding: '10px' },
+                  onclick: () => {
+                    selJa = p.ja;
+                    say('ja', p.ja);
+                    if (selVi) {
+                      const found = PAIRS.find((x) => x.ja === selJa && x.vi === selVi);
+                      if (found) matched.add(found.ja);
+                      selJa = null; selVi = null;
+                    }
+                    renderGame();
+                  }
+                }, h('span', { lang: 'ja', style: { fontSize: '1.1rem' } }, p.ja), (p.kana && p.kana !== p.ja) ? h('span', { class: 'small muted', style: { fontWeight: 400 } }, p.kana) : null);
+              })
+            ),
+            h('div', { class: 'stack', style: { gap: '8px' } },
+              viList.map((p) => {
+                const done = matched.has(p.ja);
+                const active = selVi === p.vi;
+                return h('button', {
+                  class: active ? 'btn' : 'ghost',
+                  disabled: done,
+                  style: { opacity: done ? 0.35 : 1, padding: '10px' },
+                  onclick: () => {
+                    selVi = p.vi;
+                    if (selJa) {
+                      const found = PAIRS.find((x) => x.ja === selJa && x.vi === selVi);
+                      if (found) matched.add(found.ja);
+                      selJa = null; selVi = null;
+                    }
+                    renderGame();
+                  }
+                }, p.vi);
+              })
+            )
+          )
+    ));
+  }
+  renderGame();
+}
+
 function homeView(opts = {}) {
+  ACTIVE_STUDY_MODE = false;
   const _keepY = opts && opts.preserveScroll ? window.scrollY : null;
   const d = DATA[S.lang], st = streak(), xp = xpOf(todayN(), S.lang), due = dueIn(S.lang);
   const langCats = CATEGORIES[S.lang];
@@ -13740,6 +13903,7 @@ function startCategoryExam(code, catObj, topics) {
 }
 
 function lessonView(t, i, opts = null) {
+  ACTIVE_STUDY_MODE = true;
   VIEW = 'lesson'; setTabs(false);
   const catExam = opts && opts.catExam;
   setFeedbackContext({ mode: 'lesson', topicId: t.id, topicTitle: t.sub || t.title, lessonIndex: i, lessonKind: t.lessons[i].kind, lessonTitle: lessonTitle(t, i) });
@@ -13749,7 +13913,7 @@ function lessonView(t, i, opts = null) {
   if (catExam) catExam.topics.slice(0, 6).forEach((subT) => preloadTopicAudio(code, subT));
   else preloadTopicAudio(code, t);
   if (t.gram && t.gram.length && DATA[code] && DATA[code].grammar) preloadGrammarAudio(code, t.gram.map((gid) => DATA[code].grammar[gid]).filter(Boolean));
-  const exit = () => { stopSay(); setFeedbackContext(null); go('home'); };
+  const exit = () => { ACTIVE_STUDY_MODE = false; stopSay(); setFeedbackContext(null); go('home'); };
 
   function step() {
     stopSay();
@@ -14311,6 +14475,7 @@ function lessonView(t, i, opts = null) {
   }
 
   function finish() {
+    ACTIVE_STUDY_MODE = false;
     const all = [...first.values()], graded = all.filter((r) => !r.self);
     const correct = graded.filter((r) => r.correct).length, total = graded.length;
     const pct = total ? Math.round(correct / total * 100) : 100;
@@ -14710,6 +14875,7 @@ function startTopicFlashcard(t, customWords, fromView, lessonIdx) {
 let REVIEW_SKILL = 'vocab'; // Ôn tập ngắt quãng chỉ ôn từ mới theo yêu cầu
 
 function reviewView(forceExtra = false) {
+  ACTIVE_STUDY_MODE = false;
   const code = S.lang, t0 = todayN();
   ensureSrsItems(code);
   REVIEW_SKILL = 'vocab';
@@ -14805,6 +14971,7 @@ function reviewView(forceExtra = false) {
     stopSay();
     window.scrollTo(0, 0);
     const item = queue[0];
+    ACTIVE_STUDY_MODE = !!item;
     if (!item) {
       checkAch();
       const afterDone = getReviewedToday(code, t0);
@@ -16152,6 +16319,7 @@ function renderReadSkillsRich(code, d, onRefresh = () => skillsView('read')) {
 }
 
 function skillsView(tab) {
+  ACTIVE_STUDY_MODE = true;
   stopSay();
   if (tab) SKILL_TAB = tab;
   VIEW = 'skills';
@@ -16249,6 +16417,7 @@ function guideColor() {
   return '#' + a.map((x, i) => Math.round(x * 0.28 + b[i] * 0.72).toString(16).padStart(2, '0')).join('');
 }
 function charView(code, c, list) {
+  ACTIVE_STUDY_MODE = true;
   const idx = list.indexOf(c), box = h('div', { class: 'charbox' });
   const status = h('p', { class: 'center small muted', 'aria-live': 'polite' }, 'Đang tải nét chữ…');
   const strokeBadge = h('span', { class: 'chip good', style: { marginLeft: '8px', fontSize: '.85rem', verticalAlign: 'middle' }, hidden: true });
@@ -16507,6 +16676,7 @@ function fillBlock(t) {
 
 // ===== Ngữ pháp và kanji =====
 function grammarView(t, backTo) {
+  ACTIVE_STUDY_MODE = true;
   const code = t.lang, d = DATA[code], langAttr = LANGS[code].lang;
   const back = h('div', { class: 'topbar' }, h('button', { class: 'ghost', onclick: () => go(backTo || 'home') }, backTo === 'grammar' ? '← Về tab Ngữ pháp' : '← Về trang Học'), h('span', { class: 'grow' }), feedbackBtn({ mode: 'grammar', topicId: t.id, topicTitle: t.sub || t.title }));
   const topicGids = t.gram || [];
@@ -17457,6 +17627,7 @@ function gqBuild(levelKey, onlyWrong, code = S.lang) {
   return qs;
 }
 function grammarQuizView(levelKey, onlyWrong, customOpts) {
+  ACTIVE_STUDY_MODE = true;
   const code = S.lang, langAttr = LANGS[code].lang;
   const qs = customOpts && customOpts.qs ? customOpts.qs : gqBuild(levelKey, onlyWrong, code);
   preloadTextsAudio(code, qs.map((q) => q && q.e && q.e[0]).filter(Boolean));
@@ -18165,6 +18336,7 @@ function renderEnglishKnowledgeView() {
 }
 
 function knowledgeTabView() {
+  ACTIVE_STUDY_MODE = true;
   const code = S.lang;
   if (code === 'en') {
     return renderEnglishKnowledgeView();
@@ -20132,6 +20304,7 @@ function renderHskkExamView() {
 
 
 function examTabView() {
+  ACTIVE_STUDY_MODE = false;
   const code = S.lang;
   if (code === 'en') {
     return ieltsTabView();
@@ -20384,6 +20557,7 @@ async function startJlptLevelExam(lv, opts = {}) {
   let totalSec = parseHintMin(exam.timeHint) * 60;
   let remSec = totalSec;
   let paused = false;
+  ACTIVE_STUDY_MODE = true;
 
   const catId = level.toLowerCase();
   const catObj = opts.catObj || ((CATEGORIES.ja || []).find((c) => c.id === catId) || { id: catId, level, short: level, name: level });
@@ -22223,6 +22397,7 @@ function themeSettingPanel() {
     h('p', { class: 'small muted', style: { margin: 0 } }, '“Theo máy” tự đổi Sáng/Tối theo cài đặt của điện thoại hoặc máy tính.'));
 }
 function progressView() {
+  ACTIVE_STUDY_MODE = false;
   const t = todayN(), days = Array.from({ length: 7 }, (_, i) => t - 6 + i);
   const xd = (d) => xpOf(d, S.lang);
   const max = Math.max(goal(), ...days.map(xd));
