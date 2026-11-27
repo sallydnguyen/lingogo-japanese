@@ -260,7 +260,7 @@ details.duo-unit[open] > summary .acc-arrow { transform: rotate(180deg); }
 .duo-node-anchor { display: flex; flex-direction: column; align-items: center; transform: translateX(var(--duo-x, 0px)); transition: transform .2s ease; position: relative; }
 .duo-float-tip {
   position: relative; margin-bottom: 6px; padding: 7px 16px; border-radius: 12px;
-  background: #ffffff; border: 2px solid #e2e8f0; color: #1cb0f6;
+  background: #ffffff; border: 2px solid #e2e8f0; color: var(--sec-col, #1cb0f6);
   font-size: .82rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase;
   box-shadow: 0 4px 10px rgba(15, 23, 42, .12); animation: duoBounce 1.8s ease-in-out infinite;
   white-space: nowrap; cursor: pointer; min-height: 0; z-index: 2;
@@ -300,10 +300,10 @@ details.duo-unit[open] > summary .acc-arrow { transform: rotate(180deg); }
   transition: transform .1s ease, box-shadow .1s ease; cursor: pointer;
 }
 .duo-btn.cur, .duo-btn.prog {
-  background: #1cb0f6; color: #fff;
-  box-shadow: 0 8px 0 #1899d6, inset 0 2px 0 rgba(255,255,255,.24);
+  background: var(--sec-col, #1cb0f6); color: #fff;
+  box-shadow: 0 8px 0 var(--sec-lip, #1899d6), inset 0 2px 0 rgba(255,255,255,.24);
 }
-.duo-btn.cur:active, .duo-btn.prog:active { transform: translateY(1px); box-shadow: 0 3px 0 #1899d6; }
+.duo-btn.cur:active, .duo-btn.prog:active { transform: translateY(1px); box-shadow: 0 3px 0 var(--sec-lip, #1899d6); }
 .duo-btn.done {
   background: #ffc800; color: #fff;
   box-shadow: 0 8px 0 #d69e00, inset 0 2px 0 rgba(255,255,255,.28);
@@ -1469,7 +1469,7 @@ input.ielts-inline-input {
    Dữ liệu bài học nằm trong data/<ngôn ngữ>.json (tải khi cần), âm thanh thu sẵn
    trong audio/, nét chữ trong data/strokes-<zh|ja>.json.
    ===================================================================== */
-const APP_BUILD_ID = '20261127-0510';
+const APP_BUILD_ID = '20261127-0610';
 const LANGS = {
   ja: { label: '日本語', vi: 'Tiếng Nhật', short: 'Nhật', folder: '', tts: 'ja-JP', rec: 'ja-JP', lang: 'ja', cjk: true },
 };
@@ -12224,7 +12224,7 @@ function topicCard(t, nx, num, idxInPhase = 0, unitMeta = null) {
   const shiftX = offsets[idxInPhase % offsets.length];
 
   const btnCls = isDone ? 'done' : (isCur ? 'cur' : (done > 0 ? 'prog' : 'idle'));
-  const ringCol = isDone ? '#ffc800' : '#1cb0f6';
+  const ringCol = isDone ? '#ffc800' : 'var(--sec-col, #1cb0f6)';
   const showRing = btnCls === 'cur' || btnCls === 'prog';
   const duoIcon = (kind) => {
     const ns = 'http://www.w3.org/2000/svg';
