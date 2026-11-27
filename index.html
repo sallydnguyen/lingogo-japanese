@@ -166,6 +166,184 @@ select { width: 100%; }
 .lesson.done .dot { background: var(--good-bg); color: var(--good); }
 .lesson.next { border: 2px solid var(--teal); }
 .lesson .meta { flex: 1; min-width: 0; }
+.sec-acc { border: none; border-radius: 0; background: transparent; overflow: visible; }
+.sec-hdr {
+  width: 100%; border: 2px solid rgba(255, 255, 255, .16); border-radius: 18px;
+  background: var(--sec-col, #58cc02); color: #fff;
+  padding: 14px 15px; display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; text-align: left; cursor: pointer; list-style: none; user-select: none;
+  box-shadow: 0 4px 0 var(--sec-lip, #46a302);
+  text-shadow: 0 1px 1px rgba(0, 0, 0, .14);
+  transition: filter .15s ease, border-color .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.sec-hdr:hover { filter: brightness(1.03); }
+summary.sec-hdr::-webkit-details-marker { display: none; }
+.sec-hdr .acc-arrow { transition: transform .18s ease; opacity: .95; flex: none; font-size: .9rem; color: #fff; }
+.sec-ico {
+  width: 46px; height: 46px; border-radius: 14px; flex: none;
+  display: grid; place-items: center; font-size: 1.5rem; line-height: 1;
+  background: rgba(255, 255, 255, .2); border: 1.5px solid rgba(255, 255, 255, .36);
+}
+.sec-kicker {
+  font-size: .7rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase;
+  color: rgba(255, 255, 255, .95);
+}
+.sec-hdr .muted { color: rgba(255, 255, 255, .9); font-weight: 600; }
+.sec-hdr .chip.level.level,
+:root[data-theme="dark"] .sec-hdr .chip.level.level {
+  background: rgba(0, 0, 0, .22); color: #fff;
+  border: 1px solid rgba(255, 255, 255, .42); box-shadow: none; text-shadow: none;
+}
+.sec-prog {
+  height: 6px; border-radius: 99px; background: rgba(0, 0, 0, .2);
+  margin-top: 7px; overflow: hidden; width: 100%;
+}
+.sec-prog > i { display: block; height: 100%; background: #fff; border-radius: 99px; transition: width .3s ease; }
+.sec-acc.sec-featured > .sec-hdr,
+details.sec-acc[open] > .sec-hdr {
+  border-color: rgba(255, 255, 255, .44);
+  box-shadow: 0 4px 0 var(--sec-lip, #46a302), 0 0 0 3px var(--sec-soft, rgba(88, 204, 2, .22)), 0 8px 22px var(--sec-glow, rgba(88, 204, 2, .28));
+}
+details.sec-acc[open] > .sec-hdr .acc-arrow { transform: rotate(180deg); }
+.sec-body { padding: 14px 0 6px; display: flex; flex-direction: column; gap: 14px; }
+.sec-test-btn {
+  flex: none; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 36px; padding: 6px 12px; border-radius: 12px;
+  background: rgba(0, 0, 0, .16); border: 2px solid rgba(255, 255, 255, .38);
+  color: #fff; box-shadow: 0 2px 0 rgba(0, 0, 0, .16); text-shadow: none;
+  font-size: .74rem; font-weight: 800; letter-spacing: .05em;
+  text-transform: uppercase; cursor: pointer; white-space: nowrap;
+  transition: background .15s ease, transform .1s ease;
+}
+.sec-test-btn:hover { background: rgba(0, 0, 0, .26); }
+.sec-test-btn:active { transform: translateY(2px); box-shadow: none; }
+.duo-unit { border: none; border-radius: 0; background: transparent; overflow: visible; margin-bottom: 4px; }
+summary.duo-unit-hdr {
+  width: 100%; border: 2px solid var(--unit-col, #58cc02); border-radius: 16px;
+  background: transparent; padding: 13px 15px;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  text-align: left; color: var(--ink); cursor: pointer; list-style: none; user-select: none;
+  box-shadow: 0 3px 0 var(--unit-lip, #46a302);
+  transition: background .15s ease, box-shadow .15s ease;
+}
+summary.duo-unit-hdr:hover { background: var(--unit-soft, rgba(88, 204, 2, .08)); }
+summary.duo-unit-hdr::-webkit-details-marker { display: none; }
+.duo-unit-hdr .acc-arrow { transition: transform .18s ease; opacity: .95; flex: none; font-size: .88rem; color: var(--unit-ink, var(--unit-col, #46a302)); }
+details.duo-unit[open] > summary .acc-arrow { transform: rotate(180deg); }
+.duo-unit-hdr .duo-u-meta { flex: 1; min-width: 0; }
+.duo-unit-hdr .duo-u-kicker {
+  font-size: .7rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase;
+  color: var(--unit-ink, var(--unit-col, #46a302)); display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.duo-unit-hdr .duo-u-title { font-size: 1.03rem; font-weight: 800; color: var(--ink); display: block; line-height: 1.26; margin-top: 2px; }
+.duo-guidebook-btn {
+  flex: none; display: inline-flex; align-items: center; gap: 5px;
+  min-height: 36px; padding: 6px 12px; border-radius: 12px;
+  background: transparent; border: 2px solid var(--unit-col, #58cc02);
+  box-shadow: 0 2px 0 var(--unit-lip, #46a302);
+  color: var(--unit-ink, var(--unit-col, #46a302)); font-size: .72rem; font-weight: 800; letter-spacing: .04em;
+  text-transform: uppercase; cursor: pointer; white-space: nowrap;
+  transition: background .15s ease, transform .1s ease;
+}
+.duo-guidebook-btn:hover { background: var(--unit-soft, rgba(88, 204, 2, .12)); }
+.duo-guidebook-btn:active { transform: translateY(2px); box-shadow: none; }
+:root[data-theme="dark"] summary.duo-unit-hdr .duo-u-kicker,
+:root[data-theme="dark"] summary.duo-unit-hdr .acc-arrow,
+:root[data-theme="dark"] .duo-guidebook-btn {
+  color: var(--unit-col, #58cc02);
+}
+.duo-path {
+  display: flex; flex-direction: column; align-items: center; gap: 26px;
+  padding: 26px 8px 18px; position: relative;
+}
+.duo-step { display: flex; flex-direction: column; align-items: center; width: 100%; position: relative; }
+.duo-node-anchor { display: flex; flex-direction: column; align-items: center; transform: translateX(var(--duo-x, 0px)); transition: transform .2s ease; position: relative; }
+.duo-float-tip {
+  position: relative; margin-bottom: 6px; padding: 7px 16px; border-radius: 12px;
+  background: #ffffff; border: 2px solid #e2e8f0; color: #1cb0f6;
+  font-size: .82rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase;
+  box-shadow: 0 4px 10px rgba(15, 23, 42, .12); animation: duoBounce 1.8s ease-in-out infinite;
+  white-space: nowrap; cursor: pointer; min-height: 0; z-index: 2;
+}
+.duo-float-tip::before {
+  content: ''; position: absolute; left: 50%; bottom: -7px; transform: translateX(-50%) rotate(45deg);
+  width: 11px; height: 11px; background: #ffffff; border-right: 2px solid #e2e8f0; border-bottom: 2px solid #e2e8f0;
+}
+.duo-float-tip::after {
+  content: ''; position: absolute; left: 50%; bottom: 0; transform: translateX(-50%);
+  width: 18px; height: 4px; background: #ffffff;
+}
+:root[data-theme="dark"] .duo-float-tip {
+  background: #202f36; border-color: #37464f; box-shadow: 0 4px 12px rgba(0, 0, 0, .3);
+}
+:root[data-theme="dark"] .duo-float-tip::before {
+  background: #202f36; border-right-color: #37464f; border-bottom-color: #37464f;
+}
+:root[data-theme="dark"] .duo-float-tip::after { background: #202f36; }
+@keyframes duoBounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+.duo-node-stage {
+  position: relative; width: 112px; height: 98px;
+  display: flex; align-items: center; justify-content: center;
+}
+.duo-node-stage.compact { width: 78px; height: 68px; }
+.duo-ring-svg {
+  position: absolute; inset: 0; width: 112px; height: 98px;
+  pointer-events: none; overflow: visible;
+}
+.duo-ring-track { stroke: #d8e0e8; }
+:root[data-theme="dark"] .duo-ring-track { stroke: #37464f; }
+.duo-btn {
+  position: relative; z-index: 1;
+  width: 74px; height: 60px; min-height: 0; padding: 0; border-radius: 50%; border: none;
+  display: flex; align-items: center; justify-content: center;
+  transform: translateY(-3px);
+  transition: transform .1s ease, box-shadow .1s ease; cursor: pointer;
+}
+.duo-btn.cur, .duo-btn.prog {
+  background: #1cb0f6; color: #fff;
+  box-shadow: 0 8px 0 #1899d6, inset 0 2px 0 rgba(255,255,255,.24);
+}
+.duo-btn.cur:active, .duo-btn.prog:active { transform: translateY(1px); box-shadow: 0 3px 0 #1899d6; }
+.duo-btn.done {
+  background: #ffc800; color: #fff;
+  box-shadow: 0 8px 0 #d69e00, inset 0 2px 0 rgba(255,255,255,.28);
+}
+.duo-btn.done:active { transform: translateY(1px); box-shadow: 0 3px 0 #d69e00; }
+.duo-btn.idle {
+  width: 72px; height: 56px;
+  background: #e5e5e5; color: #9ca3af;
+  box-shadow: 0 8px 0 #c7c7c7, inset 0 2px 0 rgba(255,255,255,.5);
+}
+.duo-btn.idle:active { transform: translateY(1px); box-shadow: 0 3px 0 #c7c7c7; }
+:root[data-theme="dark"] .duo-btn.idle {
+  background: #37464f; color: #6e818d;
+  box-shadow: 0 8px 0 #263138, inset 0 2px 0 rgba(255,255,255,.06);
+}
+:root[data-theme="dark"] .duo-btn.idle:active { box-shadow: 0 3px 0 #263138; }
+.duo-popover {
+  position: relative; width: 100%; max-width: 440px; margin-top: 14px; padding: 14px; border-radius: 18px;
+  background: var(--surface); border: 2px solid var(--bubble-col, #1cb0f6);
+  box-shadow: 0 12px 28px rgba(0,0,0,.22);
+  display: flex; flex-direction: column; gap: 10px; animation: fadeInDown .16s ease; z-index: 3;
+}
+.duo-popover::before, .duo-popover::after {
+  content: ''; position: absolute; left: clamp(28px, calc(50% + var(--duo-x, 0px)), calc(100% - 28px));
+  transform: translateX(-50%) rotate(45deg); pointer-events: none;
+}
+.duo-popover::before {
+  top: -10px; width: 18px; height: 18px; background: var(--surface);
+  border-top: 2px solid var(--bubble-col, #1cb0f6); border-left: 2px solid var(--bubble-col, #1cb0f6);
+}
+.duo-popover::after {
+  top: -7px; width: 16px; height: 16px; background: var(--surface);
+}
+.duo-cta-btn {
+  width: 100%; border: none; border-radius: 14px; min-height: 46px; padding: 10px 14px;
+  font-weight: 800; font-size: .94rem; letter-spacing: .02em; color: #fff;
+  background: var(--bubble-col, #1cb0f6);
+  box-shadow: 0 4px 0 rgba(0,0,0,.22); transition: transform .1s ease, box-shadow .1s ease;
+}
+.duo-cta-btn:active { transform: translateY(2px); box-shadow: 0 2px 0 rgba(0,0,0,.22); }
 .extras { display: flex; gap: 8px; flex-wrap: wrap; }
 .chip { display: inline-block; font-size: .75rem; padding: 2px 8px; border-radius: 99px; background: var(--sunk); color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .chip.good { background: var(--good-bg); color: var(--good); }
@@ -1291,7 +1469,7 @@ input.ielts-inline-input {
    Dữ liệu bài học nằm trong data/<ngôn ngữ>.json (tải khi cần), âm thanh thu sẵn
    trong audio/, nét chữ trong data/strokes-<zh|ja>.json.
    ===================================================================== */
-const APP_BUILD_ID = '20261126-0041';
+const APP_BUILD_ID = '20261127-0445';
 const LANGS = {
   ja: { label: '日本語', vi: 'Tiếng Nhật', short: 'Nhật', folder: '', tts: 'ja-JP', rec: 'ja-JP', lang: 'ja', cjk: true },
 };
@@ -1495,16 +1673,16 @@ function renderMiniWeekChart(code, t) {
 
   return h('div', { class: 'mini-week-box' },
     h('div', { class: 'row between', style: { marginBottom: '3px', fontSize: '.74rem', color: 'var(--muted)' } },
-      h('span', { style: { fontWeight: 600 } }, 'XP 7 ngày qua:'),
-      h('span', {}, 'Mục tiêu hôm nay: ' + g + ' XP')
+      h('span', { style: { fontWeight: 600 } }, 'Phút học 7 ngày qua:'),
+      h('span', {}, 'Mục tiêu hôm nay: ' + g + ' phút')
     ),
-    h('div', { class: 'mini-week', role: 'img', 'aria-label': days.map((d) => wd[dayDate(d).getUTCDay()] + ': ' + xd(d) + ' XP').join(', ') },
+    h('div', { class: 'mini-week', role: 'img', 'aria-label': days.map((d) => wd[dayDate(d).getUTCDay()] + ': ' + xd(d) + ' phút').join(', ') },
       days.map((d) => {
         const val = xd(d);
         const isToday = d === t;
         const pct = Math.min(100, Math.round((val / max) * 100));
-        return h('div', { class: 'mini-day' + (isToday ? ' today' : '') + (val >= g ? ' met' : ''), title: wd[dayDate(d).getUTCDay()] + ': ' + val + ' XP' },
-          h('span', { class: 'mini-val' }, val > 0 ? val : ''),
+        return h('div', { class: 'mini-day' + (isToday ? ' today' : '') + (val >= g ? ' met' : ''), title: wd[dayDate(d).getUTCDay()] + ': ' + val + ' phút' },
+          h('span', { class: 'mini-val' }, val > 0 ? (val + 'p') : ''),
           h('div', { class: 'mini-bar-wrap' },
             h('i', { style: { height: Math.max(pct > 0 ? 12 : 4, pct) + '%' } })
           ),
@@ -1519,6 +1697,67 @@ function renderMiniWeekChart(code, t) {
 function cleanPhaseName(name) {
   if (!name) return '';
   return name.replace(/^(A[12]|B[12]|C[12]|HSK\s*(3\.0)?\s*(Cấp\s*)?\d+|JLPT\s*N\d+|N[1-5])\s*[·.:-]\s*/i, '').trim();
+}
+function buildCurriculumSections(code, d) {
+  const cats = (CATEGORIES[code] || []).filter((c) => c.id !== 'all');
+  const defCat = code === 'zh' ? 'hsk1' : (code === 'ja' ? 'n5' : 'a1');
+  if (!cats.length) {
+    const units = [];
+    let uCur = null;
+    for (const t of (d.topics || [])) {
+      const uName = cleanPhaseName(t.phase) || ('Unit ' + (units.length + 1));
+      if (!uCur || uCur.name !== uName) {
+        uCur = { num: units.length + 1, secNum: 1, secId: 'all', secLevel: '', id: 'all:u' + (units.length + 1), name: uName, topics: [] };
+        units.push(uCur);
+      }
+      uCur.topics.push(t);
+    }
+    return [{ num: 1, id: 'all', name: d.name || 'Lộ trình', level: '', short: '', icon: '📘', desc: '', units, topics: d.topics || [] }];
+  }
+  return cats.map((c, secIdx) => {
+    const secTopics = (d.topics || []).filter((t) => (t.category || defCat) === c.id);
+    const rawUnits = [];
+    let uCur = null;
+    for (const t of secTopics) {
+      const uName = cleanPhaseName(t.phase) || ('Chủ đề ' + (rawUnits.length + 1));
+      if (!uCur || uCur.name !== uName) {
+        uCur = { name: uName, topics: [] };
+        rawUnits.push(uCur);
+      }
+      uCur.topics.push(t);
+    }
+    const expanded = [];
+    rawUnits.forEach((ru) => {
+      if (ru.topics.length > 7) {
+        for (let i = 0; i < ru.topics.length; i += 5) {
+          expanded.push({ name: `${ru.name} (Phần ${Math.floor(i / 5) + 1})`, topics: ru.topics.slice(i, i + 5) });
+        }
+      } else {
+        expanded.push(ru);
+      }
+    });
+    const units = expanded.map((u, ui) => ({
+      num: ui + 1,
+      secNum: secIdx + 1,
+      secId: c.id,
+      secLevel: c.level,
+      id: `${c.id}:u${ui + 1}`,
+      name: u.name,
+      topics: u.topics
+    }));
+    return {
+      num: secIdx + 1,
+      id: c.id,
+      name: String(c.name || '').replace(/^(?:Sơ cấp\s*\d+|Trung cấp\s*\d+)\s*[·.:-]\s*/i, '').trim() || c.name,
+      level: c.level,
+      short: c.short,
+      icon: c.icon,
+      desc: c.desc,
+      catObj: c,
+      units,
+      topics: secTopics
+    };
+  }).filter((s) => s.topics.length > 0);
 }
 const EN_CATEGORIES = CATEGORIES.en;
 let subjectsOpen = false;
@@ -1826,7 +2065,7 @@ function goal(code = S.lang, d = todayN()) {
 
 const xpOf = (d, code) => ((S.dl || {})[d] || {})[code] || 0;
 const metGoal = (d, code) => xpOf(d, code) >= goal(code, d);
-// Duy trì chuỗi ngày học liên tục (Streak): Chỉ cần người học duy trì việc học đều đặn mỗi ngày (tối thiểu 10 XP hoặc đạt mục tiêu)
+// Duy trì chuỗi ngày học liên tục (Streak): ít nhất 10 phút học mỗi ngày là đạt mốc
 const hasLearnedDay = (d, code) => xpOf(d, code) >= Math.min(10, goal(code, d));
 
 function streak(code = S.lang) {
@@ -1848,9 +2087,23 @@ function addXp(n, code = S.lang) {
   S.days[t] = (S.days[t] || 0) + n;
   S.dl = S.dl || {}; S.dl[t] = S.dl[t] || {}; S.dl[t][code] = (S.dl[t][code] || 0) + n;
   save();
-  if (!before && metGoal(t, code)) setTimeout(() => toast('Đạt mục tiêu ' + goal(code, t) + ' XP ' + LANGS[code].short + ' hôm nay! 🎉'), 300);
+  if (!before && metGoal(t, code)) setTimeout(() => toast('Đạt mục tiêu ' + goal(code, t) + ' phút học ' + LANGS[code].short + ' hôm nay! 🎉'), 300);
 }
-const XP_ITEM = 5; // mỗi từ (hoặc kanji, câu, tình huống) làm đúng = 5 XP
+const XP_ITEM = 0; // Tính tiến độ theo thời gian học (phút), không cộng XP theo từng từ
+const ACTIVE_STUDY_VIEWS = new Set(['lesson', 'review', 'skills', 'knowledge', 'grammar', 'kanji', 'exam', 'ielts', 'speak', 'write']);
+let STUDY_ACTIVE_SEC = 0;
+function isActiveStudyView() {
+  return typeof VIEW === 'string' && ACTIVE_STUDY_VIEWS.has(VIEW);
+}
+setInterval(() => {
+  if (typeof document !== 'undefined' && document.visibilityState === 'visible' && S && S.name && isActiveStudyView()) {
+    STUDY_ACTIVE_SEC += 1;
+    if (STUDY_ACTIVE_SEC >= 60) {
+      STUDY_ACTIVE_SEC -= 60;
+      addXp(1, S.lang || 'ja');
+    }
+  }
+}, 1000);
 
 // ===== Ôn tập ngắt quãng FSRS (Free Spaced Repetition Scheduler: Stability st + Difficulty d + Box b 0–6) =====
 const IV = [1, 1, 3, 7, 14, 30, 60];
@@ -3124,7 +3377,13 @@ function makeToggleAllBtn(getContainer, selector, { groupSelector = null, labelO
     const allSel = groupSelector ? (groupSelector + ', ' + selector) : selector;
     const items = [...root.querySelectorAll(selector)];
     const wantOpen = items.some((d) => !d.open);
-    root.querySelectorAll(allSel).forEach((d) => { d.open = wantOpen; });
+    if (wantOpen) {
+      items.forEach((d) => { if (typeof d._hydrate === 'function') d._hydrate(); });
+    }
+    root.querySelectorAll(allSel).forEach((d) => {
+      if (wantOpen && typeof d._hydrate === 'function') d._hydrate();
+      d.open = wantOpen;
+    });
     btn.textContent = wantOpen ? labelClose : labelOpen;
   };
   queueMicrotask(sync);
@@ -5602,45 +5861,34 @@ function dictView() {
     extBox
   ));
 }
-function homeView() {
+function homeView(opts = {}) {
+  const _keepY = opts && opts.preserveScroll ? window.scrollY : null;
   const d = DATA[S.lang], st = streak(), xp = xpOf(todayN(), S.lang), due = dueIn(S.lang);
   const langCats = CATEGORIES[S.lang];
-  if (S.lang === 'en') {
-    if (!S.enCat || S.enCat === 'life') S.enCat = 'a1';
-    else if (S.enCat === 'hobbies') S.enCat = 'b1';
-    else if (S.enCat === 'business') S.enCat = 'b2';
-  }
-  if (S.lang === 'zh') {
-    if (!S.zhCat || S.zhCat === 'basic') S.zhCat = 'hsk1';
-    else if (S.zhCat === 'comm') S.zhCat = 'hsk2';
-    else if (S.zhCat === 'business') S.zhCat = 'hsk4';
-    else if (S.zhCat === 'advanced') S.zhCat = 'hsk5';
-  }
   if (S.lang === 'ja') {
-    if (!S.jaCat || S.jaCat === 'basic') S.jaCat = 'n5';
+    if (!S.jaCatAllDefault || S.jaSecMigrated !== 1) { S.jaCat = 'all'; S.jaCatAllDefault = 1; S.jaSecMigrated = 1; save(); }
+    if (!S.jaCat || S.jaCat === 'basic') S.jaCat = 'all';
     else if (S.jaCat === 'comm') S.jaCat = 'n4';
     else if (S.jaCat === 'kanji') S.jaCat = 'n5';
   }
-  const curCat = langCats ? (S.lang === 'en' ? (S.enCat || 'a1') : (S.lang === 'zh' ? (S.zhCat || 'hsk1') : (S.jaCat || 'n5'))) : 'all';
-  const nx = nextLesson(d, curCat);
+  const curCat = langCats ? (S.jaCat || 'all') : 'all';
   const gf = h('i'); requestAnimationFrame(() => { gf.style.width = Math.min(100, Math.round((xp / goal()) * 100)) + '%'; });
 
-  const defCategory = S.lang === 'zh' ? 'hsk1' : (S.lang === 'ja' ? 'n5' : 'a1');
-  const filteredTopics = (langCats && curCat !== 'all')
-    ? d.topics.filter((t) => (t.category || defCategory) === curCat)
-    : d.topics;
+  const allSections = buildCurriculumSections(S.lang, d);
+  const totalUnitsCount = allSections.reduce((sum, s) => sum + s.units.length, 0);
+  const curSecObj = curCat !== 'all' ? (allSections.find((s) => s.id === curCat) || null) : null;
+  const visibleSections = curSecObj ? [curSecObj] : allSections;
+  const visibleUnitsCount = visibleSections.reduce((sum, s) => sum + s.units.length, 0);
+  const filteredTopics = curSecObj ? curSecObj.topics : d.topics;
 
-  const filteredHasOpen = [...openTopics].some((k) => filteredTopics.some((t) => k === S.lang + ':' + t.id));
-  if (!filteredHasOpen && nx) openTopics.add(S.lang + ':' + nx.t.id);
-
-  const phases = []; let cur = null;
-  for (const t of filteredTopics) {
-    if (!cur || cur.name !== t.phase) { cur = { name: t.phase, topics: [] }; phases.push(cur); }
-    cur.topics.push(t);
-  }
+  const findNextIn = (list) => {
+    for (const t of list) for (let i = 0; i < t.lessons.length; i++) if (!lessonDone(t, i)) return { t, i };
+    return null;
+  };
+  const nx = findNextIn(filteredTopics) || nextLesson(d, 'all');
 
   const curCatObj = langCats ? (langCats.find((c) => c.id === curCat) || langCats[0]) : null;
-  const catBar = langCats ? h('div', { class: 'subjects-box stack', style: { gap: '6px', margin: '4px 0' } },
+  const catBar = h('div', { class: 'subjects-box stack', style: { gap: '8px', margin: '4px 0' } },
     h('button', {
       class: 'subjects-trigger' + (subjectsOpen ? ' open' : ''),
       'aria-expanded': String(subjectsOpen),
@@ -5648,229 +5896,431 @@ function homeView() {
       onclick: (e) => {
         e.stopPropagation();
         subjectsOpen = !subjectsOpen;
-        homeView();
+        homeView({ preserveScroll: true });
       }
     },
       h('div', { class: 'row', style: { gap: '8px', alignItems: 'center', flex: 1, minWidth: 0, overflow: 'hidden' } },
-        h('span', { class: 'subjects-name' }, curCatObj.icon + ' ' + curCatObj.name),
-        h('span', { class: 'chip level ' + curCatObj.level.split('–')[0].toLowerCase().replace(/\s+/g, '') }, curCatObj.level)
+        h('span', { class: 'subjects-name' }, curSecObj ? (`${curSecObj.icon} S${curSecObj.num} · ${curSecObj.name}`) : '🌐 Tất cả'),
+        curSecObj
+          ? h('span', { class: 'chip level ' + curSecObj.level.toLowerCase().replace(/\s+/g, '') }, curSecObj.level)
+          : h('span', { class: 'chip good', style: { fontWeight: 700 } }, `${allSections.length} Section`)
       ),
       h('div', { class: 'row', style: { gap: '8px', alignItems: 'center', flex: 'none' } },
-        h('span', { class: 'small muted' }, curCatObj.count),
+        h('span', { class: 'small muted' }, `${visibleUnitsCount} Unit · ${filteredTopics.length} bài`),
         h('span', { class: 'subjects-arrow' }, subjectsOpen ? '▲' : '▼')
       )
     ),
     subjectsOpen && h('div', { class: 'subjects-dropdown stack', role: 'listbox' },
-      ...langCats.map((c) => {
-        const isSelected = curCat === c.id;
+      (() => {
+        const isSel = !curSecObj;
         return h('button', {
-          class: 'subjects-item' + (isSelected ? ' selected' : ''),
+          class: 'subjects-item' + (isSel ? ' selected' : ''),
           role: 'option',
-          'aria-selected': String(isSelected),
+          'aria-selected': String(isSel),
           onclick: (e) => {
             e.stopPropagation();
-            if (S.lang === 'en') S.enCat = c.id;
-            else if (S.lang === 'zh') S.zhCat = c.id;
-            else if (S.lang === 'ja') S.jaCat = c.id;
+            S.jaCat = 'all';
             subjectsOpen = false;
             save();
-            const nextNx = nextLesson(d, c.id);
-            if (nextNx) openTopics.add(S.lang + ':' + nextNx.t.id);
             homeView();
           }
         },
           h('div', { class: 'row between', style: { alignItems: 'center', width: '100%' } },
             h('div', { class: 'row', style: { gap: '8px', alignItems: 'center' } },
-              h('span', { style: { fontSize: '1.25rem', lineHeight: 1 } }, c.icon),
-              h('b', { style: { fontSize: '.95rem' } }, c.name),
-              h('span', { class: 'chip level ' + c.level.split('–')[0].toLowerCase().replace(/\s+/g, '') }, c.level)
+              h('span', { style: { fontSize: '1.15rem', lineHeight: 1 } }, '🌐'),
+              h('b', { style: { fontSize: '.95rem' } }, `Tất cả Section (N5–N1)`),
+              h('span', { class: 'chip good' }, `${allSections.length} Section`)
             ),
             h('div', { class: 'row', style: { gap: '8px', alignItems: 'center' } },
-              h('span', { class: 'small muted' }, c.count),
-              isSelected && h('span', { class: 'subjects-check' }, '✓')
+              h('span', { class: 'small muted' }, `${totalUnitsCount} Unit · ${d.topics.length} bài`),
+              isSel && h('span', { class: 'subjects-check' }, '✓')
             )
           ),
-          h('p', { class: 'small muted', style: { margin: '4px 0 0 28px', textAlign: 'left', lineHeight: 1.35 } }, c.desc)
+          h('p', { class: 'small muted', style: { margin: '4px 0 0 28px', textAlign: 'left', lineHeight: 1.35 } }, `Mỗi Section là 1 cấp độ JLPT (${allSections.map((s) => s.level).join(' → ')}), tổng ${totalUnitsCount} Unit & ${d.topics.length} chủ đề`)
+        );
+      })(),
+      ...allSections.map((sec) => {
+        const isSel = curSecObj && curSecObj.id === sec.id;
+        const doneS = sec.topics.filter((t) => topicDone(t)).length;
+        const unitListText = sec.units.map((u) => `Unit ${u.num}: ${u.name}`).join(' · ');
+        return h('button', {
+          class: 'subjects-item' + (isSel ? ' selected' : ''),
+          role: 'option',
+          'aria-selected': String(isSel),
+          onclick: (e) => {
+            e.stopPropagation();
+            S.jaCat = sec.id;
+            subjectsOpen = false;
+            save();
+            homeView();
+          }
+        },
+          h('div', { class: 'row between', style: { alignItems: 'center', width: '100%', gap: '8px' } },
+            h('div', { class: 'row', style: { gap: '8px', alignItems: 'center', minWidth: 0, flex: 1 } },
+              h('span', { style: { fontSize: '1.15rem', lineHeight: 1 } }, sec.icon),
+              h('b', { style: { fontSize: '.93rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' } }, `Section ${sec.num} · ${sec.name}`),
+              h('span', { class: 'chip level ' + sec.level.toLowerCase().replace(/\s+/g, '') }, sec.level)
+            ),
+            h('div', { class: 'row', style: { gap: '8px', alignItems: 'center', flex: 'none' } },
+              h('span', { class: 'small muted' }, `${sec.units.length} Unit · ${doneS}/${sec.topics.length}`),
+              isSel && h('span', { class: 'subjects-check' }, '✓')
+            )
+          ),
+          h('p', { class: 'small muted', style: { margin: '4px 0 0 28px', textAlign: 'left', lineHeight: 1.35 } }, unitListText)
         );
       })
+    ),
+    h('select', {
+      'aria-label': 'Chọn nhanh chủ đề theo Section và Unit',
+      style: { minHeight: '42px', padding: '8px 12px', fontSize: '.88rem', borderRadius: '12px' },
+      onchange: (e) => {
+        const tid = e.target.value;
+        if (!tid) return;
+        let foundSec = null, foundUnit = null, target = null;
+        for (const s of visibleSections) {
+          for (const u of s.units) {
+            const hit = u.topics.find((t) => String(t.id) === String(tid));
+            if (hit) { foundSec = s; foundUnit = u; target = hit; break; }
+          }
+          if (target) break;
+        }
+        if (!target) return;
+        if (foundSec) {
+          const sKey = S.lang + ':sec:' + foundSec.id;
+          openPhases.add(sKey);
+          closedPhases.delete(sKey);
+        }
+        if (foundUnit) {
+          const uKey = S.lang + ':unit:' + foundUnit.id;
+          openPhases.add(uKey);
+          closedPhases.delete(uKey);
+        }
+        openTopics.clear();
+        openTopics.add(target.lang + ':' + target.id);
+        homeView();
+        requestAnimationFrame(() => {
+          const el = document.getElementById('duo-step-' + target.id);
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+      }
+    },
+      h('option', { value: '' }, `📌 Chọn nhanh chủ đề (${filteredTopics.length} chủ đề)...`),
+      ...visibleSections.flatMap((sec) => sec.units.map((u) => h('optgroup', {
+        label: `Section ${sec.num} (${sec.level}) · Unit ${u.num}: ${u.name}`
+      },
+        ...u.topics.map((t) => {
+          const dnCnt = t.lessons.filter((_, i) => lessonDone(t, i)).length;
+          const lbl = `${t.pos}. ${t.sub || t.title} (${dnCnt}/${t.lessons.length})`;
+          return h('option', { value: String(t.id), selected: openTopics.has(t.lang + ':' + t.id) }, lbl);
+        })
+      )))
     )
-  ) : null;
+  );
+
+  const g = goal(S.lang, todayN());
+  const sch = getDaySchedule(todayN());
+  const isFocus = sch.focus === S.lang;
+  const doneRev = getReviewedToday(S.lang, todayN());
+  const rawVault = rawDueIn(S.lang);
+  const p = getLangProgress(S.lang);
+  const estAll = calcFinishEstimate(p.remainingTopics, p.remainingLessons, STUDY_PACE, S.lang);
+
+  const todayCard = h('div', { class: 'panel stack', style: { gap: '10px' } },
+    h('div', { class: 'row between small', style: { alignItems: 'center', gap: '6px' } },
+      h('span', {},
+        isFocus
+          ? h('span', { class: 'chip accent', style: { fontSize: '.72rem', marginRight: '6px' } }, '🎯 Trọng tâm')
+          : sch.focus === 'all'
+          ? h('span', { class: 'chip good', style: { fontSize: '.72rem', marginRight: '6px' } }, '🧘 Chủ Nhật')
+          : h('span', { class: 'chip', style: { fontSize: '.72rem', marginRight: '6px' } }, '⚡ Duy trì'),
+        h('span', { style: { fontWeight: 600 } }, xp >= g ? 'Đã đạt mục tiêu hôm nay' : 'Học hôm nay')
+      ),
+      h('span', { class: 'muted', style: { fontWeight: 600 } }, xp + '/' + g + ' phút')
+    ),
+    h('div', { class: 'bar', role: 'progressbar', 'aria-label': 'Mục tiêu hôm nay', 'aria-valuenow': xp, 'aria-valuemax': g }, gf),
+    h('div', { class: 'stats' },
+      h('div', { class: 'stat' }, h('b', {}, st), h('span', {}, 'ngày liên tục')),
+      h('div', { class: 'stat' }, h('b', {}, xp + 'p'), h('span', {}, 'phút hôm nay')),
+      h('div', { class: 'stat' }, h('b', {}, due), h('span', {}, 'từ cần ôn'))
+    ),
+    nx ? h('button', { class: 'primary block', onclick: () => lessonView(nx.t, nx.i) },
+      h('span', {}, '▶ Học tiếp: ', h('b', {}, nx.t.sub || nx.t.title)))
+      : h('p', { class: 'muted center small' }, curSecObj ? (`Bạn đã học hết Section ${curSecObj.num} (${curSecObj.level}).`) : 'Bạn đã học hết lộ trình.'),
+    due > 0 ? h('button', {
+      class: 'accent block',
+      onclick: () => { REVIEW_SKILL = 'vocab'; go('review'); }
+    }, '🔄 Ôn tập ngay: Còn ' + due + ' từ' + (doneRev > 0 ? ' (đã ôn ' + doneRev + ')' : ''))
+      : (doneRev > 0 || rawVault > 0 ? h('button', {
+          class: 'ghost mini block',
+          style: { color: 'var(--muted)' },
+          onclick: () => { REVIEW_SKILL = 'vocab'; go('review'); }
+        }, doneRev > 0 ? ('✓ Đã ôn ' + doneRev + ' từ hôm nay · Vào kho từ vựng') : ('📦 Kho chờ ' + rawVault + ' từ · Vào kho từ vựng')) : null)
+  );
+
+  const catExamCard = (() => {
+    if (curCat === 'all' || !filteredTopics.length) return null;
+    const catDoneTopics = filteredTopics.filter((t) => topicDone(t)).length;
+    const lvLabel = curCatObj.level || curCatObj.short;
+    const allDone = catDoneTopics >= filteredTopics.length;
+    return h('div', {
+      class: 'panel row between',
+      style: {
+        padding: '10px 14px',
+        background: allDone ? 'rgba(35,120,74,.08)' : 'rgba(180,83,9,.06)',
+        border: allDone ? '1px solid rgba(35,120,74,.32)' : '1px solid rgba(180,83,9,.28)',
+        borderRadius: '12px',
+        alignItems: 'center',
+        gap: '10px',
+        flexWrap: 'wrap'
+      }
+    },
+      h('div', { style: { flex: '1 1 200px', minWidth: 0 } },
+        h('div', { style: { fontSize: '.88rem', fontWeight: 700, color: allDone ? 'var(--good)' : 'var(--amber)' } },
+          (allDone ? '🏆 Đã vượt cấp JLPT ' : '🚀 Đề thi vượt cấp JLPT ') + lvLabel + ' (' + catDoneTopics + '/' + filteredTopics.length + ' chủ đề)'
+        ),
+        h('div', { class: 'small muted', style: { fontSize: '.76rem', marginTop: '2px' } },
+          allDone
+            ? 'Bạn đã hoàn thành 100% chuyên đề ' + lvLabel + '. Có thể làm lại đề thi chuẩn JLPT ' + lvLabel + ' bất cứ lúc nào.'
+            : 'Làm đề thi chuẩn JLPT ' + lvLabel + ' độc lập (Kanji · Từ vựng · Ngữ pháp ★ · Đọc hiểu · Nghe hiểu). Đạt ≥ 80% để hoàn thành 100% cả chuyên đề!'
+        )
+      ),
+      h('button', {
+        class: (allDone ? 'primary' : 'accent') + ' mini',
+        style: { whiteSpace: 'nowrap', padding: '7px 12px', fontSize: '.82rem', fontWeight: 700, flexShrink: 0 },
+        onclick: () => startCategoryExam(S.lang, curCatObj, filteredTopics)
+      }, allDone ? 'Làm lại đề JLPT ' + lvLabel : 'Thi vượt cấp JLPT ' + lvLabel + ' →')
+    );
+  })();
+
+  const topicsNode = (() => {
+    const unitPalettes = [
+      { col: '#58cc02', ink: '#3e9100', soft: 'rgba(88, 204, 2, .1)', lip: '#46a302' },
+      { col: '#1cb0f6', ink: '#0e85bf', soft: 'rgba(28, 176, 246, .1)', lip: '#148ec9' },
+      { col: '#a855f7', ink: '#7e22ce', soft: 'rgba(168, 85, 247, .1)', lip: '#8938d4' },
+      { col: '#ff9600', ink: '#bd6900', soft: 'rgba(255, 150, 0, .1)', lip: '#cc7800' },
+      { col: '#14b8a6', ink: '#0f766e', soft: 'rgba(20, 184, 166, .1)', lip: '#0d9488' }
+    ];
+    const renderUnit = (u, uIdx, secHasNx, unitListLen) => {
+      const uKey = S.lang + ':unit:' + u.id;
+      const doneTopics = u.topics.filter((t) => t.lessons.every((_, i) => lessonDone(t, i))).length;
+      const hasNx = !!(nx && u.topics.includes(nx.t));
+      const isComplete = doneTopics === u.topics.length && u.topics.length > 0;
+      const defOpen = hasNx || (!secHasNx && uIdx === 0) || unitListLen <= 1;
+      const isOpen = openPhases.has(uKey) || (defOpen && !closedPhases.has(uKey));
+      const pal = hasNx
+        ? unitPalettes[0]
+        : (isComplete ? { col: '#eab308', ink: '#a16207', soft: 'rgba(234, 179, 8, .12)', lip: '#ca8a04' } : unitPalettes[(u.num - 1) % unitPalettes.length]);
+
+      const pathBox = h('div', { class: 'duo-path' });
+      let pathBuilt = false;
+      const fillPath = () => {
+        if (pathBuilt) return;
+        pathBuilt = true;
+        pathBox.append(...u.topics.map((t, ti) => topicCard(t, nx, t.pos, ti, { secNum: u.secNum, unitNum: u.num, secLevel: u.secLevel })));
+      };
+      if (isOpen) fillPath();
+
+      const attrs = {
+        class: 'duo-unit phase-acc',
+        ontoggle: (e) => {
+          if (e.target !== e.currentTarget) return;
+          if (e.currentTarget.open) {
+            openPhases.add(uKey);
+            closedPhases.delete(uKey);
+            fillPath();
+          } else {
+            openPhases.delete(uKey);
+            closedPhases.add(uKey);
+          }
+        }
+      };
+      if (isOpen) attrs.open = 'open';
+
+      const unitDet = h('details', attrs,
+        h('summary', {
+          class: 'duo-unit-hdr',
+          style: { '--unit-col': pal.col, '--unit-ink': pal.ink, '--unit-soft': pal.soft, '--unit-lip': pal.lip }
+        },
+          h('div', { class: 'duo-u-meta' },
+            h('span', { class: 'duo-u-kicker' },
+              `SECTION ${u.secNum}, UNIT ${u.num} · ${doneTopics}/${u.topics.length}`
+            ),
+            h('span', { class: 'duo-u-title' }, u.name)
+          ),
+          h('button', {
+            type: 'button',
+            class: 'duo-guidebook-btn',
+            title: `Thi vượt cấp nhanh toàn bộ Unit ${u.num} (đạt ≥ 80% để hoàn thành)`,
+            onclick: (e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              startCategoryExam(S.lang, {
+                id: 'unit-' + u.id.replace(/[^a-z0-9_-]/gi, '-'),
+                level: `Section ${u.secNum}, Unit ${u.num}`,
+                short: `Unit ${u.num}`,
+                name: u.name
+              }, u.topics);
+            }
+          }, 'Test'),
+          h('span', { class: 'acc-arrow', 'aria-hidden': 'true' }, '▾')
+        ),
+        pathBox
+      );
+      unitDet._hydrate = fillPath;
+      return unitDet;
+    };
+
+    const secThemes = [
+      { col: '#58cc02', soft: 'rgba(88, 204, 2, .22)', border: 'rgba(255, 255, 255, .36)', lip: '#46a302', glow: 'rgba(88, 204, 2, .3)' },
+      { col: '#1cb0f6', soft: 'rgba(28, 176, 246, .2)', border: 'rgba(255, 255, 255, .34)', lip: '#148ec9', glow: 'rgba(28, 176, 246, .26)' },
+      { col: '#9b51e0', soft: 'rgba(155, 81, 224, .2)', border: 'rgba(255, 255, 255, .34)', lip: '#7b33bf', glow: 'rgba(155, 81, 224, .26)' },
+      { col: '#f5820d', soft: 'rgba(245, 130, 13, .2)', border: 'rgba(255, 255, 255, .34)', lip: '#c46300', glow: 'rgba(245, 130, 13, .26)' },
+      { col: '#0d9488', soft: 'rgba(13, 148, 136, .2)', border: 'rgba(255, 255, 255, .34)', lip: '#096b62', glow: 'rgba(13, 148, 136, .26)' },
+      { col: '#b87d00', soft: 'rgba(184, 125, 0, .2)', border: 'rgba(255, 255, 255, .34)', lip: '#8a5d00', glow: 'rgba(184, 125, 0, .26)' }
+    ];
+
+    const makeSecHdr = (sec, secHasNx, { interactive = true } = {}) => {
+      const doneSec = sec.topics.filter((t) => topicDone(t)).length;
+      const pctSec = sec.topics.length ? Math.round((doneSec / sec.topics.length) * 100) : 0;
+      return h(interactive ? 'summary' : 'div', { class: 'sec-hdr', style: interactive ? null : { cursor: 'default' } },
+        h('div', { class: 'row', style: { gap: '12px', alignItems: 'center', minWidth: 0, flex: 1 } },
+          h('div', { class: 'sec-ico', 'aria-hidden': 'true' }, sec.icon),
+          h('div', { class: 'stack', style: { gap: '2px', minWidth: 0, flex: 1 } },
+            h('div', { class: 'row', style: { gap: '6px', alignItems: 'center', flexWrap: 'wrap' } },
+              h('span', { class: 'sec-kicker' }, `SECTION ${sec.num}${secHasNx ? ' · ĐANG HỌC' : ''}`),
+              sec.level ? h('span', { class: 'chip level ' + sec.level.toLowerCase().replace(/\s+/g, '') }, sec.level) : null,
+              h('span', { class: 'small muted', style: { fontSize: '.72rem' } }, `${sec.units.length} Unit · ${doneSec}/${sec.topics.length}`)
+            ),
+            h('b', { style: { fontSize: '1.03rem', fontWeight: 800, lineHeight: 1.25 } }, sec.name),
+            h('div', { class: 'sec-prog' }, h('i', { style: { width: pctSec + '%' } }))
+          )
+        ),
+        h('button', {
+          type: 'button',
+          class: 'sec-test-btn',
+          title: `Học vượt cấp toàn bộ Section ${sec.num} (${sec.level || sec.name}) · Đạt ≥ 80% để pass cả Section`,
+          onclick: (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            startCategoryExam(S.lang, sec.catObj || {
+              id: sec.id,
+              level: sec.level || ('Section ' + sec.num),
+              short: sec.short || sec.name,
+              name: sec.name
+            }, sec.topics);
+          }
+        }, 'TEST'),
+        interactive ? h('span', { class: 'acc-arrow', 'aria-hidden': 'true' }, '▾') : null
+      );
+    };
+
+    const wrap = h('div', { class: 'stack', style: { gap: '14px' } });
+    if (visibleSections.length === 1) {
+      const sec = visibleSections[0];
+      const secHasNx = !!(nx && sec.topics.includes(nx.t));
+      const st = secThemes[(sec.num - 1) % secThemes.length];
+      wrap.append(h('div', { class: 'acc-toolbar' },
+        h('span', { class: 'small muted', style: { fontWeight: 600 } }, `${sec.icon} Section ${sec.num} (${sec.level}) · ${sec.units.length} Unit · ${sec.topics.length} chủ đề`),
+        sec.units.length > 1 ? makeToggleAllBtn(() => wrap, 'details.duo-unit') : null
+      ));
+      wrap.append(h('div', {
+        class: 'sec-acc sec-featured',
+        style: { '--sec-col': st.col, '--sec-soft': st.soft, '--sec-border': st.border, '--sec-lip': st.lip, '--sec-glow': st.glow }
+      },
+        makeSecHdr(sec, secHasNx, { interactive: false }),
+        h('div', { class: 'sec-body' },
+          ...sec.units.map((u, ui) => renderUnit(u, ui, secHasNx, sec.units.length))
+        )
+      ));
+      return wrap;
+    }
+
+    wrap.append(h('div', { class: 'acc-toolbar' },
+      h('span', { class: 'small muted', style: { fontWeight: 600 } }, `🗺️ ${visibleSections.length} Section (N5–N1) · ${visibleUnitsCount} Unit · ${filteredTopics.length} chủ đề`),
+      makeToggleAllBtn(() => wrap, 'details.sec-acc', { groupSelector: 'details.duo-unit' })
+    ));
+
+    visibleSections.forEach((sec, secIdx) => {
+      const sKey = S.lang + ':sec:' + sec.id;
+      const secHasNx = !!(nx && sec.topics.includes(nx.t));
+      const defSecOpen = secHasNx || (!nx && secIdx === 0);
+      const isSecOpen = openPhases.has(sKey) || (defSecOpen && !closedPhases.has(sKey));
+      const st = secThemes[(sec.num - 1) % secThemes.length];
+      const isFeatured = sec.num === 1 || secHasNx;
+      const secBody = h('div', { class: 'sec-body' });
+      let secBuilt = false;
+      const fillSec = () => {
+        if (secBuilt) return;
+        secBuilt = true;
+        secBody.append(...sec.units.map((u, ui) => renderUnit(u, ui, secHasNx, sec.units.length)));
+      };
+      if (isSecOpen) fillSec();
+
+      const secAttrs = {
+        class: 'sec-acc' + (isFeatured ? ' sec-featured' : ''),
+        style: { '--sec-col': st.col, '--sec-soft': st.soft, '--sec-border': st.border, '--sec-lip': st.lip, '--sec-glow': st.glow },
+        ontoggle: (e) => {
+          if (e.target !== e.currentTarget) return;
+          if (e.currentTarget.open) {
+            openPhases.add(sKey);
+            closedPhases.delete(sKey);
+            fillSec();
+          } else {
+            openPhases.delete(sKey);
+            closedPhases.add(sKey);
+          }
+        }
+      };
+      if (isSecOpen) secAttrs.open = 'open';
+
+      const secDet = h('details', secAttrs,
+        makeSecHdr(sec, secHasNx, { interactive: true }),
+        secBody
+      );
+      secDet._hydrate = fillSec;
+      wrap.append(secDet);
+    });
+    return wrap;
+  })();
+
+  const allUnitsFlat = allSections.flatMap((s) => s.units);
+  const doneUnitsCount = allUnitsFlat.filter((u) => u.topics.every((t) => topicDone(t))).length;
+
+  const metaFooterCard = h('div', { class: 'panel stack', style: { gap: '8px', padding: '12px 14px' } },
+    h('div', {
+      class: 'row between',
+      style: { cursor: 'pointer', alignItems: 'center', gap: '8px' },
+      onclick: () => { ROADMAP_LANG = S.lang; PICK_TAB = 'roadmap'; PICK_HUB_OPEN = true; go('pick'); }
+    },
+      h('div', { style: { minWidth: 0 } },
+        h('div', { style: { fontSize: '.86rem', fontWeight: 600 } },
+          '🚀 Lộ trình ' + LANGS[S.lang].short + ': ' + p.totalTopicsDone + '/' + p.totalAllTopics + ' bài (' + p.pct + '%)'
+        ),
+        h('div', { class: 'small muted', style: { fontSize: '.76rem' } },
+          p.remainingTopics === 0 ? '🎉 Đã hoàn thành toàn bộ khóa học!' : (`Hoàn thành ${doneUnitsCount}/${allUnitsFlat.length} Unit · Dự kiến xong: ${estAll.timeText}`)
+        )
+      ),
+      h('span', { class: 'small', style: { color: 'var(--teal)', fontWeight: 600, whiteSpace: 'nowrap' } }, 'Xem lộ trình →')
+    )
+  );
 
   mount(h('div', { class: 'stack-lg' },
-    h('div', { class: 'row between', style: { alignItems: 'center' } },
+    h('div', { class: 'row between', style: { alignItems: 'center', gap: '8px' } },
       h('h1', { style: { margin: 0 } }, 'Chào ' + S.name + '!'),
-      h('div', { class: 'row', style: { gap: '8px', alignItems: 'center' } },
+      h('div', { class: 'row', style: { gap: '6px', alignItems: 'center', flexShrink: 0 } },
         dictBtn(),
         feedbackBtn(),
         syncButton(),
         langSwitch()
       )
     ),
-    h('div', { class: 'stats' },
-      h('div', { class: 'stat' }, h('b', {}, st), h('span', {}, 'ngày đạt mục tiêu')),
-      h('div', { class: 'stat' }, h('b', {}, xp), h('span', {}, 'XP hôm nay')),
-      h('div', { class: 'stat' }, h('b', {}, due), h('span', {}, 'từ ôn hôm nay'))),
-    (() => {
-      const g = goal(S.lang, todayN());
-      const sch = getDaySchedule(todayN());
-      const isFocus = sch.focus === S.lang;
-      const doneRev = getReviewedToday(S.lang, todayN());
-      const quotaRev = getDailyReviewQuota(S.lang, todayN());
-      const rawVault = rawDueIn(S.lang);
-      return h('div', { class: 'panel stack' },
-        h('div', { class: 'row between small', style: { alignItems: 'center', gap: '6px' } },
-          h('span', {},
-            isFocus
-              ? h('span', { class: 'chip accent', style: { fontSize: '.72rem', marginRight: '6px' } }, '🎯 Trọng tâm')
-              : sch.focus === 'all'
-              ? h('span', { class: 'chip good', style: { fontSize: '.72rem', marginRight: '6px' } }, '🧘 Chủ Nhật')
-              : h('span', { class: 'chip', style: { fontSize: '.72rem', marginRight: '6px' } }, '⚡ Duy trì'),
-            h('span', {}, xp >= g ? 'Đã đạt mục tiêu hôm nay' : 'Mục tiêu hôm nay')
-          ),
-          h('span', { class: 'muted' }, xp + '/' + g + ' XP')
-        ),
-        h('div', { class: 'bar', role: 'progressbar', 'aria-label': 'Mục tiêu hôm nay', 'aria-valuenow': xp, 'aria-valuemax': g }, gf),
-        h('button', {
-          class: (due > 0 ? 'accent' : 'ghost mini') + ' block',
-          style: due > 0 ? {} : { padding: '6px 12px', fontSize: '.84rem', color: 'var(--muted)', margin: '4px 0' },
-          onclick: () => { REVIEW_SKILL = 'vocab'; go('review'); }
-        }, due > 0
-          ? ('🔄 Ôn tập hôm nay: Còn ' + due + ' từ' + (doneRev > 0 ? ' · Đã học/ôn ' + doneRev + ' mục' : '') + (rawVault > due ? ' (Kho chờ: ' + rawVault + ' từ)' : ''))
-          : (doneRev > 0
-              ? ('✓ Đã học/ôn hôm nay: ' + doneRev + ' mục' + (rawVault > 0 ? ' · Bấm nếu muốn ôn thêm' : ''))
-              : '🔄 Ôn tập từ mới (Chưa có từ đến hạn hôm nay)')),
-        nx ? h('button', { class: (due ? '' : 'primary ') + 'block', onclick: () => lessonView(nx.t, nx.i) },
-          h('span', {}, 'Học tiếp: ', h('b', {}, nx.t.sub || nx.t.title)))
-          : h('p', { class: 'muted center' }, curCat !== 'all' ? 'Bạn đã học hết các bài trong chủ đề này. Hãy chọn chủ đề khác hoặc ôn tập.' : 'Bạn đã học hết lộ trình. Hãy ôn tập và luyện nói để nhớ lâu.')
-      );
-    })(),
-    (() => {
-      const p = getLangProgress(S.lang);
-      const estCur = calcFinishEstimate(p.curCatRemainingTopics, p.curCatRemainingLessons, STUDY_PACE, S.lang);
-      return h('div', {
-        class: 'panel',
-        style: {
-          padding: '10px 14px',
-          background: 'rgba(15,82,87,.05)',
-          border: '1px solid rgba(15,82,87,.15)',
-          borderRadius: '12px',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          gap: '8px',
-          cursor: 'pointer',
-          margin: '4px 0'
-        },
-        onclick: () => { ROADMAP_LANG = S.lang; PICK_TAB = 'roadmap'; PICK_HUB_OPEN = true; go('pick'); }
-      },
-        h('div', { style: { display: 'flex', alignItems: 'center', gap: '10px', minWidth: 0 } },
-          h('span', { style: { fontSize: '1.2rem', flexShrink: 0 } }, '🚀'),
-          h('div', { style: { minWidth: 0 } },
-            h('div', { style: { fontSize: '.86rem', fontWeight: 600 } },
-              'Lộ trình ' + LANGS[S.lang].short + ': ' + p.totalTopicsDone + '/' + p.totalAllTopics + ' bài (' + p.pct + '%)'
-            ),
-            h('div', { class: 'small muted', style: { fontSize: '.76rem' } },
-              p.remainingTopics === 0 ? '🎉 Đã hoàn thành toàn bộ khóa học!' : ('Dự kiến xong ' + (p.curCat.level || p.curCat.short) + ': ' + estCur.timeText)
-            )
-          )
-        ),
-        h('button', {
-          class: 'ghost mini',
-          style: { whiteSpace: 'nowrap', padding: '4px 10px', fontSize: '.76rem', fontWeight: 600, flexShrink: 0 }
-        }, 'Xem lộ trình →')
-      );
-    })(),
-    S.lang === 'en' ? crash30HomeSection(d) : null,
+    todayCard,
     catBar,
-    (() => {
-      if (curCat === 'all' || !filteredTopics.length) return null;
-      const catDoneTopics = filteredTopics.filter((t) => topicDone(t)).length;
-      const isJa = S.lang === 'ja';
-      const lvLabel = curCatObj.level || curCatObj.short;
-      if (!isJa && catDoneTopics >= filteredTopics.length) return null;
-      const allDone = catDoneTopics >= filteredTopics.length;
-      return h('div', {
-        class: 'panel row between',
-        style: {
-          padding: '10px 14px',
-          background: allDone ? 'rgba(35,120,74,.08)' : 'rgba(180,83,9,.06)',
-          border: allDone ? '1px solid rgba(35,120,74,.32)' : '1px solid rgba(180,83,9,.28)',
-          borderRadius: '12px',
-          alignItems: 'center',
-          gap: '10px',
-          flexWrap: 'wrap'
-        }
-      },
-        h('div', { style: { flex: '1 1 200px', minWidth: 0 } },
-          h('div', { style: { fontSize: '.88rem', fontWeight: 700, color: allDone ? 'var(--good)' : 'var(--amber)' } },
-            isJa
-              ? (allDone ? '🏆 Đã vượt cấp JLPT ' : '🚀 Đề thi vượt cấp JLPT ') + lvLabel + ' (' + catDoneTopics + '/' + filteredTopics.length + ' chủ đề)'
-              : (S.lang === 'zh'
-                ? (allDone ? '🏆 Đã vượt cấp ' : '🚀 Đề thi vượt cấp ') + lvLabel + ' (' + catDoneTopics + '/' + filteredTopics.length + ' chủ đề)'
-                : '🚀 Kiểm tra vượt cấp ' + lvLabel + ' (' + catDoneTopics + '/' + filteredTopics.length + ' chủ đề)')
-          ),
-          h('div', { class: 'small muted', style: { fontSize: '.76rem', marginTop: '2px' } },
-            isJa
-              ? (allDone
-                ? 'Bạn đã hoàn thành 100% chuyên đề ' + lvLabel + '. Có thể làm lại đề thi chuẩn JLPT ' + lvLabel + ' bất cứ lúc nào.'
-                : 'Làm đề thi chuẩn JLPT ' + lvLabel + ' độc lập (Kanji · Từ vựng · Ngữ pháp ★ · Đọc hiểu · Nghe hiểu). Đạt ≥ 80% để hoàn thành 100% cả chuyên đề!')
-              : (S.lang === 'zh'
-                ? (allDone
-                  ? 'Bạn đã hoàn thành 100% chuyên đề ' + lvLabel + '. Có thể làm lại đề thi xáo trộn chuẩn ' + lvLabel + ' bất cứ lúc nào.'
-                  : 'Làm đề thi chuẩn ' + lvLabel + ' bám sát bài học (Nghe hiểu 听力 · Từ vựng 词汇 · Ngữ pháp 语法 · Đọc hiểu 阅读). Đạt ≥ 80% để hoàn thành 100% cả chuyên đề!')
-                : 'Làm bài tổng hợp đạt ≥ 80% để pass & hoàn thành 100% cả chuyên đề ' + curCatObj.name)
-          )
-        ),
-        h('button', {
-          class: (allDone ? 'primary' : 'accent') + ' mini',
-          style: { whiteSpace: 'nowrap', padding: '7px 12px', fontSize: '.82rem', fontWeight: 700, flexShrink: 0 },
-          onclick: () => startCategoryExam(S.lang, curCatObj, filteredTopics)
-        }, isJa
-          ? (allDone ? 'Làm lại đề JLPT ' + lvLabel : 'Thi vượt cấp JLPT ' + lvLabel + ' →')
-          : (S.lang === 'zh' ? (allDone ? 'Làm lại đề ' + lvLabel : 'Thi vượt cấp ' + lvLabel + ' →') : 'Thi vượt cấp →'))
-      );
-    })(),
-    (() => {
-      if (phases.length <= 1) {
-        return h('div', { class: 'stack' },
-          ...phases.map((ph) => h('div', { class: 'stack' },
-            ph.name && h('p', { class: 'label phase' }, cleanPhaseName(ph.name)),
-            ...ph.topics.map((t) => topicCard(t, nx, curCat === 'all' ? t.pos : (t.catPos || (filteredTopics.indexOf(t) + 1)))))));
-      }
-      const wrap = h('div', { class: 'stack', style: { gap: '10px' } });
-      wrap.append(h('div', { class: 'acc-toolbar' },
-        h('span', { class: 'small muted', style: { fontWeight: 600 } }, '📚 ' + phases.length + ' nhóm chuyên đề · ' + filteredTopics.length + ' bài'),
-        makeToggleAllBtn(() => wrap, 'details.phase-acc')
-      ));
-      phases.forEach((ph, phIdx) => {
-        const pTitle = ph.name ? cleanPhaseName(ph.name) : ('Nhóm ' + (phIdx + 1));
-        const pKey = S.lang + ':' + curCat + ':' + pTitle;
-        const doneTopics = ph.topics.filter((t) => t.lessons.every((_, i) => lessonDone(t, i))).length;
-        const hasNx = !!(nx && ph.topics.includes(nx.t));
-        const isComplete = doneTopics === ph.topics.length && ph.topics.length > 0;
-        const defOpen = hasNx || (!nx && phIdx === 0);
-        const isOpen = openPhases.has(pKey) || (defOpen && !closedPhases.has(pKey));
-        const subText = isComplete
-          ? '✓ Đã hoàn thành tất cả bài trong nhóm'
-          : (hasNx ? ('▶ Đang học: ' + (nx.t.sub || nx.t.title)) : ((ph.topics[0] && (ph.topics[0].sub || ph.topics[0].title)) + (ph.topics.length > 1 ? ' …' : '')));
-        wrap.append(accordionItem({
-          cls: 'acc-group phase-acc',
-          border: hasNx ? '1.5px solid var(--teal)' : null,
-          defaultOpen: isOpen,
-          onToggle: (on) => {
-            if (on) { openPhases.add(pKey); closedPhases.delete(pKey); }
-            else { openPhases.delete(pKey); closedPhases.add(pKey); }
-          },
-          iconEl: hasNx ? '🎯' : (isComplete ? '✅' : '📂'),
-          title: pTitle,
-          subtitle: subText,
-          chips: [h('span', { class: 'chip' + (isComplete ? ' good' : ''), style: { fontSize: '.74rem', fontWeight: 700 } }, doneTopics + '/' + ph.topics.length + ' bài')],
-          body: ph.topics.map((t) => topicCard(t, nx, curCat === 'all' ? t.pos : (t.catPos || (filteredTopics.indexOf(t) + 1))))
-        }));
-      });
-      return wrap;
-    })(),
-    h('p', { class: 'small muted center', style: { margin: '24px 0 12px 0', fontSize: '.76rem', opacity: .65 } }, 'Lingogo v4.00 · Cập nhật 21/11/2026')));
+    topicsNode,
+    catExamCard,
+    metaFooterCard,
+    h('p', { class: 'small muted center', style: { margin: '12px 0', fontSize: '.76rem', opacity: .65 } }, 'Lingogo Japanese v4.19 · Section (Cấp độ) & Unit')));
+  if (_keepY != null) window.scrollTo(0, _keepY);
 }
 
 // ===== HỆ THỐNG LUYỆN THI IELTS 4 KỸ NĂNG (TIẾNG ANH) =====
@@ -11594,17 +12044,127 @@ function renderInlineTopicQuiz(t) {
   return box;
 }
 
-function topicCard(t, nx, num) {
+function topicCard(t, nx, num, idxInPhase = 0, unitMeta = null) {
   const ok = t.lang + ':' + t.id, done = t.lessons.filter((l, i) => lessonDone(t, i)).length, open = openTopics.has(ok), isCur = nx && nx.t === t;
   const d = DATA[t.lang];
   const hasGram = !!(t.gram && t.gram.length && d && d.grammar);
   const hasQuickQuiz = !!((t.vocab && t.vocab.length) || (t.kanji && t.kanji.length) || (t.quiz && t.quiz.length) || hasGram);
   const quickOpen = openQuickQuizTopics.has(ok);
-  const body = open && h('div', { class: 'body' },
+  const totalL = t.lessons.length || 1;
+  const pct = Math.round((done / totalL) * 100);
+  const isDone = done === totalL;
+  const displayNum = num != null ? num : t.pos;
+  const unitInfo = typeof unitMeta === 'object' && unitMeta ? unitMeta : { unitNum: unitMeta };
+  const lvl = unitInfo.secLevel || t.level || null;
+  const offsets = [0, -44, -64, -44, 0, 44, 64, 44];
+  const shiftX = offsets[idxInPhase % offsets.length];
+
+  const btnCls = isDone ? 'done' : (isCur ? 'cur' : (done > 0 ? 'prog' : 'idle'));
+  const ringCol = isDone ? '#ffc800' : '#1cb0f6';
+  const showRing = btnCls === 'cur' || btnCls === 'prog';
+  const duoIcon = (kind) => {
+    const ns = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('width', kind === 'idle' ? '23' : '31');
+    svg.setAttribute('height', kind === 'idle' ? '23' : '31');
+    svg.setAttribute('aria-hidden', 'true');
+    if (kind === 'done') {
+      const p = document.createElementNS(ns, 'path');
+      p.setAttribute('d', 'M5 12.8l4.5 4.5L19 7.8');
+      p.setAttribute('fill', 'none');
+      p.setAttribute('stroke', 'currentColor');
+      p.setAttribute('stroke-width', '3.3');
+      p.setAttribute('stroke-linecap', 'round');
+      p.setAttribute('stroke-linejoin', 'round');
+      svg.appendChild(p);
+    } else if (kind === 'idle') {
+      const shackle = document.createElementNS(ns, 'path');
+      shackle.setAttribute('d', 'M7.5 10.2V7.6a4.5 4.5 0 0 1 9 0v2.6');
+      shackle.setAttribute('fill', 'none');
+      shackle.setAttribute('stroke', 'currentColor');
+      shackle.setAttribute('stroke-width', '2.5');
+      shackle.setAttribute('stroke-linecap', 'round');
+      const body = document.createElementNS(ns, 'rect');
+      body.setAttribute('x', '5');
+      body.setAttribute('y', '10');
+      body.setAttribute('width', '14');
+      body.setAttribute('height', '10.5');
+      body.setAttribute('rx', '3.2');
+      body.setAttribute('fill', 'currentColor');
+      svg.appendChild(shackle);
+      svg.appendChild(body);
+    } else {
+      const star = document.createElementNS(ns, 'path');
+      star.setAttribute('d', 'M12 3.1l2.68 5.44 6 .87-4.34 4.23 1.03 5.97L12 16.79l-5.37 2.82 1.03-5.97-4.34-4.23 6-.87L12 3.1z');
+      star.setAttribute('fill', 'currentColor');
+      star.setAttribute('stroke', 'currentColor');
+      star.setAttribute('stroke-width', '2.5');
+      star.setAttribute('stroke-linejoin', 'round');
+      svg.appendChild(star);
+    }
+    return svg;
+  };
+  const duoRingSvg = (pctVal, col, isCurrent) => {
+    const ns = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('class', 'duo-ring-svg');
+    svg.setAttribute('viewBox', '0 0 112 98');
+    svg.setAttribute('aria-hidden', 'true');
+    const pathD = 'M 56 8 A 47 42 0 0 1 56 92 A 47 42 0 0 1 56 8';
+    const track = document.createElementNS(ns, 'path');
+    track.setAttribute('class', 'duo-ring-track');
+    track.setAttribute('d', pathD);
+    track.setAttribute('fill', 'none');
+    track.setAttribute('stroke-width', '6.5');
+    track.setAttribute('stroke-linecap', 'round');
+    svg.appendChild(track);
+    const arcVal = Math.max(pctVal, isCurrent ? 25 : 0);
+    if (arcVal > 0) {
+      const prog = document.createElementNS(ns, 'path');
+      prog.setAttribute('d', pathD);
+      prog.setAttribute('fill', 'none');
+      prog.setAttribute('stroke', col);
+      prog.setAttribute('stroke-width', '6.5');
+      prog.setAttribute('stroke-linecap', 'round');
+      prog.setAttribute('pathLength', '100');
+      prog.setAttribute('stroke-dasharray', `${arcVal} 100`);
+      svg.appendChild(prog);
+    }
+    return svg;
+  };
+  const nodeGlyph = duoIcon(btnCls);
+
+  const nextLessonIdx = isCur && nx ? nx.i : Math.max(0, t.lessons.findIndex((_, i) => !lessonDone(t, i)));
+  const ctaLabel = isDone
+    ? '↺ ÔN LẠI CHỦ ĐỀ'
+    : (done > 0 ? `▶ HỌC TIẾP: ${lessonTitle(t, nextLessonIdx).toUpperCase()}` : `▶ BẮT ĐẦU: ${lessonTitle(t, 0).toUpperCase()}`);
+
+  const popover = open ? h('div', {
+    class: 'duo-popover',
+    style: { '--duo-x': shiftX + 'px', '--bubble-col': ringCol }
+  },
+    h('div', { class: 'row between', style: { alignItems: 'flex-start', gap: '8px' } },
+      h('div', { class: 'stack', style: { gap: '2px', minWidth: 0, flex: 1 } },
+        h('b', { lang: L().lang, style: { fontSize: '.98rem' } }, `${displayNum}. ${t.title}`),
+        t.sub && t.sub !== t.title ? h('span', { class: 'small muted' }, t.sub) : null
+      ),
+      h('div', { class: 'row', style: { gap: '6px', alignItems: 'center', flexShrink: 0 } },
+        unitInfo.unitNum ? h('span', { class: 'chip good', style: { fontWeight: 700 } }, (unitInfo.secNum ? `S${unitInfo.secNum} · ` : '') + 'Unit ' + unitInfo.unitNum) : null,
+        lvl ? h('span', { class: 'chip level ' + lvl.toLowerCase().replace('+', '').replace(/\s+/g, '') }, lvl) : null,
+        h('span', { class: 'chip' + (isDone ? ' good' : '') }, done + '/' + totalL),
+        h('button', { class: 'ghost mini', style: { minHeight: '28px', padding: '2px 8px' }, onclick: () => { openTopics.delete(ok); homeView({ preserveScroll: true }); } }, '✕')
+      )
+    ),
+    h('button', {
+      type: 'button',
+      class: 'duo-cta-btn',
+      onclick: () => lessonView(t, isDone ? 0 : nextLessonIdx)
+    }, ctaLabel),
     (hasGram || hasQuickQuiz) && h('div', { class: 'extras', style: { gap: '6px', marginBottom: '2px' } },
       hasGram && h('button', {
         class: 'ghost mini',
-        style: { border: '1px solid var(--line)', background: 'var(--sunk)', fontSize: '.82rem', padding: '5px 10px' },
+        style: { border: '1px solid var(--line)', background: 'var(--surface)', fontSize: '.82rem', padding: '5px 10px' },
         onclick: () => grammarView(t, 'home')
       }, '📖 Ngữ pháp (' + t.gram.length + ')'),
       hasQuickQuiz && h('button', {
@@ -11616,7 +12176,7 @@ function topicCard(t, nx, num) {
             openQuickQuizTopics.add(ok);
             delete INLINE_TOPIC_QUIZ[ok];
           }
-          homeView();
+          homeView({ preserveScroll: true });
         }
       }, quickOpen ? '✕ Thu gọn bài tập' : '⚡ Bài tập kiểm tra nhanh'),
       hasGram && h('button', {
@@ -11627,11 +12187,10 @@ function topicCard(t, nx, num) {
     ),
     quickOpen && renderInlineTopicQuiz(t),
     ...t.lessons.map((l, i) => {
-      const dn = lessonDone(t, i), unlocked = dn || i === 0 || lessonDone(t, i - 1) || true;
+      const dn = lessonDone(t, i);
       const lessonBtn = h('button', {
         class: 'lesson' + (dn ? ' done' : '') + (isCur && nx.i === i ? ' next' : ''),
         style: dn ? { flex: '1', minWidth: 0 } : null,
-        disabled: !unlocked,
         onclick: () => lessonView(t, i)
       },
         h('span', { class: 'dot', 'aria-hidden': 'true' }, dn ? '✓' : i + 1),
@@ -11648,26 +12207,16 @@ function topicCard(t, nx, num) {
         title: 'Xóa tiến độ bài này để học lại từ đầu',
         'aria-label': 'Xóa tiến độ bài ' + lessonTitle(t, i),
         style: {
-          flex: 'none',
-          padding: '0 10px',
-          height: '52px',
-          borderRadius: '12px',
-          color: 'var(--muted)',
-          fontSize: '.74rem',
-          display: 'flex',
-          flexDirection: 'column',
-          alignItems: 'center',
-          justifyContent: 'center',
-          gap: '2px',
-          lineHeight: 1.1,
-          border: '1px solid var(--line)',
-          background: 'var(--surface)'
+          flex: 'none', padding: '0 10px', height: '52px', borderRadius: '12px',
+          color: 'var(--muted)', fontSize: '.74rem', display: 'flex', flexDirection: 'column',
+          alignItems: 'center', justifyContent: 'center', gap: '2px', lineHeight: 1.1,
+          border: '1px solid var(--line)', background: 'var(--surface)'
         },
         onclick: (e) => {
           e.stopPropagation();
           if (confirm('Xóa tiến độ bài “' + lessonTitle(t, i) + '” để học lại từ đầu như bài mới?')) {
             resetLesson(t, i);
-            homeView();
+            homeView({ preserveScroll: true });
           }
         }
       }, h('span', { style: { fontSize: '1rem', lineHeight: 1 } }, '🗑️'), h('span', { style: { fontSize: '.68rem', whiteSpace: 'nowrap' } }, 'Xóa'));
@@ -11686,20 +12235,40 @@ function topicCard(t, nx, num) {
             });
             save();
             toast('Đã xóa tiến độ các bài học trong chủ đề.');
-            homeView();
+            homeView({ preserveScroll: true });
           }
         }
       }, '↺ Xóa tiến độ chủ đề (' + done + ')')
-    ) : null);
-  const displayNum = num != null ? num : (t.catPos || t.pos);
-  const lvl = t.level || (t.category === 'life' ? 'A1' : t.category === 'hobbies' ? 'A2' : (t.category === 'business' ? 'B1' : null));
-  return h('section', { class: 'topic' + (isCur ? ' cur' : '') + (done === t.lessons.length ? ' done' : '') },
-    h('button', { class: 'head', 'aria-expanded': String(open), onclick: () => { open ? openTopics.delete(ok) : openTopics.add(ok); homeView(); } },
-      h('span', { class: 'num' }, done === t.lessons.length ? '✓' : displayNum),
-      h('span', { class: 'meta' }, h('b', { lang: L().lang }, t.title), t.sub && t.sub !== t.title && h('span', { class: 'small muted' }, t.sub)),
-      lvl && h('span', { class: 'chip level ' + lvl.toLowerCase().replace('+', '').replace(/\s+/g, '') }, lvl),
-      h('span', { class: 'chip' + (done === t.lessons.length ? ' good' : '') }, done + '/' + t.lessons.length)),
-    body);
+    ) : null
+  ) : null;
+
+  return h('section', { id: 'duo-step-' + t.id, class: 'duo-step' },
+    h('div', { class: 'duo-node-anchor', style: { '--duo-x': shiftX + 'px' } },
+      isCur ? h('button', {
+        type: 'button',
+        class: 'duo-float-tip',
+        onclick: () => lessonView(nx.t, nx.i)
+      }, done > 0 ? 'HỌC TIẾP' : 'START') : null,
+      h('div', { class: 'duo-node-stage' + (showRing ? '' : ' compact') },
+        showRing ? duoRingSvg(pct, ringCol, isCur) : null,
+        h('button', {
+          type: 'button',
+          class: 'duo-btn ' + btnCls,
+          'aria-expanded': String(open),
+          'aria-label': (t.sub || t.title) + ' (' + done + '/' + totalL + ')',
+          onclick: () => {
+            if (open) openTopics.delete(ok);
+            else {
+              openTopics.clear();
+              openTopics.add(ok);
+            }
+            homeView({ preserveScroll: true });
+          }
+        }, nodeGlyph)
+      )
+    ),
+    popover
+  );
 }
 
 // ===== Thẻ từ và câu cho bài học =====
@@ -21666,12 +22235,12 @@ function progressView() {
       h('span', { class: 'small muted' }, keys.length + ' mục đang ôn · ' + keys.filter((k) => S.srs[k].b >= 3).length + ' đã nhớ chắc'),
       h('span', { class: 'small muted' }, Object.keys(S.written).filter((k) => k.startsWith(c + ':')).length ? Object.keys(S.written).filter((k) => k.startsWith(c + ':')).length + ' chữ đã viết' : ''));
   });
-  const goalSel = h('select', { id: 'goal', onchange: (e) => { S.goal = Number(e.target.value); save(); toast('Đã lưu mục tiêu.'); } },
-    [[20, 'Tối thiểu · 20 XP cơ bản (Focus: 40 XP / Duy trì: 10 XP)'], [30, 'Vừa phải · 30 XP cơ bản (Focus: 60 XP / Duy trì: 15 XP)'], [50, 'Nghiêm túc · 50 XP cơ bản (Focus: 100 XP / Duy trì: 25 XP)']].map(([v, l]) => h('option', { value: v, selected: (S.goal || 20) === v }, l)));
+  const goalSel = h('select', { id: 'goal', onchange: (e) => { S.goal = Number(e.target.value); save(); toast('Đã lưu mục tiêu ' + S.goal + ' phút/ngày.'); progressView(); } },
+    [[10, 'Nhẹ nhàng · 10 phút/ngày (Đạt mốc tối thiểu)'], [20, 'Vừa phải · 20 phút/ngày (Khuyên dùng)'], [30, 'Chuyên sâu · 30 phút/ngày (Tiến bộ nhanh)']].map(([v, l]) => h('option', { value: v, selected: (S.goal || 20) === v }, l)));
   const smartSchedCheck = h('input', { type: 'checkbox', id: 'smartSched', checked: S.smartSchedule !== false, onchange: (e) => { S.smartSchedule = e.target.checked; save(); toast('Đã cập nhật chế độ lộ trình.'); progressView(); } });
   let confirmReset = false;
   const resetBtn = h('button', { class: 'ghost block', onclick: async () => {
-    if (!confirmReset) { confirmReset = true; resetBtn.textContent = 'Bấm lần nữa để xóa toàn bộ tiến độ của cả ba thứ tiếng'; return; }
+    if (!confirmReset) { confirmReset = true; resetBtn.textContent = 'Bấm lần nữa để xóa toàn bộ tiến độ học Tiếng Nhật'; return; }
     const resetTime = Date.now();
     S = fresh();
     S.delAll = resetTime;
@@ -21688,15 +22257,15 @@ function progressView() {
     h('div', { class: 'row between' }, h('h1', {}, 'Tiến độ'), h('div', { class: 'row', style: { gap: '6px', alignItems: 'center' } }, feedbackBtn({ mode: 'progress' }), langSwitch())), 
     h('div', { class: 'stats' },
       h('div', { class: 'stat' }, h('b', {}, streak(c0)), h('span', {}, 'chuỗi ngày · dài nhất ' + longest(c0))),
-      h('div', { class: 'stat' }, h('b', {}, xpOf(t, c0) + '/' + goal()), h('span', {}, 'XP hôm nay')),
-      h('div', { class: 'stat' }, h('b', {}, xpTotal(c0)), h('span', {}, 'tổng XP ' + L().short))),
+      h('div', { class: 'stat' }, h('b', {}, xpOf(t, c0) + '/' + goal() + 'p'), h('span', {}, 'phút hôm nay')),
+      h('div', { class: 'stat' }, h('b', {}, xpTotal(c0) + 'p'), h('span', {}, 'tổng thời gian học'))),
     h('div', { class: 'stats' },
       h('div', { class: 'stat' }, h('b', {}, Object.keys(S.lessons).filter((k) => k.startsWith(c0 + ':')).length), h('span', {}, 'bài đã học')),
       h('div', { class: 'stat' }, h('b', {}, k0.length), h('span', {}, 'mục đang ôn')),
       h('div', { class: 'stat' }, h('b', {}, LANGS[c0].cjk ? w0 : k0.filter((k) => S.srs[k].b >= 3).length), h('span', {}, LANGS[c0].cjk ? 'chữ đã viết' : 'đã nhớ chắc'))),
-    h('div', { class: 'panel stack' }, h('h3', {}, 'XP ' + L().short + ' 7 ngày qua'),
-      h('div', { class: 'week', role: 'img', 'aria-label': days.map((d) => wd[dayDate(d).getUTCDay()] + ': ' + xd(d) + ' XP').join(', ') },
-        days.map((d) => h('div', { class: d === t ? 'today' : '' }, h('span', {}, xd(d) || ''), h('i', { style: { height: (xd(d) / max * 100) + '%' } }), h('span', {}, wd[dayDate(d).getUTCDay()]))))),
+    h('div', { class: 'panel stack' }, h('h3', {}, 'Phút học ' + L().short + ' 7 ngày qua'),
+      h('div', { class: 'week', role: 'img', 'aria-label': days.map((d) => wd[dayDate(d).getUTCDay()] + ': ' + xd(d) + ' phút').join(', ') },
+        days.map((d) => h('div', { class: d === t ? 'today' : '' }, h('span', {}, xd(d) ? (xd(d) + 'p') : ''), h('i', { style: { height: (xd(d) / max * 100) + '%' } }), h('span', {}, wd[dayDate(d).getUTCDay()]))))),
     accordionItem({
       cls: 'acc-card',
       iconEl: '🏆',
@@ -21709,14 +22278,13 @@ function progressView() {
     accordionItem({
       cls: 'acc-card',
       iconEl: '⚙️',
-      title: 'Cài đặt lộ trình thông minh & Mục tiêu',
-      subtitle: (S.smartSchedule !== false ? 'Đang bật theo thứ · ' : 'Đang tắt · ') + 'Mục tiêu cơ bản ' + (S.goal || 20) + ' XP/ngày',
-      chips: [h('span', { class: 'chip small' }, (S.goal || 20) + ' XP')],
+      title: 'Cài đặt lộ trình & Mục tiêu',
+      subtitle: (S.smartSchedule !== false ? 'Đang bật theo thứ · ' : 'Đang tắt · ') + 'Mục tiêu ' + (S.goal || 20) + ' phút/ngày',
+      chips: [h('span', { class: 'chip small' }, (S.goal || 20) + ' phút')],
       body: [
-        h('label', { class: 'row', style: { alignItems: 'center', gap: '8px', cursor: 'pointer', fontWeight: 600 } }, smartSchedCheck, h('span', {}, 'Bật lộ trình học theo thứ trong tuần (chống loạn ngôn ngữ)')),
-        h('p', { class: 'small muted', style: { margin: 0 } }, 'Tự động tăng mục tiêu XP cho ngôn ngữ trọng tâm trong ngày và giảm nhẹ cho các ngôn ngữ duy trì (kèm nhắc nhở Spaced Repetition).'),
-        h('label', { for: 'goal', class: 'label', style: { marginTop: '4px' } }, 'Mức độ mục tiêu cơ bản'), goalSel,
-        h('p', { class: 'small muted', style: { margin: 0 } }, 'Mỗi từ, kanji, câu hoặc tình huống làm đúng được 5 XP. Học lại bài cũ được nửa XP.'),
+        h('label', { class: 'row', style: { alignItems: 'center', gap: '8px', cursor: 'pointer', fontWeight: 600 } }, smartSchedCheck, h('span', {}, 'Bật lịch nhắc thông minh theo thứ trong tuần')),
+        h('label', { for: 'goal', class: 'label', style: { marginTop: '4px' } }, 'Thời lượng mục tiêu mỗi ngày'), goalSel,
+        h('p', { class: 'small muted', style: { margin: 0 } }, 'Hệ thống chỉ tính thời gian học khi bạn thực sự bấm vào học/ôn tập/luyện đề (ít nhất 10 phút/ngày để giữ Streak).'),
         h('p', { class: 'small muted', style: { margin: 0 } }, 'Thêm vào màn hình chính trên iPhone: mở link bằng Safari, bấm Chia sẻ, chọn “Thêm vào MH chính”.')
       ]
     }),
