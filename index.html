@@ -1487,7 +1487,7 @@ input.ielts-inline-input {
    Dữ liệu bài học nằm trong data/<ngôn ngữ>.json (tải khi cần), âm thanh thu sẵn
    trong audio/, nét chữ trong data/strokes-<zh|ja>.json.
    ===================================================================== */
-const APP_BUILD_ID = '20261127-2220';
+const APP_BUILD_ID = '20261127-2255';
 const LANGS = {
   ja: { label: '日本語', vi: 'Tiếng Nhật', short: 'Nhật', folder: '', tts: 'ja-JP', rec: 'ja-JP', lang: 'ja', cjk: true },
 };
@@ -1644,11 +1644,8 @@ function calcFinishEstimate(remTopics, remLessons, pace = STUDY_PACE, code = 'en
   } else if (pace === 'daily2') {
     topicsPerDay = 2; // 2 bài/ngày (14 bài/tuần)
   } else {
-    // Lịch xoay vòng 2-2-2-1 cân bằng 3 thứ tiếng:
-    // Tiếng Anh: T2, T5 (2 bài/tuần)
-    // Tiếng Trung: T3, T6 (2 bài/tuần)
-    // Tiếng Nhật: T4, T7 (2 bài/tuần)
-    topicsPerDay = 2 / 7;
+    // Lịch đều đặn T2–T7 (6 bài/tuần) + Chủ nhật tổng ôn nhẹ:
+    topicsPerDay = 6 / 7;
   }
 
   // Hệ số quy đổi số tiết học nhỏ sang số buổi học trọng tâm (mỗi buổi 25-30p):
@@ -3843,28 +3840,16 @@ function goLangReview(code) {
   go('review');
 }
 
-// Tạo kế hoạch học 3 ngôn ngữ cho từng Thứ (chỉ hiển thị học gì, không gắn ca sáng/trưa/tối)
+// Tạo kế hoạch học Tiếng Nhật cho từng Thứ trong tuần
 function getUnifiedDaySlots(dayIdx) {
   const sch = WEEKLY_SCHEDULE[dayIdx] || WEEKLY_SCHEDULE[0];
   const isSun = sch.focus === 'all';
   const baseItems = [
     {
-      code: 'en',
-      langTitle: '🇬🇧 Tiếng Anh (Giao tiếp & B2)',
-      focusTask: 'Học 1 bài mới (Giao tiếp / B2) + Luyện Nghe/Nói phản xạ & Ôn gói 15 từ.',
-      lightTask: 'Không học bài mới · Ôn nhanh gói 10 từ SRS để giữ phản xạ.'
-    },
-    {
-      code: 'zh',
-      langTitle: '🇨🇳 Tiếng Trung (Bộ thủ & HSK)',
-      focusTask: 'Học 1 bài mới (Bộ thủ, Chiết tự & HSK) + Tập viết chữ Hán & Ôn gói 15 từ.',
-      lightTask: 'Không học bài mới · Ôn nhanh gói 10 từ/chữ Hán đã học.'
-    },
-    {
       code: 'ja',
-      langTitle: '🇯🇵 Tiếng Nhật (Giải trí & N5)',
-      focusTask: 'Học 1 bài mới N5 + Nghe hội thoại / Nhại giọng & Ôn gói 15 từ.',
-      lightTask: 'Không học bài mới · Ôn nhẹ gói 10 từ Kana/Kanji đã học.'
+      langTitle: '🇯🇵 Tiếng Nhật (JLPT N5–N1)',
+      focusTask: sch.desc || 'Học 1 bài mới theo lộ trình JLPT + Nghe hội thoại / Viết Kanji & Ôn gói từ SRS.',
+      lightTask: 'Không học bài mới · Ôn nhẹ gói từ Kana/Kanji đã học.'
     }
   ];
   const items = baseItems.map((s) => {
@@ -4065,7 +4050,7 @@ function renderScheduleTabContent(t, sch) {
   const dayOrder = [1, 2, 3, 4, 5, 6, 0]; // Thứ 2 -> Chủ Nhật
   const previewSch = WEEKLY_SCHEDULE[SCHED_PREVIEW_DAY] || sch;
   const previewSlots = getUnifiedDaySlots(SCHED_PREVIEW_DAY);
-  const shortDayNames = { 1: 'T2 (Anh)', 2: 'T3 (Trung)', 3: 'T4 (Nhật)', 4: 'T5 (Anh)', 5: 'T6 (Trung)', 6: 'T7 (Nhật)', 0: 'CN (Ôn)' };
+  const shortDayNames = { 1: 'T2 (Từ vựng)', 2: 'T3 (Kanji)', 3: 'T4 (Nghe/Nói)', 4: 'T5 (Ngữ pháp)', 5: 'T6 (JLPT)', 6: 'T7 (Ôn SRS)', 0: 'CN (Tổng ôn)' };
 
   return [
     // 2. Bộ chọn Thứ trong tuần để xem hôm đó học gì
@@ -4156,12 +4141,12 @@ function renderScheduleTabContent(t, sch) {
       h('div', { class: 'panel stack', style: { background: 'rgba(15,82,87,.06)', borderTop: '1px solid var(--line)', borderRadius: 0, padding: '12px 14px', gap: '8px' } },
       h('div', { class: 'row', style: { alignItems: 'center', gap: '6px' } },
         h('span', { style: { fontSize: '1.2rem' } }, '🧭'),
-        h('b', { style: { fontSize: '1rem', color: 'var(--ink)' } }, 'Nguyên tắc Lịch Học Xoay Vòng (1 Ngôn Ngữ Học Mới + 2 Ngôn Ngữ Ôn Nhẹ)')
+        h('b', { style: { fontSize: '1rem', color: 'var(--ink)' } }, 'Nguyên tắc Lịch Học Tiếng Nhật Đều Đặn (T2–T7 Học Mới + CN Tổng Ôn)')
       ),
       h('div', { class: 'stack', style: { gap: '5px', fontSize: '.82rem', lineHeight: 1.55, color: 'var(--muted)' } },
-        h('div', {}, h('b', { style: { color: 'var(--ink)' } }, '• Mỗi ngày chỉ học bài mới của 1 ngôn ngữ: '), 'Xoay vòng T2 & T5 Tiếng Anh · T3 & T6 Tiếng Trung · T4 & T7 Tiếng Nhật · Chủ Nhật nghỉ bài mới.'),
-        h('div', {}, h('b', { style: { color: 'var(--ink)' } }, '• 2 ngôn ngữ còn lại chỉ ôn duy trì: '), 'Không học bài mới, chỉ ôn nhanh gói 10 từ SRS để giữ phản xạ và chuỗi ngày học.'),
-        h('div', {}, h('b', { style: { color: 'var(--ink)' } }, '• Ôn tập chia gói nhỏ (10–15 từ/buổi): '), 'Hệ thống tự lọc 10–15 từ dễ quên nhất mỗi ngày, số từ còn lại tự bảo lưu sang hôm sau.')
+        h('div', {}, h('b', { style: { color: 'var(--ink)' } }, '• Thứ 2 – Thứ 7 học 1 bài mới/ngày: '), 'Mỗi ngày kết hợp học bài mới Minna no Nihongo / JLPT cùng 1 kỹ năng trọng tâm (Kana, Kanji, Nghe/Nói, Ngữ pháp, Luyện đề).'),
+        h('div', {}, h('b', { style: { color: 'var(--ink)' } }, '• Chủ Nhật tổng ôn nhẹ: '), 'Không học bài mới, dành thời gian ôn lại gói từ vựng và Kanji dễ quên trong tuần.'),
+        h('div', {}, h('b', { style: { color: 'var(--ink)' } }, '• Ôn tập chia gói nhỏ (10–15 từ/buổi): '), 'Hệ thống tự lọc 10–15 từ dễ quên nhất mỗi ngày theo FSRS, số từ còn lại tự bảo lưu sang hôm sau.')
       )
     )),
     // 3. Lộ trình phát triển 3 giai đoạn (Thu gọn mặc định)
@@ -4171,7 +4156,7 @@ function renderScheduleTabContent(t, sch) {
           h('span', { style: { fontSize: '1.25rem', flexShrink: 0 } }, '🗺️'),
           h('div', { style: { minWidth: 0, flex: 1 } },
             h('b', { style: { fontSize: '.94rem', display: 'block', color: 'var(--ink)' } }, 'Trọng tâm kỹ năng theo 3 Giai đoạn'),
-            h('span', { class: 'small muted', style: { fontSize: '.78rem' } }, 'Tháng 1–3 Nền tảng · Tháng 4–6 Tăng tốc · Tháng 6+ Duy trì')
+            h('span', { class: 'small muted', style: { fontSize: '.78rem' } }, 'Tháng 1–3 Nền tảng N5 · Tháng 4–6 Tăng tốc N4/N3 · Tháng 6+ N2/N1 & JLPT')
           )
         ),
         h('div', { class: 'row', style: { gap: '6px', alignItems: 'center', flexShrink: 0 } },
@@ -4182,21 +4167,21 @@ function renderScheduleTabContent(t, sch) {
       h('div', { class: 'panel stack', style: { background: 'var(--sunk)', borderTop: '1px solid var(--line)', borderRadius: 0, padding: '12px 14px', gap: '8px' } },
       h('div', { style: { display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: '8px' } },
         h('div', { class: 'panel', style: { background: 'var(--surface)', border: '1px solid var(--teal)', borderRadius: '10px', padding: '10px' } },
-          h('b', { style: { fontSize: '.84rem', color: 'var(--teal)' } }, '🌱 Giai đoạn 1 (Tháng 1–3): Nền tảng'),
+          h('b', { style: { fontSize: '.84rem', color: 'var(--teal)' } }, '🌱 Giai đoạn 1 (Tháng 1–3): Nền tảng N5'),
           h('p', { class: 'small muted', style: { margin: '4px 0 0 0', fontSize: '.76rem', lineHeight: 1.5 } },
-            'Xây dựng phản xạ Tiếng Anh giao tiếp, nắm vững Bộ thủ & 10 bài đầu của Tiếng Trung (HSK 1–2) và Tiếng Nhật (N5).'
+            'Thuộc bảng chữ cái Hiragana & Katakana, nắm vững 15 bài Minna no Nihongo N5 cùng 101 chữ Kanji cơ bản.'
           )
         ),
         h('div', { class: 'panel', style: { background: 'var(--surface)', border: '1px solid var(--line)', borderRadius: '10px', padding: '10px' } },
-          h('b', { style: { fontSize: '.84rem', color: 'var(--amber)' } }, '⚡ Giai đoạn 2 (Tháng 4–6): Tăng tốc Nghe & Nói'),
+          h('b', { style: { fontSize: '.84rem', color: 'var(--amber)' } }, '⚡ Giai đoạn 2 (Tháng 4–6): Tăng tốc N4 & N3'),
           h('p', { class: 'small muted', style: { margin: '4px 0 0 0', fontSize: '.76rem', lineHeight: 1.5 } },
-            'Đẩy mạnh kỹ năng nghe hội thoại, Shadowing (nhại giọng) và ôn cuốn chiếu gói 10–15 từ dễ quên.'
+            'Thành thạo 12 thể động từ, nghe hội thoại công sở, đọc hiểu N4–N3 và ôn cuốn chiếu gói 10–15 từ SRS.'
           )
         ),
         h('div', { class: 'panel', style: { background: 'var(--surface)', border: '1px solid var(--line)', borderRadius: '10px', padding: '10px' } },
-          h('b', { style: { fontSize: '.84rem', color: 'var(--ink)' } }, '🔄 Giai đoạn 3 (Tháng 6+): Duy trì bền vững'),
+          h('b', { style: { fontSize: '.84rem', color: 'var(--ink)' } }, '🔄 Giai đoạn 3 (Tháng 6+): Chinh phục N2–N1'),
           h('p', { class: 'small muted', style: { margin: '4px 0 0 0', fontSize: '.76rem', lineHeight: 1.5 } },
-            'Duy trì đều đặn lịch xoay vòng 2-2-2-1: T2 & T5 Anh · T3 & T6 Trung · T4 & T7 Nhật · CN tổng ôn nhẹ.'
+            'Nâng cao kính ngữ thương mại, kinh tế – xã hội và luyện đề thi thử JLPT chuẩn thực tế.'
           )
         )
       )
@@ -4961,29 +4946,20 @@ function renderEnExtraRoadmap() {
 }
 
 function renderRoadmapTabContent(t) {
-  const currentLang = ROADMAP_LANG || S.lang || 'en';
-  if (IELTS_ACTIVE_DAY > 0 && (currentLang === 'en' || currentLang === 'all')) {
-    return [renderIeltsFullDayView(IELTS_ACTIVE_DAY)];
-  }
+  const currentLang = 'ja';
   const paces = [
-    { id: 'schedule', name: '📅 Lịch chuẩn (2-2-2-1)', desc: currentLang === 'en' ? 'T2, T5 (2 bài/tuần)' : (currentLang === 'zh' ? 'T3, T6 (2 bài/tuần)' : (currentLang === 'ja' ? 'T4, T7 (2 bài/tuần)' : 'Mỗi tiếng 2 bài/tuần · CN ôn tổng hợp')) },
+    { id: 'schedule', name: '📅 Lịch đều đặn (T2–T7)', desc: '6 bài/tuần · CN tổng ôn' },
     { id: 'daily1', name: '⚡ 1 bài/ngày', desc: '7 bài/tuần · Đều đặn mỗi ngày' },
     { id: 'daily2', name: '🔥 2 bài/ngày', desc: '14 bài/tuần · Tăng tốc bứt phá' }
   ];
 
   const langFilterPills = [
-    { id: S.lang, label: (LANGS[S.lang] ? LANGS[S.lang].label : 'Ngôn ngữ đang học') + ' (Đang học)' },
-    ...Object.entries(LANGS).filter(([c]) => c !== S.lang).map(([c, v]) => ({ id: c, label: v.label })),
-    { id: 'all', label: '🌐 Cả 3 ngôn ngữ' }
+    { id: 'ja', label: '🇯🇵 日本語 (JLPT N5–N1)' }
   ];
 
-  const targetLangs = currentLang === 'all'
-    ? Object.entries(LANGS)
-    : Object.entries(LANGS).filter(([c]) => c === currentLang);
+  const targetLangs = Object.entries(LANGS).filter(([c]) => c === 'ja');
 
-  const headerSubtitle = currentLang === 'all'
-    ? 'Lộ trình cả 3 ngôn ngữ'
-    : ('Lộ trình ' + (LANGS[currentLang] ? LANGS[currentLang].label : ''));
+  const headerSubtitle = 'Lộ trình Tiếng Nhật (JLPT N5–N1)';
 
   return [
     // Header & pace selector
@@ -5003,15 +4979,9 @@ function renderRoadmapTabContent(t) {
       ),
       h('p', { class: 'small muted', style: { margin: '2px 0 0 0', fontSize: '.76rem' } },
         STUDY_PACE === 'schedule'
-          ? (currentLang === 'en'
-              ? '💡 Lịch chuẩn Tiếng Anh (Thứ 2 & Thứ 5): Học 2 bài mới/tuần (Nghe + Nói & Giao tiếp B2), các ngày khác ôn gói 10 từ.'
-              : (currentLang === 'zh'
-                ? '💡 Lịch chuẩn Tiếng Trung (Thứ 3 & Thứ 6): Học 2 bài mới/tuần (Bộ thủ, Chiết tự & HSK), các ngày khác ôn gói 10 từ.'
-                : (currentLang === 'ja'
-                  ? '💡 Lịch chuẩn Tiếng Nhật (Thứ 4 & Thứ 7): Học 2 bài mới/tuần (Nghe hội thoại & N5), các ngày khác ôn gói 10 từ.'
-                  : '💡 Lịch xoay vòng 2-2-2-1: Anh (T2, T5) · Trung (T3, T6) · Nhật (T4, T7) · Chủ nhật tổng ôn nhẹ.')))
+          ? '💡 Lịch đều đặn (Thứ 2 – Thứ 7): Học 6 bài mới/tuần kết hợp Kanji, Nghe/Nói & ôn SRS · Chủ Nhật tổng ôn nhẹ.'
           : (STUDY_PACE === 'daily1'
-              ? '💡 Tốc độ 1 bài/ngày: Mỗi ngày hoàn thành trọn vẹn 1 bài cho ngôn ngữ trọng tâm.'
+              ? '💡 Tốc độ 1 bài/ngày: Mỗi ngày hoàn thành trọn vẹn 1 bài học Tiếng Nhật.'
               : '💡 Tốc độ 2 bài/ngày: Cường độ cao, hoàn thành 2 bài mỗi ngày giúp rút ngắn một nửa thời gian.')
       )
     ),
