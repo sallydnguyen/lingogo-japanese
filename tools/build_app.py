@@ -88,6 +88,24 @@ def main():
         label="force S.lang on boot")
     html = replace_exact(html, "S = mergeState(S, remote);", "S = mergeState(S, remote); S.lang = 'ja';", count=2, label="sync normalize lang")
     html = replace_exact(html, "  if (!S.name) return welcomeView();", "  if (!LANGS[S.lang]) S.lang = 'ja';\n  if (!S.name) return welcomeView();", label="route guard S.lang")
+    html = replace_exact(
+        html,
+        "      `### 💬 [Báo lỗi Lingogo] ${tagObj.label}\\n` +",
+        "      `### 💬 [Báo lỗi Lingogo Japanese] ${tagObj.label}\\n` +",
+        label="feedback title",
+    )
+    html = replace_exact(
+        html,
+        "https://github.com/sallydnguyen/lingogo/issues/new",
+        "https://github.com/sallydnguyen/lingogo-japanese/issues/new",
+        label="github issue url",
+    )
+    html = replace_exact(
+        html,
+        "https://api.github.com/repos/sallydnguyen/lingogo/issues",
+        "https://api.github.com/repos/sallydnguyen/lingogo-japanese/issues",
+        label="github issue api url",
+    )
 
     DST_HTML.write_text(html, encoding="utf-8")
     print(f"Generated {DST_HTML} ({len(html.encode('utf-8')):,} bytes, build {build_id})")
