@@ -1487,7 +1487,7 @@ input.ielts-inline-input {
    Dữ liệu bài học nằm trong data/<ngôn ngữ>.json (tải khi cần), âm thanh thu sẵn
    trong audio/, nét chữ trong data/strokes-<zh|ja>.json.
    ===================================================================== */
-const APP_BUILD_ID = '20261127-2130';
+const APP_BUILD_ID = '20261127-2135';
 const LANGS = {
   ja: { label: '日本語', vi: 'Tiếng Nhật', short: 'Nhật', folder: '', tts: 'ja-JP', rec: 'ja-JP', lang: 'ja', cjk: true },
 };
@@ -2020,51 +2020,15 @@ async function startGhSync() {
 const todayN = () => { const n = new Date(); return Math.floor((n.getTime() - n.getTimezoneOffset() * 6e4) / 864e5); };
 const dayDate = (n) => new Date(n * 864e5);
 
-// ===== Lộ trình học thông minh: Phân bổ thứ trong tuần chống loạn ngôn ngữ =====
-// Thứ tự ưu tiên: Tiếng Anh (cao nhất) > Tiếng Trung (nhì) > Tiếng Nhật (ba)
+// ===== Lộ trình học thông minh: Phân bổ kỹ năng Tiếng Nhật theo thứ trong tuần =====
 const WEEKLY_SCHEDULE = {
-  1: { // Thứ Hai
-    name: 'Thứ Hai', focus: 'en',
-    title: '🇬🇧 Thứ Hai: Trọng tâm Tiếng Anh (Nghe + Nói)',
-    desc: 'Học 1 bài mới Tiếng Anh (Hội thoại B2 & Phản xạ) · Tiếng Trung & Nhật ôn nhẹ gói 10 từ',
-    goals: { en: 2.0, zh: 0.5, ja: 0.5 }
-  },
-  2: { // Thứ Ba
-    name: 'Thứ Ba', focus: 'zh',
-    title: '🇨🇳 Thứ Ba: Trọng tâm Tiếng Trung (Đọc + Viết + Từ vựng)',
-    desc: 'Học 1 bài mới Tiếng Trung (Bộ thủ, Chiết tự & HSK) · Tiếng Anh & Nhật ôn nhẹ gói 10 từ',
-    goals: { zh: 2.0, en: 0.5, ja: 0.5 }
-  },
-  3: { // Thứ Tư
-    name: 'Thứ Tư', focus: 'ja',
-    title: '🇯🇵 Thứ Tư: Trọng tâm Tiếng Nhật (Giải trí + Nghe + Nhại giọng)',
-    desc: 'Học 1 bài mới Tiếng Nhật N5 & Luyện nghe/nhại giọng · Tiếng Anh & Trung ôn nhẹ gói 10 từ',
-    goals: { ja: 2.0, en: 0.5, zh: 0.5 }
-  },
-  4: { // Thứ Năm
-    name: 'Thứ Năm', focus: 'en',
-    title: '🇬🇧 Thứ Năm: Trọng tâm Tiếng Anh (Nghe + Nói)',
-    desc: 'Học 1 bài mới Tiếng Anh (Podcast & Giao tiếp thực tế) · Tiếng Trung & Nhật ôn nhẹ gói 10 từ',
-    goals: { en: 2.0, zh: 0.5, ja: 0.5 }
-  },
-  5: { // Thứ Sáu
-    name: 'Thứ Sáu', focus: 'zh',
-    title: '🇨🇳 Thứ Sáu: Trọng tâm Tiếng Trung (Đọc + Viết + Từ vựng)',
-    desc: 'Học 1 bài mới Tiếng Trung (Viết Hán tự & Ngữ pháp HSK) · Tiếng Anh & Nhật ôn nhẹ gói 10 từ',
-    goals: { zh: 2.0, en: 0.5, ja: 0.5 }
-  },
-  6: { // Thứ Bảy
-    name: 'Thứ Bảy', focus: 'ja',
-    title: '🇯🇵 Thứ Bảy: Trọng tâm Tiếng Nhật (Giải trí + Nghe + Nhại giọng)',
-    desc: 'Học 1 bài mới Tiếng Nhật N5 & Ôn Kanji · Tiếng Anh & Trung ôn nhẹ gói 10 từ',
-    goals: { ja: 2.0, en: 0.5, zh: 0.5 }
-  },
-  0: { // Chủ Nhật
-    name: 'Chủ Nhật', focus: 'all',
-    title: '🧘 Chủ Nhật: Tổng ôn nhẹ 3 ngôn ngữ hoặc Nghỉ ngơi',
-    desc: 'Không học bài mới · Ôn gói từ vựng dễ quên trong tuần của cả 3 tiếng',
-    goals: { en: 1.0, zh: 1.0, ja: 1.0 }
-  }
+  1: { name: 'Thứ Hai', focus: 'ja', title: '🇯🇵 Thứ Hai: Từ vựng & Chữ cái Kana', desc: 'Học 1 bài mới theo lộ trình JLPT N5–N1 + Ôn gói từ SRS', goals: { ja: 1.0 } },
+  2: { name: 'Thứ Ba', focus: 'ja', title: '🇯🇵 Thứ Ba: Kanji & Tập viết nét chữ', desc: 'Học 1 bài mới + Luyện viết chữ Hán Kanji & nhớ bộ thủ', goals: { ja: 1.0 } },
+  3: { name: 'Thứ Tư', focus: 'ja', title: '🇯🇵 Thứ Tư: Nghe hiểu & Luyện nói phản xạ', desc: 'Học 1 bài mới + Luyện nghe giọng bản xứ & hội thoại giao tiếp', goals: { ja: 1.0 } },
+  4: { name: 'Thứ Năm', focus: 'ja', title: '🇯🇵 Thứ Năm: Đọc hiểu & Ngữ pháp JLPT', desc: 'Học 1 bài mới + Thực hành mẫu câu, trợ từ và đọc hiểu', goals: { ja: 1.0 } },
+  5: { name: 'Thứ Sáu', focus: 'ja', title: '🇯🇵 Thứ Sáu: Kỹ năng & Luyện thi JLPT', desc: 'Học 1 bài mới + Thực hành đề thi chuẩn JLPT N5–N1', goals: { ja: 1.0 } },
+  6: { name: 'Thứ Bảy', focus: 'ja', title: '🇯🇵 Thứ Bảy: Củng cố & Ôn tập SRS', desc: 'Học 1 bài mới + Ôn tập từ vựng & Kanji dễ quên', goals: { ja: 1.0 } },
+  0: { name: 'Chủ Nhật', focus: 'all', title: '🧘 Chủ Nhật: Tổng ôn nhẹ hoặc Nghỉ ngơi', desc: 'Không học bài mới · Ôn nhẹ gói từ vựng & Kanji trong tuần', goals: { ja: 1.0 } }
 };
 
 function getDaySchedule(d = todayN()) {
@@ -2075,7 +2039,7 @@ function getDaySchedule(d = todayN()) {
 }
 
 function goal(code = S.lang, d = todayN()) {
-  const base = Math.max(20, S.goal || 20);
+  const base = Math.max(10, S.goal || 20);
   if (S.smartSchedule === false) return base;
   const sch = getDaySchedule(d);
   if (!sch || !sch.goals || !sch.goals[code]) return base;
@@ -5227,48 +5191,15 @@ function pickView() {
     }
   }
 
+  PICK_HUB_OPEN = true;
   if (!PICK_HUB_OPEN) {
-    const langChoices = h('div', { class: 'langpick' },
-      ...Object.keys(LANGS).map((c) => {
-        const lg = LANGS[c];
-        const isCur = S.lang === c;
-        return h('button', {
-          class: 'langcard' + (isCur ? ' cur' : ''),
-          onclick: () => { S.lang = c; save(); go('home'); }
-        },
-          h('div', { class: 'glyph', style: { flexShrink: '0' } }, langFlagSvg(c)),
-          h('div', { class: 'name', style: { fontSize: '1.25rem', fontWeight: 700 } }, lg.vi)
-        );
-      })
-    );
-
-    const roadmapBtn = h('button', {
-      class: 'btn ghost full',
-      style: {
-        padding: '14px 18px',
-        borderRadius: '16px',
-        fontSize: '1rem',
-        fontWeight: 700,
-        borderColor: 'var(--teal)',
-        color: 'var(--teal)'
-      },
-      onclick: () => { PICK_HUB_OPEN = true; pickView(); }
-    }, '🗺️ Lộ trình');
-
-    mount(h('div', { class: 'stack-lg', style: { paddingTop: '16px' } },
-      h('div', { class: 'stack', style: { gap: '4px' } },
-        h('div', { class: 'row between', style: { alignItems: 'center' } }, h('p', { class: 'label', style: { margin: 0 } }, 'Lingogo Japanese'), uiLangBtn()),
-        h('h1', {}, 'Chào ' + S.name + ', hôm nay học gì?')
-      ),
-      langChoices,
-      roadmapBtn
-    ));
+    go('home');
     return;
   }
 
   const tabsBar = h('div', { class: 'pick-tabs', role: 'tablist' },
     [
-      ['progress', '📊 Tiến độ ngôn ngữ'],
+      ['progress', '📊 Tiến độ Tiếng Nhật'],
       ['schedule', '📅 Thời gian biểu'],
       ['roadmap', '🚀 Lộ trình & Cán đích']
     ].map(([id, label]) => h('button', {
@@ -5293,8 +5224,8 @@ function pickView() {
       h('button', {
         class: 'btn ghost',
         style: { minHeight: '36px', padding: '6px 14px', fontSize: '.85rem' },
-        onclick: () => { PICK_HUB_OPEN = false; pickView(); }
-      }, '← Quay lại chọn ngôn ngữ'),
+        onclick: () => { PICK_HUB_OPEN = false; go('home'); }
+      }, '← Về Trang chủ'),
       h('div', { class: 'row', style: { gap: '8px', alignItems: 'center' } }, h('span', { class: 'small muted' }, '🗺️ Lộ trình & Tiến độ'), uiLangBtn())
     ),
     tabsBar,
@@ -6075,6 +6006,243 @@ function dictView() {
     extBox
   ));
 }
+
+function openOnboardingModal(force = false) {
+  if (document.getElementById('onboarding-overlay')) return;
+  const GOALS = [
+    { id: 'comm', icon: '🚀', label: 'Giao tiếp hàng ngày', desc: 'Nghe nói phản xạ tự nhiên, du lịch & đời sống tại Nhật' },
+    { id: 'work', icon: '💼', label: 'Công việc & Văn phòng Nhật', desc: 'Kính ngữ, liên lạc công sở & đàm phán thương mại' },
+    { id: 'jlpt', icon: '🎓', label: 'Luyện thi JLPT N5–N1', desc: 'Chinh phục chứng chỉ JLPT từ sơ cấp đến cao cấp' },
+    { id: 'foundation', icon: '🌱', label: 'Học từ nền tảng Kana', desc: 'Bảng chữ cái Hiragana/Katakana, từ vựng & Kanji cơ bản' }
+  ];
+  const TIMES = [10, 20, 30];
+  const QUESTIONS = [
+    {
+      level: 'N5', type: 'Từ vựng',
+      q: 'わたしは まいにち 7じに _____。(Tôi thức dậy lúc 7 giờ mỗi ngày.)',
+      opts: ['おきます (okimasu)', 'ねます (nemasu)', 'いきます (ikimasu)', 'たべます (tabemasu)'], ans: 0
+    },
+    {
+      level: 'N4', type: 'Nghe hiểu',
+      audioText: 'すみません、駅はどこですか。',
+      q: 'Nghe câu hỏi và chọn ý nghĩa đúng:',
+      opts: ['Xin lỗi, nhà ga ở đâu ạ?', 'Xin lỗi, bây giờ là mấy giờ?', 'Vé tàu này bao nhiêu tiền?', 'Chuyến tàu tiếp theo lúc mấy giờ?'], ans: 0
+    },
+    {
+      level: 'N3', type: 'Ngữ pháp',
+      q: '雨が降っている _____、出かけなければなりません。',
+      opts: ['のに (noni)', 'から (kara)', 'ので (node)', 'なら (nara)'], ans: 0
+    },
+    {
+      level: 'N2', type: 'Nghe hiểu',
+      audioText: '明日の会議の資料をメールで送っていただけますか。',
+      q: 'Nghe câu nói và chọn hành động phù hợp:',
+      opts: ['Gửi tài liệu cuộc họp ngày mai qua email', 'Hủy cuộc họp ngày mai ngay lập tức', 'Đặt phòng họp mới cho tuần sau', 'In tài liệu và để trên bàn giám đốc'], ans: 0
+    },
+    {
+      level: 'N1', type: 'Từ vựng & Cấu trúc',
+      q: '景気の低迷に _____、多くの企業が経費削減に取り組んでいる。',
+      opts: ['伴い (ともない)', '対して (たいして)', '関して (かんして)', 'よらず (よらず)'], ans: 0
+    }
+  ];
+
+  const prev = S.onboarding || {};
+  const st = {
+    step: 1,
+    name: S.name || prev.name || '',
+    goalType: prev.goalType || 'comm',
+    dailyMinutes: prev.dailyMinutes || S.goal || 20,
+    qIdx: 0,
+    answers: new Array(QUESTIONS.length).fill(-1),
+    skipped: false,
+    score: 0,
+    level: 'n5'
+  };
+
+  const overlay = h('div', {
+    id: 'onboarding-overlay',
+    style: {
+      position: 'fixed', inset: '0', zIndex: '9999',
+      background: 'rgba(15, 23, 42, 0.65)', backdropFilter: 'blur(4px)',
+      display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '16px'
+    }
+  });
+  const card = h('div', {
+    class: 'panel stack',
+    style: {
+      width: '100%', maxWidth: '520px', maxHeight: '90vh', overflowY: 'auto',
+      padding: '20px', gap: '14px', borderRadius: '18px',
+      boxShadow: '0 20px 50px rgba(0,0,0,0.3)'
+    }
+  });
+  overlay.appendChild(card);
+
+  function closeModal() { overlay.remove(); }
+
+  function computeResult(skipped) {
+    st.skipped = skipped;
+    if (skipped) {
+      st.score = 0;
+      st.level = 'n5';
+    } else {
+      let sc = 0;
+      QUESTIONS.forEach((q, i) => { if (st.answers[i] === q.ans) sc++; });
+      st.score = sc;
+      st.level = sc >= 5 ? 'n1' : sc >= 4 ? 'n2' : sc >= 3 ? 'n3' : sc >= 2 ? 'n4' : 'n5';
+    }
+    st.step = 3;
+    renderStep();
+  }
+
+  function finishAndApply() {
+    if (st.name.trim()) S.name = st.name.trim();
+    S.goal = st.dailyMinutes;
+    S.jaCat = 'all';
+    const startSec = st.level || 'n5';
+    openPhases.add('ja:sec:' + startSec);
+    openPhases.add('ja:unit:' + startSec + ':u1');
+    S.onboarding = {
+      done: true,
+      name: S.name,
+      goalType: st.goalType,
+      dailyMinutes: st.dailyMinutes,
+      level: st.level,
+      score: st.score,
+      total: QUESTIONS.length,
+      skipped: st.skipped,
+      ts: Date.now()
+    };
+    save();
+    closeModal();
+    homeView();
+  }
+
+  function renderStep() {
+    card.innerHTML = '';
+    const header = h('div', { class: 'row between', style: { alignItems: 'center' } },
+      h('div', { class: 'row', style: { gap: '8px', alignItems: 'center' } },
+        h('span', { class: 'chip', style: { fontWeight: 700 } }, `Bước ${st.step}/3`),
+        h('span', { class: 'small muted' },
+          st.step === 1 ? 'Thông tin & Mục tiêu' :
+          st.step === 2 ? 'Kiểm tra trình độ JLPT' : 'Lộ trình gợi ý'
+        )
+      ),
+      h('button', { class: 'ghost mini', onclick: closeModal, 'aria-label': 'Đóng' }, '✕')
+    );
+    card.appendChild(header);
+
+    if (st.step === 1) {
+      const nameInput = h('input', {
+        type: 'text', placeholder: 'Nhập tên của bạn...', value: st.name,
+        oninput: (e) => { st.name = e.target.value; }
+      });
+      card.appendChild(h('h2', { style: { margin: 0, fontSize: '1.22rem' } }, 'Chào mừng đến với Lingogo Japanese 🇯🇵'));
+      card.appendChild(h('div', { class: 'stack', style: { gap: '6px' } },
+        h('label', { class: 'small', style: { fontWeight: 600 } }, 'Tên gọi của bạn'),
+        nameInput
+      ));
+      card.appendChild(h('div', { class: 'stack', style: { gap: '8px' } },
+        h('label', { class: 'small', style: { fontWeight: 600 } }, 'Mục tiêu học Tiếng Nhật'),
+        h('div', { class: 'stack', style: { gap: '6px' } },
+          GOALS.map((g) => h('button', {
+            class: st.goalType === g.id ? 'panel' : 'ghost',
+            style: {
+              textAlign: 'left', padding: '10px 12px', borderRadius: '12px',
+              border: st.goalType === g.id ? '2px solid var(--teal)' : '1px solid var(--line)',
+              background: st.goalType === g.id ? 'rgba(15,82,87,0.08)' : 'var(--surface)'
+            },
+            onclick: () => { st.goalType = g.id; renderStep(); }
+          },
+            h('div', { class: 'row', style: { gap: '8px', alignItems: 'center' } },
+              h('span', { style: { fontSize: '1.15rem' } }, g.icon),
+              h('div', { class: 'stack', style: { gap: '2px' } },
+                h('b', { style: { fontSize: '.92rem' } }, g.label),
+                h('span', { class: 'small muted', style: { fontSize: '.76rem' } }, g.desc)
+              )
+            )
+          ))
+        )
+      ));
+      card.appendChild(h('div', { class: 'stack', style: { gap: '6px' } },
+        h('label', { class: 'small', style: { fontWeight: 600 } }, 'Thời gian học mỗi ngày'),
+        h('div', { class: 'row', style: { gap: '8px' } },
+          TIMES.map((m) => h('button', {
+            class: st.dailyMinutes === m ? 'btn small' : 'ghost small',
+            style: { flex: 1 },
+            onclick: () => { st.dailyMinutes = m; renderStep(); }
+          }, `${m} phút/ngày`))
+        )
+      ));
+      card.appendChild(h('button', {
+        class: 'btn block',
+        style: { marginTop: '4px' },
+        onclick: () => { st.step = 2; renderStep(); }
+      }, 'Tiếp tục: Kiểm tra trình độ →'));
+      return;
+    }
+
+    if (st.step === 2) {
+      const q = QUESTIONS[st.qIdx];
+      card.appendChild(h('div', { class: 'row between', style: { alignItems: 'center' } },
+        h('span', { class: 'chip level ' + q.level.toLowerCase().replace(/\s+/g, '') }, `${q.level} · ${q.type}`),
+        h('span', { class: 'small muted' }, `Câu ${st.qIdx + 1} / ${QUESTIONS.length}`)
+      ));
+      if (q.audioText) {
+        card.appendChild(h('div', { class: 'row', style: { gap: '8px', alignItems: 'center' } },
+          h('button', { class: 'btn small', onclick: () => say('ja', q.audioText) }, '🔊 Nghe câu mẫu'),
+          h('span', { class: 'small muted' }, 'Bấm để nghe phát âm tiếng Nhật')
+        ));
+      }
+      card.appendChild(h('p', { style: { fontWeight: 600, fontSize: '1rem', margin: '4px 0', lineHeight: 1.5 } }, q.q));
+      card.appendChild(h('div', { class: 'stack', style: { gap: '8px' } },
+        q.opts.map((opt, idx) => {
+          const picked = st.answers[st.qIdx] === idx;
+          return h('button', {
+            class: picked ? 'panel' : 'ghost',
+            style: {
+              textAlign: 'left', padding: '10px 12px', borderRadius: '10px',
+              border: picked ? '2px solid var(--teal)' : '1px solid var(--line)',
+              background: picked ? 'rgba(15,82,87,0.08)' : 'var(--surface)'
+            },
+            onclick: () => {
+              st.answers[st.qIdx] = idx;
+              if (st.qIdx < QUESTIONS.length - 1) { st.qIdx++; renderStep(); }
+              else { computeResult(false); }
+            }
+          }, `${String.fromCharCode(65 + idx)}. ${opt}`);
+        })
+      ));
+      card.appendChild(h('div', { class: 'row between', style: { marginTop: '8px', gap: '8px' } },
+        h('button', {
+          class: 'ghost small',
+          onclick: () => {
+            if (st.qIdx > 0) { st.qIdx--; renderStep(); }
+            else { st.step = 1; renderStep(); }
+          }
+        }, '← Quay lại'),
+        h('button', {
+          class: 'ghost small',
+          style: { color: 'var(--muted)' },
+          onclick: () => computeResult(true)
+        }, 'Bỏ qua, bắt đầu từ N5')
+      ));
+      return;
+    }
+
+    const lvUp = st.level.toUpperCase();
+    card.appendChild(h('div', { class: 'stack center', style: { textAlign: 'center', gap: '8px', padding: '8px 0' } },
+      h('div', { style: { fontSize: '2.2rem' } }, '🎯'),
+      h('h2', { style: { margin: 0 } }, `Trình độ gợi ý: JLPT ${lvUp}`),
+      st.skipped
+        ? h('p', { class: 'muted small' }, 'Bạn đã chọn bắt đầu từ nền tảng N5 (Minna no Nihongo & Kana).')
+        : h('p', { class: 'muted small' }, `Bạn trả lời đúng ${st.score}/${QUESTIONS.length} câu. Lộ trình ưu tiên mở từ ${lvUp}.`)
+    ));
+    card.appendChild(h('button', { class: 'btn block', onclick: finishAndApply }, `Vào học ${lvUp} ngay →`));
+  }
+  renderStep();
+  document.body.appendChild(overlay);
+}
+
 function practiceTabView() {
   ACTIVE_STUDY_MODE = false;
   const groups = [
@@ -6683,12 +6851,31 @@ function homeView(opts = {}) {
         )
       ),
       h('span', { class: 'small', style: { color: 'var(--teal)', fontWeight: 600, whiteSpace: 'nowrap' } }, 'Xem lộ trình →')
-    )
+    ),
+    h('div', { style: { height: '1px', background: 'var(--line)' } }),
+    (() => {
+      const ob = S.onboarding;
+      const goalNames = { comm: 'Giao tiếp', work: 'Công việc', jlpt: 'Luyện thi JLPT', foundation: 'Nền tảng Kana' };
+      return h('div', { class: 'row between', style: { alignItems: 'center', gap: '8px', flexWrap: 'wrap' } },
+        ob && ob.done
+          ? h('span', { class: 'small muted' }, `🎯 ${goalNames[ob.goalType] || 'Mục tiêu'} · ${ob.dailyMinutes || S.goal} phút/ngày (${(ob.level || 'n5').toUpperCase()})`)
+          : h('span', { class: 'small muted' }, '✨ Xác định trình độ JLPT & mục tiêu học'),
+        h('button', {
+          class: 'ghost mini',
+          style: { whiteSpace: 'nowrap', padding: '4px 10px', fontSize: '.76rem', fontWeight: 600 },
+          onclick: () => openOnboardingModal(true)
+        }, ob && ob.done ? 'Làm lại khảo sát' : 'Bắt đầu khảo sát →')
+      );
+    })()
   );
 
+  const ob = S.onboarding;
   mount(h('div', { class: 'stack-lg' },
     h('div', { class: 'row between', style: { alignItems: 'center', gap: '8px' } },
-      h('h1', { style: { margin: 0 } }, 'Chào ' + S.name + '!'),
+      h('div', { class: 'row', style: { gap: '8px', alignItems: 'center', minWidth: 0 } },
+        h('h1', { style: { margin: 0 } }, 'Chào ' + S.name + '!'),
+        ob && ob.done ? h('span', { class: 'chip level ' + (ob.level || 'n5') }, (ob.level || 'n5').toUpperCase()) : null
+      ),
       h('div', { class: 'row', style: { gap: '6px', alignItems: 'center', flexShrink: 0 } },
         dictBtn(),
         uiLangBtn(),
@@ -22689,6 +22876,7 @@ function progressView() {
         h('label', { class: 'row', style: { alignItems: 'center', gap: '8px', cursor: 'pointer', fontWeight: 600 } }, smartSchedCheck, h('span', {}, 'Bật lịch nhắc thông minh theo thứ trong tuần')),
         h('label', { for: 'goal', class: 'label', style: { marginTop: '4px' } }, 'Thời lượng mục tiêu mỗi ngày'), goalSel,
         h('p', { class: 'small muted', style: { margin: 0 } }, 'Hệ thống chỉ tính thời gian học khi bạn thực sự bấm vào học/ôn tập/luyện đề (ít nhất 10 phút/ngày để giữ Streak).'),
+        h('button', { class: 'ghost mini block', style: { color: 'var(--teal)', border: '1px solid var(--line)', marginTop: '4px' }, onclick: () => openOnboardingModal(true) }, '🎯 Làm lại khảo sát trình độ & mục tiêu'),
         h('p', { class: 'small muted', style: { margin: 0 } }, 'Thêm vào màn hình chính trên iPhone: mở link bằng Safari, bấm Chia sẻ, chọn “Thêm vào MH chính”.')
       ]
     }),
