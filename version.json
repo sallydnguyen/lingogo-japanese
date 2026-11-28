@@ -1,5 +1,5 @@
 {
-  "version": "4.27",
-  "build": "20261127-2255",
-  "message": "Loại bỏ hoàn toàn phần 3 ngôn ngữ trong Thời gian biểu & Lộ trình, chạy độc lập 100% Tiếng Nhật"
+  "version": "4.28",
+  "build": "20261127-2335",
+  "message": "Đặt nút Đồng bộ (syncButton) ở tất cả các tab và nằm kế nút Lộ trình"
 }
