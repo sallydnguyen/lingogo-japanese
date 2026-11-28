@@ -1487,7 +1487,7 @@ input.ielts-inline-input {
    Dữ liệu bài học nằm trong data/<ngôn ngữ>.json (tải khi cần), âm thanh thu sẵn
    trong audio/, nét chữ trong data/strokes-<zh|ja>.json.
    ===================================================================== */
-const APP_BUILD_ID = '20261127-2135';
+const APP_BUILD_ID = '20261127-2220';
 const LANGS = {
   ja: { label: '日本語', vi: 'Tiếng Nhật', short: 'Nhật', folder: '', tts: 'ja-JP', rec: 'ja-JP', lang: 'ja', cjk: true },
 };
@@ -6889,7 +6889,7 @@ function homeView(opts = {}) {
     topicsNode,
     catExamCard,
     metaFooterCard,
-    h('p', { class: 'small muted center', style: { margin: '12px 0', fontSize: '.76rem', opacity: .65 } }, 'Lingogo Japanese v4.24 · Hoàn thiện dịch đa ngôn ngữ UI')));
+    h('p', { class: 'small muted center', style: { margin: '12px 0', fontSize: '.76rem', opacity: .65 } }, 'Lingogo Japanese v4.26 · Lộ trình JLPT & nút loa đọc câu ví dụ')));
   if (_keepY != null) window.scrollTo(0, _keepY);
 }
 
@@ -14855,14 +14855,24 @@ function lessonView(t, i, opts = null) {
         ex.type === 'quiz' ? quizFeedback(code, ex, r) : null,
         ex.type === 'listen_dlg' ? listenDlgFeedback(code, ex, r) : null,
         ex.type === 'gquiz' ? grammarQuizFeedback(code, ex, r) : null,
-        (['listen', 'reverse'].includes(ex.type) || (!r.correct && ex.type === 'meaning')) && ex.v ? h('div', { class: 'stack', style: { gap: '4px', marginTop: '4px' } },
-          ex.v.m ? h('p', { lang: LANGS[code].lang, style: { margin: 0, fontWeight: 600 } }, plain(ex.v.w) + ' — ' + ex.v.m) : null,
-          (ex.v.r && ex.v.r !== plain(ex.v.w)) ? h('p', { class: code === 'en' ? 'ipa' : 'read', lang: code === 'ja' ? 'ja' : null, style: { margin: 0, color: 'var(--teal)', fontWeight: 600, textAlign: 'left' } }, ex.v.r) : null,
-          ex.v.ex ? h('p', { class: 'small', style: { margin: '2px 0 0 0' } },
-            h('span', { lang: LANGS[code].lang }, plain(ex.v.ex)),
-            ex.v.exm ? h('span', { class: 'muted' }, ' — ' + ex.v.exm) : null
-          ) : null,
-          h('div', { class: 'listen', style: { justifyContent: 'flex-start' } }, listenBtns(code, ex.v.w))
+        (['listen', 'reverse', 'meaning'].includes(ex.type)) && ex.v ? h('div', { class: 'stack', style: { gap: '4px', marginTop: '4px' } },
+          h('div', { class: 'row between', style: { alignItems: 'center', gap: '8px' } },
+            h('div', { class: 'stack', style: { gap: '2px', flex: 1, minWidth: 0 } },
+              ex.v.m ? h('p', { lang: LANGS[code].lang, style: { margin: 0, fontWeight: 600 } }, plain(ex.v.w) + ' — ' + ex.v.m) : null,
+              (ex.v.r && ex.v.r !== plain(ex.v.w)) ? h('p', { class: code === 'en' ? 'ipa' : 'read', lang: code === 'ja' ? 'ja' : null, style: { margin: 0, color: 'var(--teal)', fontWeight: 600, textAlign: 'left' } }, ex.v.r) : null
+            ),
+            listenBtns(code, ex.v.w)
+          ),
+          ex.v.ex ? h('div', { class: 'row between', style: { alignItems: 'center', gap: '8px', marginTop: '2px' } },
+            h('div', { class: 'stack', style: { gap: '2px', flex: 1, minWidth: 0 } },
+              h('p', { class: 'small', style: { margin: 0 } },
+                h('span', { lang: LANGS[code].lang }, plain(ex.v.ex)),
+                ex.v.exm ? h('span', { class: 'muted' }, ' — ' + ex.v.exm) : null
+              ),
+              ex.v.exr ? h('p', { class: code === 'en' ? 'ipa' : 'read', lang: code === 'ja' ? 'ja' : null, style: { margin: 0, fontSize: '.82rem', color: 'var(--teal)', textAlign: 'left' } }, ex.v.exr) : null
+            ),
+            listenBtns(code, ex.v.ex)
+          ) : null
         ) : null,
         ex.v && ['meaning', 'listen', 'reverse'].includes(ex.type) && code !== 'en' ? h('div', { style: { marginTop: '8px' } }, hvBlock(code, ex.v, { compact: true })) : null
       ),
