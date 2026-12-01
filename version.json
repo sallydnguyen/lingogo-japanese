@@ -1,5 +1,5 @@
 {
-  "version": "4.28",
-  "build": "20261127-2335",
-  "message": "Đặt nút Đồng bộ (syncButton) ở tất cả các tab và nằm kế nút Lộ trình"
+  "version": "4.29",
+  "build": "20261201-0810",
+  "message": "Hiển thị toàn bộ giải thích đáp án, chú thích ngữ pháp, mẹo học, từ loại & chiết tự/Hán Việt theo ngôn ngữ hiển thị (VI / EN / 中文 / 日本語)"
 }
