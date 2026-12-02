@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lingogo-japanese-offline-v17';
+const CACHE_NAME = 'lingogo-japanese-offline-v18';
 const CORE_ASSETS = [
   './',
   './index.html',
